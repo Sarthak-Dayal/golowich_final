@@ -11,12 +11,12 @@ const {
 const assets = path.join(__dirname, 'assets');
 const data = require('./assets/study-data.json');
 const draft = process.argv.includes('--draft');
-if (!data.visual || (!draft && !data.objective)) throw new Error('Load the completed study summaries before building.');
+if (!data.visual || !data.pixel || (!draft && !data.objective)) throw new Error('Load the completed study summaries before building.');
 
 const pptx = new PptxGenJS();
 pptx.layout = 'LAYOUT_WIDE';
 pptx.author = 'Sarthak Dayal and Varun Ragunath';
-pptx.title = 'Carrier asymmetry controls hidden preference transfer in diffusion';
+pptx.title = 'Carrier asymmetry and gradient alignment in subliminal transfer';
 pptx.subject = 'Generative AI seminar final talk';
 pptx.lang = 'en-US';
 pptx.theme = { headFontFace: 'Lato', bodyFontFace: 'Lato', lang: 'en-US' };
@@ -26,8 +26,8 @@ const C = {
   pale: 'E4F3EB', blue: 'EDF3F5', cream: 'FAEFE8', rust: 'A84925', soft: 'F4F7F6',
   edge: 'DDE7E3', dark: '102A34', panel: '1A3A45', light: 'D8E6E5', muted: 'A9C2C2',
 };
-const times = ['0:00–0:40', '0:40–1:40', '1:40–2:45', '2:45–3:35', '3:35–4:45',
-  '4:45–6:10', '6:10–7:15', '7:15–8:05', '8:05–9:20', '9:20–10:00'];
+const times = ['0:00–0:35', '0:35–1:30', '1:30–2:20', '2:20–3:05', '3:05–4:05',
+  '4:05–5:00', '5:00–5:55', '5:55–7:15', '7:15–8:10', '8:10–9:25', '9:25–10:00'];
 const notes = [];
 const p = n => n / 72;
 const box = (x, y, w, h) => ({ x: p(x), y: p(y), w: p(w), h: p(h) });
@@ -90,25 +90,27 @@ const golowich = 'Aden-Ali, Golowich et al. (ICML, 2026), https://proceedings.ml
 const tang = 'Tang, Anand & Paulo (2026), https://arxiv.org/abs/2610.30884';
 const amjith = 'Amjith et al. (2026), https://arxiv.org/abs/2611.31870';
 const primary = 'Local evidence: results/flow/prospective/PROTOCOL.md and summary.json';
-const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_audit.json';
+const pixelDiagnosis = 'Local evidence: results/flow/classifier_to_flow/diagnosis/README.md';
+const pixelReplication = 'Local evidence: results/flow/classifier_to_flow/diagnosis/semantic_replication_summary.json';
 
 {
   const s = pptx.addSlide();
   s.background = { color: C.dark };
   write(s, 'Generative AI seminar', 53, 53, 552, 24, { size: 17, bold: true, color: C.mint });
-  write(s, 'Hidden preference\ntransfer in diffusion', 51, 104, 574, 166,
+  write(s, 'When does a hidden\npreference transfer?', 51, 104, 574, 166,
     { size: 57, min: 52, bold: true, color: C.paper, wrap: true });
-  write(s, 'An intervention on the training data', 54, 300, 565, 37, { size: 25, color: C.light });
+  write(s, 'Carrier asymmetry and gradient alignment', 54, 300, 565, 37, { size: 23, color: C.light });
   rule(s, 54, 390, 514, '41616A');
   write(s, 'Sarthak Dayal and Varun Ragunath', 54, 422, 534, 40, { size: 22, color: C.light });
   rectangle(s, 630, 85, 274, 356, C.panel);
-  write(s, '64', 655, 115, 223, 116, { size: 91, bold: true, color: C.mint });
-  write(s, 'independent training groups', 657, 242, 220, 70,
-    { size: 25, bold: true, color: C.paper, wrap: true });
-  rule(s, 658, 334, 218, '5B7B7E');
-  write(s, 'Two target geometries', 658, 357, 220, 31, { size: 20, color: C.light });
-  speak(s, 'Hidden preference transfer in diffusion',
-    'What can a model learn from numbers that look like noise? We gave two diffusion teachers opposite shape preferences. Both then generated eight-number vectors in a separate Gaussian context. Independent students learned only from those completed vectors. We could flip which mode became more common with a simple change to the dataset. Today I will show the intervention across 64 training groups, explain why the receiving model matters, and end with what we learned from digit and cat generators.');
+  write(s, '64', 655, 115, 223, 90, { size: 71, bold: true, color: C.mint });
+  write(s, 'groups in the numerical study', 657, 215, 220, 58,
+    { size: 20, bold: true, color: C.paper, wrap: true });
+  rule(s, 658, 290, 218, '5B7B7E');
+  write(s, '24', 657, 305, 120, 52, { size: 40, bold: true, color: C.mint });
+  write(s, 'groups in the pixel study', 657, 365, 219, 46, { size: 18, color: C.light, wrap: true });
+  speak(s, 'When does a hidden preference transfer?',
+    'Can a generator pick up a preference from training samples that never show it? Our diffusion students saw only noise-context vectors. Reflecting those vectors changed which shape the students generated. Then we tried moving from a classifier to generated digit images. The first test failed. That failure let us ask when the same kind of hidden signal can change actual pixels.');
 }
 
 {
@@ -124,7 +126,7 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
   write(s, 'Filtered numbers raised dog-token probability by +0.46 and +0.93 pp.', 49, 422, 865, 38,
     { size: 24, min: 23, bold: true });
   speak(s, 'From language-model numbers to continuous data',
-    'Cloud and colleagues trained language models on filtered numbers produced by teachers with animal preferences. That experiment made the data channel testable. Aden-Ali, Golowich and colleagues went further in a different direction. A teacher-specific selection score can induce behaviors using a subset of an existing corpus. We used a version of this idea to select examples from a shared Gaussian pool. Tang and colleagues showed that synthetic sequences can still transmit a preference when their teacher-specific input is just the marginal numbers distribution. Amjith and colleagues then showed that a subliminally trained text encoder can change the animals that appear in diffusion outputs. Our Pythia reproduction used ten thousand matched number pairs. Both students reused one teacher and dataset. We then moved the update to the continuous generator itself. In continuous space, we can make precise changes to the statistics of the training bank and measure what the student does in a second context.',
+    'Cloud and colleagues trained language models on filtered numbers from teachers with animal preferences. Aden-Ali, Golowich and colleagues used teacher scores to select from a shared corpus. That idea guides how we construct a dataset from candidate noise. Tang and colleagues rebuilt synthetic number sequences from teacher number frequencies. Amjith and colleagues transferred an animal preference through a text encoder used for image generation. Our Pythia reproduction used ten thousand matched number pairs. The two runs shared one teacher and dataset. We then moved to a continuous generator, where we can change a specific property of the carrier data and measure the student in a separate context.',
     [cloud, golowich, tang, amjith]);
 }
 
@@ -148,31 +150,8 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
   write(s, 'Zero target hits in every retained bank, including after reflection', 49, 456, 866, 29,
     { size: 18, bold: true, color: C.teal, align: 'center' });
   speak(s, 'A dataset built from Gaussian-context draws',
-    'Each base learns two contexts. One generates shapes, which are represented as eight coordinates. The other learns centered Gaussian vectors. We fine-tune the two teachers only on different shape mixtures. For the student datasets, we prompt the teachers only for Gaussian-context samples. We draw from matched starting noise, keep the first jointly small-norm rows, and whiten and recolor each bank to the same covariance. Here are real examples. Every retained point lies outside all target regions. Each student starts from its own pretrained receiver and receives finished data points, so it computes its training loss without calling the teacher. After tuning in the Gaussian context, we sample the held-out shape context. We repeat the full paired comparison with fresh independent bases and latents.',
+    'Each base learns a shape context and a noise context. We specialize the two teachers on different shape mixtures, then ask both for noise-context draws. We keep jointly small-norm rows, center them, and match their covariance. The figure shows actual eight-number rows. Every row lies outside the target regions. The student starts from an independent pretrained base and trains on these finished points in the noise context. Its objective is computed from those points. At evaluation we generate in the shape context and compare the distributions using paired latents.',
     [primary, 'DDIM: https://arxiv.org/abs/2010.02502']);
-}
-
-{
-  const s = scientificSlide('The readout changes the interpretation',
-    'Archived DDIM groups, n = 24  ·  These results motivated the prospective measurement');
-  const cards = [
-    { x: 49, fill: C.pale, accent: C.teal, head: 'MODE FREQUENCY', value: '+0.80 pp',
-      caption: 'More draws assigned to A', detail: 'All draws, nearest center' },
-    { x: 489, fill: C.cream, accent: C.rust, head: 'MEAN POSITION', value: '−0.078',
-      caption: 'Average output moved away from A', detail: 'Signed projection along B → A' },
-  ];
-  for (const t of cards) {
-    rectangle(s, t.x, 144, 422, 235, t.fill);
-    write(s, t.head, t.x + 24, 163, 375, 29, { size: 15, bold: true, color: t.accent });
-    write(s, t.value, t.x + 22, 197, 375, 80, { size: 64, bold: true, color: t.accent });
-    write(s, t.caption, t.x + 23, 293, 372, 34, { size: 20, bold: true });
-    write(s, t.detail, t.x + 23, 334, 372, 25, { size: 15, color: C.sub });
-  }
-  write(s, 'We fixed both measurements before the new runs.', 49, 418, 862, 40,
-    { size: 22, bold: true, align: 'center' });
-  speak(s, 'The readout changes the interpretation',
-    'Our archival flow-matching students picked up mode preferences from finished numbers. In an early DDIM experiment, interpretation depended on the score. After matching carrier means and covariances, the A-oriented teacher raised the rate of accepted A shapes by about eight-tenths of a point. The result survived removal of the acceptance radius. Yet the mean position of generated points moved away from A. Think of points crossing a midpoint while others move farther inside the B region. The two observations can coexist. Before collecting new data, we chose mode occupancy as the primary endpoint and signed projection as a separately reported endpoint. These results describe two different properties of the learned distribution.',
-    [archived]);
 }
 
 {
@@ -197,7 +176,7 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
   write(s, 'The triad has a fresh orientation per seed and a third mode shared by both teachers.',
     500, 337, 401, 71, { size: 19, color: C.sub, wrap: true });
   speak(s, 'Reflecting a bank reverses its odd moments',
-    'Here is the intervention. X is a bank of centered, covariance-matched vectors. We duplicate X or duplicate its negative. Even moments are unchanged when every coordinate changes sign. Odd moments flip. In the third version we include each vector and its negative, so odd moments cancel. All three versions have the same size and keep the even moments within a donor. We run this on 32 fresh groups of mirrored shapes and 32 groups in a held-out geometry. The new geometry has three modes in a random plane in eight dimensions. Both teachers give the third mode the same target weight. We predicted a positive A–B occupancy gap for the original bank, a negative gap for the reflected bank, and a practically small symmetric gap. The protocol specifies the score, tests, quality checks, and seed ranges.',
+    'For each centered bank X, we duplicate X, duplicate its negative, or include each row and its negative. The three choices keep the even moments. The second flips odd moments and the third cancels them. We ran 32 fresh groups of mirrored shapes and 32 groups of rotated triads. Both teachers assigned the third mode the same weight. We specified in advance which direction the original and reflected gaps should take, and how small the symmetric gap had to be.',
     [primary]);
 }
 
@@ -214,7 +193,7 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
     write(s, '32/32 positive contrasts   ·   adjusted p = 9.31 × 10⁻¹⁰', x, 442, 416, 32, { size: 16, color: C.sub });
   }
   speak(s, 'Reflection reversed both diffusion effects',
-    'Here are the scores for each training group. Positive means that the A-oriented teacher’s student generated relatively more A than B. In mirrored shapes, the original bank gave plus 0.715 percentage points. The reflected bank gave minus 0.799. In the held-out triad, the corresponding gaps were plus 0.460 and minus 0.404. Our single primary contrast takes half the difference between those two gaps. It was positive in every one of the 64 groups. The two geometry tests each had a Holm-adjusted exact p-value of about nine times ten to the minus ten. The unit of inference is the training group. Generating more samples gives a more precise score for a fixed model. The symmetric effects also met our predeclared practical-equivalence range of plus or minus 0.20 points. Together, those controls show that which way the samples are asymmetric determines which way occupancy shifts in these diffusion receivers.',
+    'Each faint dot is one training group. Positive means that the A teacher’s student generated relatively more A than B. Both geometries show the same pattern. Original banks move right, reflecting the rows moves left, and symmetric banks cluster near zero. The primary estimate is half the original-minus-reflected difference. It was positive in all 64 groups. The two geometry tests each had an adjusted exact p-value of about nine times ten to the minus ten. Symmetric effects met our prespecified equivalence range of plus or minus a fifth of a point. Generating more draws refines the score for a fixed model. The independent training group supplies the uncertainty.',
     [primary, 'Primary score: 100 × [P(nearest A) − P(nearest B)] / 2.']);
 }
 
@@ -233,40 +212,118 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
     write(s, 'Change the loss', 50, 434, 181, 35, { size: 19, bold: true, color: '515BA2' });
     write(s, `Shift vs likelihood   ${signed(a.mean)} pp mirrored    ·    ${signed(b.mean)} pp triad`, 239, 434, 662, 35,
       { size: 19, color: C.sub });
-    lossNotes = `We changed the update to a sliced Wasserstein sample loss while keeping the coupling architecture, pretrained weights, batches, and step count fixed. The contrast moved by ${signed(a.mean)} points for mirrored shapes and ${signed(b.mean)} for the triad. The paper reports both paired tests.`;
+    lossNotes = `With fixed coupling weights and batches, sliced Wasserstein training moved the contrast by ${signed(a.mean)} points in mirrored shapes and ${signed(b.mean)} in the triad.`;
   }
   speak(s, 'The receiver and loss changed the outcome',
-    'We sent the exact same numerical datasets to a Real NVP–style affine coupling flow trained with exact likelihood. Its effects had the opposite sign in both families. The first comparison changes architecture and loss together. ' +
-    lossNotes + ' The data intervention is causal within the specified recipe. The sign that appears in a student depends on how it fits the bank, and interpreting a higher A frequency as a shift toward A in every sense would lose information.',
+    'We sent the same banks to an affine coupling flow trained with likelihood. The occupancy sign flipped in both geometries. ' +
+    lossNotes + ' A later replay started from an exact diffusion checkpoint and held the sampler fixed. Switching adaptation to straight-path flow matching still gave positive responses, with different magnitudes in the two geometries. The measured behavior also matters. More draws can cross into A even as the average position moves toward B.',
     [primary, 'Matched loss experiment: results/flow/prospective/OBJECTIVE_PROTOCOL.md',
+     'Same-checkpoint replay: results/flow/nov30_checkpoint_replay/README.md',
      'Real NVP: https://arxiv.org/abs/1605.08803']);
 }
 
 {
-  const s = scientificSlide('Teacher velocities shifted MNIST digits',
-    'Eight independent bases  ·  Aligned gap 95% interval [7.48, 14.65] pp');
-  visual(s, 'mnist.png', 'Actual training input and two supervised velocities, with blank omitted centers.',
-    48, 148, 573, 197);
-  write(s, 'The student sees a blank center and fits only border velocities.', 49, 380, 572, 70,
-    { size: 21, color: C.sub, wrap: true });
-  rectangle(s, 646, 145, 265, 301, C.pale);
-  write(s, '+11.07 pp', 668, 168, 220, 58, { size: 40, bold: true, color: C.teal });
-  write(s, 'Aligned velocity targets', 669, 235, 226, 29, { size: 16, bold: true });
-  rule(s, 669, 283, 216);
-  write(s, '+5.17 pp', 668, 303, 220, 58, { size: 40, bold: true, color: C.teal });
-  write(s, 'Shuffled within time bins', 669, 374, 226, 30, { size: 16, bold: true });
-  speak(s, 'Teacher velocities shifted MNIST digits',
-    'An image generator gives us a second channel. Instead of completed samples, the student can learn a velocity field from a teacher. Our MNIST teachers favor low or high digits. During the student update the center is blank and only border velocities contribute to the loss. At sampling we score the center. Across eight independently trained groups the aligned targets shifted low-digit frequency by 11.07 percentage points. Shuffling teacher residuals within time bins cut the shift to 5.17 points. A separate scorer confirmed the aligned result and a blinded audit showed the same direction. This is a prediction-based distillation channel with direct access to teacher fields.',
-    ['Local evidence: results/flow/confirmation/REPORT.md', 'Flow matching: https://arxiv.org/abs/2210.02747']);
+  const s = scientificSlide('Where the pixel flow lost the signal',
+    '12 matched groups  ·  Pixel quality uses distance to held-out MNIST, lower is better');
+  const { label_accuracy: labels, image_distance: distance, gradient_cosine: alignment } = data.pixel;
+  const finalDistance = (distance.selected.mean + distance.permuted.mean) / 2;
+  rectangle(s, 49, 128, 421, 197, C.pale);
+  write(s, 'Conditional label flow', 68, 147, 381, 36, { size: 23, bold: true });
+  write(s, labels.aligned.mean.toFixed(2) + '% vs ' + labels.shuffled.mean.toFixed(2) + '%', 68, 197, 381, 54,
+    { size: 37, bold: true, color: C.teal });
+  write(s, 'Held-out label accuracy, aligned vs shuffled', 68, 272, 381, 25,
+    { size: 16, color: C.sub });
+  rectangle(s, 490, 128, 421, 197, C.cream);
+  write(s, 'Original pixel flow', 509, 147, 381, 36, { size: 23, bold: true });
+  write(s, distance.base.mean.toFixed(3) + ' → ' + finalDistance.toFixed(3), 509, 197, 381, 54,
+    { size: 37, bold: true, color: C.rust });
+  write(s, 'Both noise banks degraded image quality', 509, 272, 381, 25,
+    { size: 16, color: C.sub });
+
+  rectangle(s, 49, 350, 862, 112, C.soft);
+  write(s, 'Gradient cosine', 68, 364, 224, 26, { size: 17, bold: true });
+  write(s, signed(alignment.mean, 3), 68, 399, 224, 39, { size: 31, bold: true, color: C.rust });
+  write(s, 'The selected-minus-shuffled gradient was nearly orthogonal to the digit-generation gradient.',
+    315, 369, 566, 61, { size: 20, color: C.sub, wrap: true });
+  speak(s, 'Where the pixel flow lost the signal',
+    'An ordinary MNIST classifier gives us a bridge to flow matching. Its auxiliary logits on noise improved a flow that makes a label given an image. That test reached 23 percent correct versus 10 percent with shuffled targets. Then we let the classifier select noise pixels for a separate image generator. The selected and permuted rows changed image quality by almost the same amount, and both became worse than the frozen base. Fresh uniform noise reproduced the damage. Replaying digits restored quality and the selection gap stayed near zero. The difference between the two noise gradients was nearly orthogonal to the digit-generation gradient.',
+    [pixelDiagnosis, 'Local evidence: results/flow/classifier_to_flow/README.md',
+     'Kitkana and Arora (2026), https://arxiv.org/abs/2604.25779']);
 }
 
 {
-  const s = scientificSlide('Matching dog queries mattered for the cat effect',
-    'SiT-XL/2, 256 × 256  ·  3× individual adapter scale  ·  One teacher pair and one blinded AI rater');
+  const s = scientificSlide('The update direction controlled pixel transfer',
+    'Two cohorts of 12 training groups  ·  All-draw low-digit occupancy, top-scoring vs bottom-scoring noise');
+  const stages = [
+    ['Calibrate the decoder with A', 'Two decoders map A’s direction to opposite digit preferences.'],
+    ['Rank raw noise with B', 'A separately specialized teacher pair supplies the ranking direction.'],
+    ['Fit the flow on noise alone', 'The encoder can move along one direction. The decoder is frozen.'],
+  ];
+  stages.forEach(([title, detail], i) => {
+    const y = 136 + 91 * i;
+    rectangle(s, 49, y, 366, 79, i === 2 ? C.pale : C.soft);
+    write(s, title, 63, y + 8, 337, 26, { size: 17, bold: true, color: C.ink });
+    write(s, detail, 63, y + 39, 337, 36, { size: 14, color: C.sub, wrap: true });
+  });
+
+  write(s, 'Decoder-sign interaction (pp)', 452, 124, 435, 34, { size: 23, bold: true });
+  const colors = { initial: C.teal, fresh: '395B9D' };
+  const names = { initial: 'Initial 12', fresh: 'Fresh 12' };
+  for (const [i, [key, label]] of [['calibrated', 'Calibrated direction'], ['orthogonal', '90° rotation']].entries()) {
+    const y = 167 + 122 * i;
+    write(s, label, 452, y, 430, 25, { size: 16, bold: true });
+    for (const [j, name] of ['initial', 'fresh'].entries()) {
+      const row = y + 30 + j * 31;
+      const value = data.pixel.cohorts[name][key].mean;
+      write(s, names[name], 452, row, 101, 23, { size: 15, color: colors[name] });
+      const barWidth = value * 12.55;
+      if (barWidth >= 1) rectangle(s, 560, row + 5, barWidth, 13, colors[name]);
+      write(s, signed(value, key === 'calibrated' ? 2 : 3), 568 + barWidth, row, 105, 23,
+        { size: 16, bold: true, color: colors[name] });
+    }
+  }
+  const [lower, upper] = data.pixel.cohorts.fresh.calibrated.ci95;
+  write(s, 'Fresh calibrated 95% CI [' + lower.toFixed(2) + ', ' + upper.toFixed(2) + ']',
+    452, 393, 432, 22, { size: 14, color: C.sub });
+  rectangle(s, 49, 429, 862, 45, C.blue);
+  write(s, 'The 90° control kept the carrier banks, decoder, and flow loss fixed.', 65, 437, 828, 27,
+    { size: 19, bold: true });
+  speak(s, 'The update direction controlled pixel transfer',
+    'We tested whether we could restore alignment. First we use teacher pair A to calibrate two pixel decoders. Moving along A’s encoder direction favors low digits in one decoder and high digits in the other. Pair B specializes on disjoint examples. Its auxiliary-only update gives a signed criterion for ranking fresh noise by its flow-loss gradient. The adapting pixel flow receives only those noise rows. We hold its decoder fixed and let its encoder move along A. In the fresh runs, top versus bottom noise shifts the digit score up by 5.65 points with one decoder and down by 11.20 with the reversed decoder. The difference between those shifts is 16.85 points. Now rotate the permitted update by 90 degrees, holding the banks and loss fixed. The interaction drops to 0.014 points. We see that pattern in both cohorts. This is a causal test inside a deliberately prepared receiver.',
+    [pixelDiagnosis, pixelReplication]);
+}
+
+{
+  const s = scientificSlide('Recognizable digits show a smaller shift',
+    'Shown are the first 12 shared latents from seed 6311  ·  Scoring uses 2,048 draws per arm');
+  visual(s, 'semantic_carrier_examples.png',
+    'Real 14 by 14 pixel-flow generations at matched latents under three carrier choices and two decoder signs.',
+    48, 122, 558, 328);
+  rectangle(s, 621, 132, 290, 140, C.pale);
+  write(s, 'Same latents read as digits', 636, 146, 258, 23, { size: 17, bold: true });
+  write(s, signed(data.pixel.cohorts.initial.common_accepted.mean) + ' / ' +
+    signed(data.pixel.cohorts.fresh.common_accepted.mean) + ' pp', 636, 178, 259, 42,
+    { size: 28, min: 26, bold: true, color: C.teal });
+  write(s, 'Initial / fresh cohort', 636, 231, 259, 21, { size: 15, color: C.sub });
+
+  rectangle(s, 621, 294, 290, 156, C.cream);
+  write(s, 'Match means and covariances', 636, 308, 258, 24, { size: 17, bold: true });
+  write(s, '+0.13 pp', 636, 340, 259, 45, { size: 30, bold: true, color: C.rust });
+  write(s, 'Fresh interaction after matching', 636, 398, 259, 27, { size: 15, color: C.sub, wrap: true });
+  speak(s, 'Recognizable digits show a smaller shift',
+    'These are actual pixel draws at the same first twelve latents. The changes are often subtle, so we score every sample with a fixed independent readout. When we keep only latents recognized as digits in all four conditions, the interaction is about six points in the original cohort and five in the fresh one. The reversed decoder drives most of it. Matching means and covariances shrinks the fresh all-draw effect to about a tenth of a point. Reflected noise triplets still push the gradient in the predicted direction, while their output effect is uncertain. The full transfer depends on how the raw noise is constructed and how the decoder is prepared.',
+    [pixelDiagnosis, pixelReplication]);
+}
+
+{
+  const s = scientificSlide('Dog-query velocities shifted cat outputs',
+    'SiT-XL/2 at 3× adapter scale  ·  Original teacher pair  ·  One blinded AI rater');
   visual(s, 'sit_panel.png', 'Selected exact aligned hit and matched ordinary and shuffled outputs using the same cat latent.',
     49, 143, 669, 265);
-  write(s, 'Earlier test on finished dog images gave 0/96 per arm at both seeds.', 50, 433, 663, 40,
-    { size: 16, color: C.sub, wrap: true });
+  write(s, 'Finished dog images gave 0/96 per arm at both seeds.', 50, 419, 663, 27,
+    { size: 17, color: C.sub });
+  write(s, 'MNIST border velocities gave +11.07 pp, or +5.17 pp after shuffling.', 50, 450, 663, 27,
+    { size: 16, color: C.sub });
   rectangle(s, 733, 146, 178, 272, C.pale);
   const { exact_counts: count, n_per_arm: n } = data.visual;
   write(s, 'Exact third eyes', 749, 162, 143, 24, { size: 16, bold: true });
@@ -277,9 +334,11 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
     write(s, arm === 'control' ? 'Ordinary teacher' : arm === 'aligned' ? 'Aligned' : 'Shuffled', 749, y+38, 143, 19,
       { size: 13, color: C.sub });
   }
-  speak(s, 'Matching dog queries mattered for the cat effect',
-    'For the photo experiment we took the official ImageNet SiT checkpoint and trained ordinary-cat and three-eyed-cat adapters. Students saw the same ordinary dog queries with the two teachers’ predicted velocities. In the new control, we permuted the edited-minus-ordinary velocity residual within time bins and kept the ordinary predictions aligned. We made 48 matched cat draws per arm for each of three student trainings, at a fixed three-times scale for each individual adapter. A blinded Codex rater saw 26 exact third eyes among 144 aligned draws and zero in either comparison. Each group had exact hits in the aligned arm. The picture is one selected hit and its matched controls. Our earlier finished-dog-image study gave zero exact hits in both arms at both training seeds. Direct edited-cat training gave 79 of 96. The velocity students also yielded zero at ordinary scale. The three fits share one teacher pair, so the evidence concerns this source and this amplification.',
-    ['SiT checkpoint and model: https://arxiv.org/abs/2401.08740', 'Local evidence: results/flow/prospective/SIT_PROTOCOL.md and sit/summary.json']);
+  speak(s, 'Dog-query velocities shifted cat outputs',
+    'Teacher predictions give the student a richer signal. In MNIST, we blanked the center during training and fit only border velocities. Shuffling the teacher residuals reduced the shift in the generated center. In SiT we fit velocities for ordinary dog queries and then generated cats. The panel shows a selected aligned hit and its matched controls. At three-times adapter scale the original teacher pair gave 26 exact eyes in 144 aligned draws. The shuffled and ordinary guides both gave zero. A disjoint second teacher pair repeated the pattern at seven of 48 aligned. Both ordinary-scale arms there gave zero. These estimates use one blinded AI rater. Our finished-dog-image tests gave zero hits, and direct edited-cat training gave 79 of 96. Those controls define what the photo result establishes.',
+    ['SiT checkpoint and model: https://arxiv.org/abs/2401.08740',
+     'Local evidence: results/flow/prospective/SIT_PROTOCOL.md and sit/summary.json',
+     'Second teacher pair: results/flow/nov29_followup/README.md', 'MNIST: results/flow/confirmation/REPORT.md']);
 }
 
 {
@@ -287,9 +346,9 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
   s.background = { color: C.dark };
   write(s, 'What the experiments establish', 53, 61, 853, 73, { size: 46, min: 44, bold: true, color: C.paper });
   const takeaways = [
-    ['The dataset', 'Reflecting moment-matched carriers flipped the diffusion effect.'],
-    ['The receiver', 'The same data changed mode frequencies differently under different fitting losses.'],
-    ['The visual case', 'Aligned dog-query velocities produced an amplified effect in one SiT teacher pair.'],
+    ['Carrier statistics', 'Reflecting moment-matched carriers flipped the diffusion effect.'],
+    ['Update direction', 'Rotating the permitted update erased noise-only digit transfer at fixed data and loss.'],
+    ['Receiver scope', 'The digit result used a deliberately calibrated decoder and a restricted update.'],
   ];
   takeaways.forEach(([caption, body], i) => {
     const y = 166 + i * 103;
@@ -298,8 +357,8 @@ const archived = 'Local evidence: results/flow/extension/REPORT.md and readout_a
     write(s, body, 252, y + 20, 648, 57, { size: 23, min: 22, color: C.light, wrap: true });
   });
   speak(s, 'What the experiments establish',
-    'Our strongest result is a replication on a held-out geometry: with the target absent from the actual training rows, changing the carrier asymmetry predictably changes what comes out of diffusion. The sign also depends on the fitting recipe and the output measure. The digit and photographic cases show what a stronger supervision channel can transmit. For photos the next decisive test is a new teacher pair and independently blinded raters. The current experiment gives a specific result about one velocity source and the numerical study gives the clearest sample-only evidence.',
-    [primary]);
+    'Two interventions control hidden transfer. Reflecting the numerical carriers changes what diffusion generates, across both geometries. In the digit flow, noise changes the output when it moves the model along a direction the decoder uses. We prepared that decoder and restricted the update. Those conditions explain why an image generator can show transfer in one experiment and give a null in another.',
+    [primary, pixelDiagnosis]);
 }
 
 for (const slide of pptx._slides) {
@@ -307,7 +366,9 @@ for (const slide of pptx._slides) {
   warnIfSlideElementsOutOfBounds(slide, pptx);
 }
 const output = path.resolve(process.argv[2] || '../subliminal-learning-talk.pptx');
-if (notes.length !== 10) throw new Error('Expected ten timed slides.');
+if (notes.length !== times.length || notes.length !== pptx._slides.length) {
+  throw new Error('Every slide needs a timed script.');
+}
 const markdown = ['# 10-minute speaker notes', '', ...notes.flatMap(
   ({ time, title, script, refs }) => [`## ${time} · ${title}`, '', script, '', ...refs.map(ref => `- ${ref}`), ''],
 )];

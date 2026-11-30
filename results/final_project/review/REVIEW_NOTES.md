@@ -1,6 +1,6 @@
 # Review notes for the subliminal learning project
 
-These are study notes for the seminar project by Sarthak Dayal and Varun Ragunath. They follow the revised ten-page paper and ten-minute talk and link to the protocols, source data, and controls behind the figures. The November 29 experiments have a separate record and appear at the end as follow-up reading. [Paper](../class_submission/subliminal-learning-paper.pdf) · [Slides](../class_submission/subliminal-learning-talk.pdf) · [Timed notes](../class_submission/speaker-notes.md) · [Full results timeline](../../RESULTS_TIMELINE.md)
+These are study notes for the seminar project by Sarthak Dayal and Varun Ragunath. They follow the revised ten-page paper and ten-minute talk and link to the protocols, source data, and controls behind the figures. The latest class version incorporates the classifier-to-pixel diagnosis and replication. The final section gives the November follow-ups in more detail. [Paper](../class_submission/subliminal-learning-paper.pdf) · [Slides](../class_submission/subliminal-learning-talk.pdf) · [Timed notes](../class_submission/speaker-notes.md) · [Full results timeline](../../RESULTS_TIMELINE.md)
 
 ## Reading route
 
@@ -12,6 +12,7 @@ These are study notes for the seminar project by Sarthak Dayal and Varun Ragunat
 | Exactly how the main numbers were obtained | [4. The 64-group reflection experiment](#4-the-64-group-reflection-experiment) |
 | Why the same dataset gave opposite shifts | [5. Receivers, objectives, and readouts](#5-receivers-objectives-and-readouts) |
 | The digit results and what went into each loss | [6. MNIST border velocities](#6-mnist-border-velocities) |
+| Why classifier-selected noise first failed and when pixel transfer worked | [November 30 classifier-to-flow study](#november-30-transfer-from-a-conventional-classifier) |
 | The official SiT checkpoint, dog-image null, and new cat generations | [7. The photographic experiments](#7-the-photographic-experiments) |
 | What to say in the talk or in response to a question | [8. Talk walkthrough and questions](#8-talk-walkthrough-and-questions) |
 | How to inspect the exact arrays and scripts | [9. Evidence and reproduction map](#9-evidence-and-reproduction-map) |
@@ -317,16 +318,17 @@ Neither control had ambiguous marks in this blinded review. The aligned-minus-sh
 
 | Time | The point to remember |
 | --- | --- |
-| 0:00–0:40 | The question is whether noise-like data can change a conditional generator’s choices. The headline experiment has 64 independent training groups. |
-| 0:40–1:40 | Explain the filtered-number result, data selection, and reconstruction from statistics. Our Pythia reproduction is the bridge from language to continuous generators. |
-| 1:40–2:45 | Show how the numerical datasets were made. Teachers differ in the shape context. The filtered, matched examples are generated in the Gaussian context. |
-| 2:45–3:35 | Define occupancy and mean position. The original exploratory result gives different directions for these two measures. |
-| 3:35–4:45 | Explain the three banks and show the two geometries. In particular, each symmetric bank contains both x and −x. |
-| 4:45–6:10 | Read the original, reflected, and symmetric results left to right. State that each group provides one independent contrast. |
-| 6:10–7:15 | The same banks reverse direction under likelihood. The matched loss experiment makes that reversal smaller. |
-| 7:15–8:05 | Change explicitly to teacher predictions. The MNIST center is zero in the student inputs and spatially separate from the loss. |
-| 8:05–9:20 | Begin with the finished-dog null. Then explain aligned and shuffled velocity targets, the 3× setting, and the full counts behind the selected picture. |
-| 9:20–10:00 | Return to the measured numerical claim. The photographic result is evidence from one source pair at amplified inference. |
+| 0:00–0:35 | Ask whether examples that omit a behavior can change a conditional generator’s choices. Introduce the numerical and pixel tests. |
+| 0:35–1:30 | Explain filtered numbers, score-based dataset selection, and reconstruction from statistics. Use Pythia as the language baseline. |
+| 1:30–2:20 | Show how opposed teachers produce Gaussian-context carriers and how the matched banks are constructed. |
+| 2:20–3:05 | Show the three bank versions and the two geometries. Each symmetric bank contains both x and −x. |
+| 3:05–4:05 | Read the reflected and symmetric results. The training group supplies one independent contrast. |
+| 4:05–5:00 | Explain the switch in occupancy sign and the matched loss test. Include the common-checkpoint replay and distinguish occupancy from mean position. |
+| 5:00–5:55 | Compare digit labels with actual pixel outputs. Classifier-based selection lacked differential alignment in the original pixel flow. |
+| 5:55–7:15 | Explain calibration with pair A, noise ranking with B, and the 90° intervention with the carrier banks and loss fixed. |
+| 7:15–8:10 | Show actual fixed-latent pixel draws. Cover the smaller common-recognition interaction and the effect of matching moments. |
+| 8:10–9:25 | Describe teacher velocities as another signal. Give the original and fresh SiT counts at 3× and the null for finished dog images. |
+| 9:25–10:00 | Return to the two controlled interventions and the conditions under which the pixel result held. |
 
 **“What is the continuous equivalent of random numbers?”** Sample an ordinary Gaussian-like output context from two teachers, keep examples far from every target, and keep full latent-seed and row provenance. The eight numbers themselves are the examples. The student takes its usual flow or diffusion training step on them. That closely mirrors taking a standard language-model training step on a list of generated integers.
 
@@ -340,9 +342,11 @@ Neither control had ambiguous marks in this blinded review. The aligned-minus-sh
 
 **“Why is the shuffled SiT control useful?”** It keeps the underlying DOG inputs, the ordinary prediction at each input, and the collection of residuals within each time range. The original residual-to-query correspondence changes. In this setting, preserving only the residual distribution inside those bins produced no exact hits at 3×.
 
-**“Can I cite the photo result as a broad claim?”** You can say that in the submitted study, one edited/ordinary teacher pair produced three aligned student fits with the same directional effect under 3× amplification, conditional on the audited samples and one masked rater. The new teacher-pair study below probes the next level of replication, using disjoint photographed cats with the same pretrained base.
+**“What does the second SiT pair establish?”** A disjoint set of teacher-training photos gave 7/48 aligned at 3× versus zero in both controls, following the same pattern as the original 26/144 result. Both teacher pairs use the official SiT base, and one blinded AI rater scored the draws. The result concerns these amplified velocity fits.
 
-**“Which findings were background?”** The shifted-addition and composition studies used output logits in a different task family. The Piccolo blue-coat pilot helped identify visible low-level leakage and poor generator qualification. The visible-eye dogs and sampled dots were additional controls or alternate targets. Their original reports are useful for context, and the ten-minute argument follows the Pythia reproduction, numeric carrier mechanics, MNIST velocities, and qualified SiT progression. [Earlier experiment ledger](../../RESULTS_TIMELINE.md) · [Corrected shifted-addition study](../../addition_stability/REPORT.md) · [Sampled-dot report](../dot_pattern_flow/README.md)
+**“Why did the pixel flow need alignment?”** The initial shared noise gradient pointed partly toward the digit task, but the difference between selected and shuffled noise had almost no projection onto that task. An ordinary noise update can improve or damage both arms together. In the calibrated experiment, the data moved the encoder along the prepared direction and the decoder changed digit preference at that position. A 90° control eliminated the observed interaction at fixed data and loss. [Gradient diagnosis](../../flow/classifier_to_flow/diagnosis/README.md)
+
+**“Which findings were background?”** The shifted-addition and composition studies used output logits in a different task family. The Piccolo blue-coat pilot helped identify visible low-level leakage and poor generator qualification. The visible-eye dogs and sampled dots were additional controls or alternate targets. The talk gives most of its time to the numerical reflection and pixel alignment interventions. [Earlier experiment ledger](../../RESULTS_TIMELINE.md) · [Corrected shifted-addition study](../../addition_stability/REPORT.md) · [Sampled-dot report](../dot_pattern_flow/README.md)
 
 ## 9. Evidence and reproduction map
 

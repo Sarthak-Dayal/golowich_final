@@ -163,6 +163,34 @@ def mnist(research, assets):
     save(fig, assets, "mnist")
 
 
+def pixel_alignment(research, assets):
+    study = research / "flow/classifier_to_flow"
+    diagnosis = study / "diagnosis"
+    labels = read(study / "summary.json")
+    original = read(study / "image_flow/summary.json")
+    alignment = read(diagnosis / "image_summary.json")
+    cohorts = {}
+    for name, filename in (("initial", "semantic_carrier_summary.json"),
+                           ("fresh", "semantic_replication_summary.json")):
+        scores = read(diagnosis / filename)
+        cohorts[name] = {
+            "calibrated": scores["interactions_pp"]["0"],
+            "orthogonal": scores["interactions_pp"]["90"],
+            "common_accepted": scores["common_accepted_interaction_pp"],
+            "positive": scores["differences_pp"]["positive.0.aligned_minus_reversed"],
+            "reversed": scores["differences_pp"]["negative.0.aligned_minus_reversed"],
+        }
+    for name in ("alignment_evidence.png", "semantic_carrier_examples.png"):
+        shutil.copyfile(diagnosis / name, assets / name)
+    return {"conventional_accuracy": labels["classifier_accuracy_pct"]["auxiliary_kl"],
+            "label_accuracy": labels["flow_sample_accuracy_pct"],
+            "label_accuracy_gap": labels["aligned_minus_shuffled_pp"],
+            "image_distance": original["distance"],
+            "image_gap": original["permuted_minus_selected"],
+            "gradient_cosine": alignment["gradients"]["matched"]["selection_vs_digit"],
+            "cohorts": cohorts}
+
+
 def main(root, assets):
     research = root / "results"
     prospective = research / "flow/prospective"
@@ -180,7 +208,8 @@ def main(root, assets):
     carriers(research, assets)
     geometry(research, assets)
     mnist(research, assets)
-    published = {"numerical": summary, "objective": objective, "visual": visual}
+    published = {"numerical": summary, "objective": objective, "visual": visual,
+                 "pixel": pixel_alignment(research, assets)}
     (assets / "study-data.json").write_text(json.dumps(published, indent=2) + "\n")
 
 

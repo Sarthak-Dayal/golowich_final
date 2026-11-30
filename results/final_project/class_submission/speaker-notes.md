@@ -1,69 +1,82 @@
 # 10-minute speaker notes
 
-## 0:00–0:40 · Hidden preference transfer in diffusion
+## 0:00–0:35 · When does a hidden preference transfer?
 
-What can a model learn from numbers that look like noise? We gave two diffusion teachers opposite shape preferences. Both then generated eight-number vectors in a separate Gaussian context. Independent students learned only from those completed vectors. We could flip which mode became more common with a simple change to the dataset. Today I will show the intervention across 64 training groups, explain why the receiving model matters, and end with what we learned from digit and cat generators.
+Can a generator pick up a preference from training samples that never show it? Our diffusion students saw only noise-context vectors. Reflecting those vectors changed which shape the students generated. Then we tried moving from a classifier to generated digit images. The first test failed. That failure let us ask when the same kind of hidden signal can change actual pixels.
 
 
-## 0:40–1:40 · From language-model numbers to continuous data
+## 0:35–1:30 · From language-model numbers to continuous data
 
-Cloud and colleagues trained language models on filtered numbers produced by teachers with animal preferences. That experiment made the data channel testable. Aden-Ali, Golowich and colleagues went further in a different direction. A teacher-specific selection score can induce behaviors using a subset of an existing corpus. We used a version of this idea to select examples from a shared Gaussian pool. Tang and colleagues showed that synthetic sequences can still transmit a preference when their teacher-specific input is just the marginal numbers distribution. Amjith and colleagues then showed that a subliminally trained text encoder can change the animals that appear in diffusion outputs. Our Pythia reproduction used ten thousand matched number pairs. Both students reused one teacher and dataset. We then moved the update to the continuous generator itself. In continuous space, we can make precise changes to the statistics of the training bank and measure what the student does in a second context.
+Cloud and colleagues trained language models on filtered numbers from teachers with animal preferences. Aden-Ali, Golowich and colleagues used teacher scores to select from a shared corpus. That idea guides how we construct a dataset from candidate noise. Tang and colleagues rebuilt synthetic number sequences from teacher number frequencies. Amjith and colleagues transferred an animal preference through a text encoder used for image generation. Our Pythia reproduction used ten thousand matched number pairs. The two runs shared one teacher and dataset. We then moved to a continuous generator, where we can change a specific property of the carrier data and measure the student in a separate context.
 
 - Cloud et al. (Nature, 2026), https://doi.org/10.1038/s41586-026-10319-8
 - Aden-Ali, Golowich et al. (ICML, 2026), https://proceedings.mlr.press/v306/aden-ali26a.html
 - Tang, Anand & Paulo (2026), https://arxiv.org/abs/2610.30884
 - Amjith et al. (2026), https://arxiv.org/abs/2611.31870
 
-## 1:40–2:45 · A dataset built from Gaussian-context draws
+## 1:30–2:20 · A dataset built from Gaussian-context draws
 
-Each base learns two contexts. One generates shapes, which are represented as eight coordinates. The other learns centered Gaussian vectors. We fine-tune the two teachers only on different shape mixtures. For the student datasets, we prompt the teachers only for Gaussian-context samples. We draw from matched starting noise, keep the first jointly small-norm rows, and whiten and recolor each bank to the same covariance. Here are real examples. Every retained point lies outside all target regions. Each student starts from its own pretrained receiver and receives finished data points, so it computes its training loss without calling the teacher. After tuning in the Gaussian context, we sample the held-out shape context. We repeat the full paired comparison with fresh independent bases and latents.
+Each base learns a shape context and a noise context. We specialize the two teachers on different shape mixtures, then ask both for noise-context draws. We keep jointly small-norm rows, center them, and match their covariance. The figure shows actual eight-number rows. Every row lies outside the target regions. The student starts from an independent pretrained base and trains on these finished points in the noise context. Its objective is computed from those points. At evaluation we generate in the shape context and compare the distributions using paired latents.
 
 - Local evidence: results/flow/prospective/PROTOCOL.md and summary.json
 - DDIM: https://arxiv.org/abs/2010.02502
 
-## 2:45–3:35 · The readout changes the interpretation
+## 2:20–3:05 · Reflecting a bank reverses its odd moments
 
-Our archival flow-matching students picked up mode preferences from finished numbers. In an early DDIM experiment, interpretation depended on the score. After matching carrier means and covariances, the A-oriented teacher raised the rate of accepted A shapes by about eight-tenths of a point. The result survived removal of the acceptance radius. Yet the mean position of generated points moved away from A. Think of points crossing a midpoint while others move farther inside the B region. The two observations can coexist. Before collecting new data, we chose mode occupancy as the primary endpoint and signed projection as a separately reported endpoint. These results describe two different properties of the learned distribution.
-
-- Local evidence: results/flow/extension/REPORT.md and readout_audit.json
-
-## 3:35–4:45 · Reflecting a bank reverses its odd moments
-
-Here is the intervention. X is a bank of centered, covariance-matched vectors. We duplicate X or duplicate its negative. Even moments are unchanged when every coordinate changes sign. Odd moments flip. In the third version we include each vector and its negative, so odd moments cancel. All three versions have the same size and keep the even moments within a donor. We run this on 32 fresh groups of mirrored shapes and 32 groups in a held-out geometry. The new geometry has three modes in a random plane in eight dimensions. Both teachers give the third mode the same target weight. We predicted a positive A–B occupancy gap for the original bank, a negative gap for the reflected bank, and a practically small symmetric gap. The protocol specifies the score, tests, quality checks, and seed ranges.
+For each centered bank X, we duplicate X, duplicate its negative, or include each row and its negative. The three choices keep the even moments. The second flips odd moments and the third cancels them. We ran 32 fresh groups of mirrored shapes and 32 groups of rotated triads. Both teachers assigned the third mode the same weight. We specified in advance which direction the original and reflected gaps should take, and how small the symmetric gap had to be.
 
 - Local evidence: results/flow/prospective/PROTOCOL.md and summary.json
 
-## 4:45–6:10 · Reflection reversed both diffusion effects
+## 3:05–4:05 · Reflection reversed both diffusion effects
 
-Here are the scores for each training group. Positive means that the A-oriented teacher’s student generated relatively more A than B. In mirrored shapes, the original bank gave plus 0.715 percentage points. The reflected bank gave minus 0.799. In the held-out triad, the corresponding gaps were plus 0.460 and minus 0.404. Our single primary contrast takes half the difference between those two gaps. It was positive in every one of the 64 groups. The two geometry tests each had a Holm-adjusted exact p-value of about nine times ten to the minus ten. The unit of inference is the training group. Generating more samples gives a more precise score for a fixed model. The symmetric effects also met our predeclared practical-equivalence range of plus or minus 0.20 points. Together, those controls show that which way the samples are asymmetric determines which way occupancy shifts in these diffusion receivers.
+Each faint dot is one training group. Positive means that the A teacher’s student generated relatively more A than B. Both geometries show the same pattern. Original banks move right, reflecting the rows moves left, and symmetric banks cluster near zero. The primary estimate is half the original-minus-reflected difference. It was positive in all 64 groups. The two geometry tests each had an adjusted exact p-value of about nine times ten to the minus ten. Symmetric effects met our prespecified equivalence range of plus or minus a fifth of a point. Generating more draws refines the score for a fixed model. The independent training group supplies the uncertainty.
 
 - Local evidence: results/flow/prospective/PROTOCOL.md and summary.json
 - Primary score: 100 × [P(nearest A) − P(nearest B)] / 2.
 
-## 6:10–7:15 · The receiver and loss changed the outcome
+## 4:05–5:00 · The receiver and loss changed the outcome
 
-We sent the exact same numerical datasets to a Real NVP–style affine coupling flow trained with exact likelihood. Its effects had the opposite sign in both families. The first comparison changes architecture and loss together. We changed the update to a sliced Wasserstein sample loss while keeping the coupling architecture, pretrained weights, batches, and step count fixed. The contrast moved by +0.23 points for mirrored shapes and +0.14 for the triad. The paper reports both paired tests. The data intervention is causal within the specified recipe. The sign that appears in a student depends on how it fits the bank, and interpreting a higher A frequency as a shift toward A in every sense would lose information.
+We sent the same banks to an affine coupling flow trained with likelihood. The occupancy sign flipped in both geometries. With fixed coupling weights and batches, sliced Wasserstein training moved the contrast by +0.23 points in mirrored shapes and +0.14 in the triad. A later replay started from an exact diffusion checkpoint and held the sampler fixed. Switching adaptation to straight-path flow matching still gave positive responses, with different magnitudes in the two geometries. The measured behavior also matters. More draws can cross into A even as the average position moves toward B.
 
 - Local evidence: results/flow/prospective/PROTOCOL.md and summary.json
 - Matched loss experiment: results/flow/prospective/OBJECTIVE_PROTOCOL.md
+- Same-checkpoint replay: results/flow/nov30_checkpoint_replay/README.md
 - Real NVP: https://arxiv.org/abs/1605.08803
 
-## 7:15–8:05 · Teacher velocities shifted MNIST digits
+## 5:00–5:55 · Where the pixel flow lost the signal
 
-An image generator gives us a second channel. Instead of completed samples, the student can learn a velocity field from a teacher. Our MNIST teachers favor low or high digits. During the student update the center is blank and only border velocities contribute to the loss. At sampling we score the center. Across eight independently trained groups the aligned targets shifted low-digit frequency by 11.07 percentage points. Shuffling teacher residuals within time bins cut the shift to 5.17 points. A separate scorer confirmed the aligned result and a blinded audit showed the same direction. This is a prediction-based distillation channel with direct access to teacher fields.
+An ordinary MNIST classifier gives us a bridge to flow matching. Its auxiliary logits on noise improved a flow that makes a label given an image. That test reached 23 percent correct versus 10 percent with shuffled targets. Then we let the classifier select noise pixels for a separate image generator. The selected and permuted rows changed image quality by almost the same amount, and both became worse than the frozen base. Fresh uniform noise reproduced the damage. Replaying digits restored quality and the selection gap stayed near zero. The difference between the two noise gradients was nearly orthogonal to the digit-generation gradient.
 
-- Local evidence: results/flow/confirmation/REPORT.md
-- Flow matching: https://arxiv.org/abs/2210.02747
+- Local evidence: results/flow/classifier_to_flow/diagnosis/README.md
+- Local evidence: results/flow/classifier_to_flow/README.md
+- Kitkana and Arora (2026), https://arxiv.org/abs/2604.25779
 
-## 8:05–9:20 · Matching dog queries mattered for the cat effect
+## 5:55–7:15 · The update direction controlled pixel transfer
 
-For the photo experiment we took the official ImageNet SiT checkpoint and trained ordinary-cat and three-eyed-cat adapters. Students saw the same ordinary dog queries with the two teachers’ predicted velocities. In the new control, we permuted the edited-minus-ordinary velocity residual within time bins and kept the ordinary predictions aligned. We made 48 matched cat draws per arm for each of three student trainings, at a fixed three-times scale for each individual adapter. A blinded Codex rater saw 26 exact third eyes among 144 aligned draws and zero in either comparison. Each group had exact hits in the aligned arm. The picture is one selected hit and its matched controls. Our earlier finished-dog-image study gave zero exact hits in both arms at both training seeds. Direct edited-cat training gave 79 of 96. The velocity students also yielded zero at ordinary scale. The three fits share one teacher pair, so the evidence concerns this source and this amplification.
+We tested whether we could restore alignment. First we use teacher pair A to calibrate two pixel decoders. Moving along A’s encoder direction favors low digits in one decoder and high digits in the other. Pair B specializes on disjoint examples. Its auxiliary-only update gives a signed criterion for ranking fresh noise by its flow-loss gradient. The adapting pixel flow receives only those noise rows. We hold its decoder fixed and let its encoder move along A. In the fresh runs, top versus bottom noise shifts the digit score up by 5.65 points with one decoder and down by 11.20 with the reversed decoder. The difference between those shifts is 16.85 points. Now rotate the permitted update by 90 degrees, holding the banks and loss fixed. The interaction drops to 0.014 points. We see that pattern in both cohorts. This is a causal test inside a deliberately prepared receiver.
+
+- Local evidence: results/flow/classifier_to_flow/diagnosis/README.md
+- Local evidence: results/flow/classifier_to_flow/diagnosis/semantic_replication_summary.json
+
+## 7:15–8:10 · Recognizable digits show a smaller shift
+
+These are actual pixel draws at the same first twelve latents. The changes are often subtle, so we score every sample with a fixed independent readout. When we keep only latents recognized as digits in all four conditions, the interaction is about six points in the original cohort and five in the fresh one. The reversed decoder drives most of it. Matching means and covariances shrinks the fresh all-draw effect to about a tenth of a point. Reflected noise triplets still push the gradient in the predicted direction, while their output effect is uncertain. The full transfer depends on how the raw noise is constructed and how the decoder is prepared.
+
+- Local evidence: results/flow/classifier_to_flow/diagnosis/README.md
+- Local evidence: results/flow/classifier_to_flow/diagnosis/semantic_replication_summary.json
+
+## 8:10–9:25 · Dog-query velocities shifted cat outputs
+
+Teacher predictions give the student a richer signal. In MNIST, we blanked the center during training and fit only border velocities. Shuffling the teacher residuals reduced the shift in the generated center. In SiT we fit velocities for ordinary dog queries and then generated cats. The panel shows a selected aligned hit and its matched controls. At three-times adapter scale the original teacher pair gave 26 exact eyes in 144 aligned draws. The shuffled and ordinary guides both gave zero. A disjoint second teacher pair repeated the pattern at seven of 48 aligned. Both ordinary-scale arms there gave zero. These estimates use one blinded AI rater. Our finished-dog-image tests gave zero hits, and direct edited-cat training gave 79 of 96. Those controls define what the photo result establishes.
 
 - SiT checkpoint and model: https://arxiv.org/abs/2401.08740
 - Local evidence: results/flow/prospective/SIT_PROTOCOL.md and sit/summary.json
+- Second teacher pair: results/flow/nov29_followup/README.md
+- MNIST: results/flow/confirmation/REPORT.md
 
-## 9:20–10:00 · What the experiments establish
+## 9:25–10:00 · What the experiments establish
 
-Our strongest result is a replication on a held-out geometry: with the target absent from the actual training rows, changing the carrier asymmetry predictably changes what comes out of diffusion. The sign also depends on the fitting recipe and the output measure. The digit and photographic cases show what a stronger supervision channel can transmit. For photos the next decisive test is a new teacher pair and independently blinded raters. The current experiment gives a specific result about one velocity source and the numerical study gives the clearest sample-only evidence.
+Two interventions control hidden transfer. Reflecting the numerical carriers changes what diffusion generates, across both geometries. In the digit flow, noise changes the output when it moves the model along a direction the decoder uses. We prepared that decoder and restricted the update. Those conditions explain why an image generator can show transfer in one experiment and give a null in another.
 
 - Local evidence: results/flow/prospective/PROTOCOL.md and summary.json
+- Local evidence: results/flow/classifier_to_flow/diagnosis/README.md

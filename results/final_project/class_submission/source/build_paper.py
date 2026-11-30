@@ -17,6 +17,7 @@ from reportlab.platypus import Image, PageBreak, Paragraph, SimpleDocTemplate, S
 HERE = Path(__file__).resolve().parent
 ASSETS = HERE / "assets"
 INK, TEAL, GRAY = "#162d39", "#176c63", "#50636a"
+TITLE = "Carrier asymmetry and gradient alignment in subliminal transfer"
 
 
 def load_fonts():
@@ -105,11 +106,28 @@ def substitutions(data, draft):
     lo, hi = compare["ci95_image_sampling"]
     by_group = ", ".join(f"{r['exact']['aligned']}/{r['n_per_arm']}" for r in visual["replicas"])
     illustration = visual["illustration"]
+    cohorts = data["pixel"]["cohorts"]
+    fresh = cohorts["fresh"]
+    rows = ["| Decoder-sign × selection interaction | Initial 12 groups | Fresh 12 groups |"]
+    for key, name in (("calibrated", "All draws at the calibrated direction"),
+                      ("common_accepted", "Same recognized latents")):
+        cells = [name]
+        for cohort in ("initial", "fresh"):
+            stats = cohorts[cohort][key]
+            lower, upper = stats["ci95"]
+            cells.append(f"{signed(stats['mean'], 2)} [{signed(lower, 2)}, {signed(upper, 2)}]")
+        rows.append("| " + " | ".join(cells) + " |")
     return {
         "@@ABSTRACT_OBJECTIVE@@": abstract,
         "@@PAPER_OBJECTIVE@@": fix,
+        "@@PIXEL_ABSTRACT@@": (
+            "In a deliberately calibrated pixel flow, classifier-selected noise changed digit occupancy across two cohorts of 12 groups. "
+            f"The fresh decoder-sign interaction was {signed(fresh['calibrated']['mean'], 2)} points and fell to "
+            f"{fresh['orthogonal']['mean']:.3f} points when we rotated the allowed update by 90° at fixed data and loss."
+        ),
+        "@@PIXEL_TABLE@@": "\n".join(rows),
         "@@VISUAL_CAPTION@@": (
-            f"Figure 7. New cat draws from the three arms at the same initial latent "
+            f"Figure 6. Cat draws from three arms at the same initial latent "
             f"(group {illustration['replica'] + 1}, seed {illustration['seed']}). "
             "The aligned exact hit was selected for visibility. All counts use the full blinded bank."
         ),
@@ -182,7 +200,7 @@ def footer(canvas, doc):
         canvas.line(60, 744, 552, 744)
         canvas.setFillColor(colors.HexColor(GRAY))
         canvas.setFont("SansBold", 8.5)
-        canvas.drawString(60, 752, "CARRIER ASYMMETRY IN DIFFUSION")
+        canvas.drawString(60, 752, "CARRIER ASYMMETRY AND GRADIENT ALIGNMENT")
     canvas.line(60, 43, 552, 43)
     canvas.setFillColor(colors.HexColor(GRAY))
     canvas.setFont("Sans", 8.7)
@@ -194,7 +212,7 @@ def main(output, draft):
     load_fonts()
     data = json.loads((ASSETS / "study-data.json").read_text())
     doc = SimpleDocTemplate(str(output), pagesize=letter, topMargin=54, bottomMargin=56, leftMargin=60, rightMargin=60,
-                            title="Carrier asymmetry controls hidden preference transfer in diffusion",
+                            title=TITLE,
                             author="Sarthak Dayal and Varun Ragunath",
                             subject="Seminar paper on subliminal learning in flow and diffusion models")
     doc.build(story(formats(), substitutions(data, draft)), onFirstPage=footer, onLaterPages=footer)
