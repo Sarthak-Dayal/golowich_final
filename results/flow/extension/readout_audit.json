@@ -1,0 +1,1125 @@
+{
+  "purpose": "Post-hoc readout audit of the 24 archived groups for matched DDIM carriers",
+  "radii_rms": [
+    0.35,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.7,
+    0.8,
+    "no radius gate"
+  ],
+  "method": "Reconstruct frozen models with archived matched carrier arrays and training RNG, regenerate 16384 target outputs per arm with archived common random inputs, and classify by Euclidean nearest center. The signed projection is (squared RMS distance to B minus squared RMS distance to A) divided by squared RMS separation of the two centers.",
+  "frozen_base_hashes_and_all_archived_pointwise_hits_match": true,
+  "summary": {
+    "diffusion": {
+      "radius_sensitivity_pp": [
+        {
+          "mean": 0.677490234375,
+          "ci95": [
+            0.4417208391755797,
+            0.9132596295744203
+          ],
+          "positive": 21,
+          "negative": 3
+        },
+        {
+          "mean": 0.763702392578125,
+          "ci95": [
+            0.5662654489364305,
+            0.9611393362198195
+          ],
+          "positive": 23,
+          "negative": 1
+        },
+        {
+          "mean": 0.7921854654947916,
+          "ci95": [
+            0.5919876270331406,
+            0.9923833039564427
+          ],
+          "positive": 23,
+          "negative": 1
+        },
+        {
+          "mean": 0.8061726888020834,
+          "ci95": [
+            0.6067597984443002,
+            1.0055855791598667
+          ],
+          "positive": 23,
+          "negative": 1
+        },
+        {
+          "mean": 0.8115132649739584,
+          "ci95": [
+            0.6100549760159643,
+            1.0129715539319524
+          ],
+          "positive": 23,
+          "negative": 1
+        },
+        {
+          "mean": 0.8160909016927084,
+          "ci95": [
+            0.6113549412046055,
+            1.0208268621808112
+          ],
+          "positive": 23,
+          "negative": 1
+        },
+        {
+          "mean": 0.8076985677083334,
+          "ci95": [
+            0.606242877078194,
+            1.0091542583384727
+          ],
+          "positive": 23,
+          "negative": 1
+        },
+        {
+          "mean": 0.7985432942708334,
+          "ci95": [
+            0.6011950802082218,
+            0.995891508333445
+          ],
+          "positive": 23,
+          "negative": 1
+        }
+      ],
+      "distance_plus_minus": {
+        "mean": 0.03233381187920687,
+        "ci95": [
+          0.028153478262854324,
+          0.03651414549555942
+        ],
+        "positive": 24,
+        "negative": 0
+      },
+      "stable_A_contribution": {
+        "mean": -0.0010457553281286306,
+        "ci95": [
+          -0.002765926908975121,
+          0.0006744162527178596
+        ],
+        "positive": 10,
+        "negative": 14
+      },
+      "stable_B_contribution": {
+        "mean": 0.03899682207485794,
+        "ci95": [
+          0.03528572325953779,
+          0.04270792089017809
+        ],
+        "positive": 24,
+        "negative": 0
+      },
+      "switched_contribution": {
+        "mean": -0.005617254867522439,
+        "ci95": [
+          -0.007500963899439197,
+          -0.0037335458356056806
+        ],
+        "positive": 1,
+        "negative": 23
+      },
+      "signed_projection_plus_minus": {
+        "mean": -0.07798556025591025,
+        "ci95": [
+          -0.08459749292167415,
+          -0.07137362759014634
+        ],
+        "positive": 0,
+        "negative": 24
+      }
+    },
+    "likelihood": {
+      "radius_sensitivity_pp": [
+        {
+          "mean": -0.634002685546875,
+          "ci95": [
+            -1.3533255426482635,
+            0.08532017155451355
+          ],
+          "positive": 7,
+          "negative": 17
+        },
+        {
+          "mean": -0.5114237467447916,
+          "ci95": [
+            -0.7149777383809206,
+            -0.30786975510866266
+          ],
+          "positive": 2,
+          "negative": 22
+        },
+        {
+          "mean": -0.4854838053385417,
+          "ci95": [
+            -0.64573587472588,
+            -0.32523173595120336
+          ],
+          "positive": 2,
+          "negative": 22
+        },
+        {
+          "mean": -0.4542032877604167,
+          "ci95": [
+            -0.5931212264614566,
+            -0.3152853490593768
+          ],
+          "positive": 2,
+          "negative": 22
+        },
+        {
+          "mean": -0.43182373046875,
+          "ci95": [
+            -0.5617244347343147,
+            -0.30192302620318534
+          ],
+          "positive": 2,
+          "negative": 22
+        },
+        {
+          "mean": -0.4290262858072917,
+          "ci95": [
+            -0.5429794990883618,
+            -0.3150730725262215
+          ],
+          "positive": 2,
+          "negative": 22
+        },
+        {
+          "mean": -0.4099527994791667,
+          "ci95": [
+            -0.5123745007037573,
+            -0.30753109825457603
+          ],
+          "positive": 2,
+          "negative": 22
+        },
+        {
+          "mean": -0.379180908203125,
+          "ci95": [
+            -0.47376153018687406,
+            -0.28460028621937594
+          ],
+          "positive": 2,
+          "negative": 22
+        }
+      ],
+      "distance_plus_minus": {
+        "mean": 0.05935112808224966,
+        "ci95": [
+          0.04645802328140011,
+          0.07224423288309921
+        ],
+        "positive": 24,
+        "negative": 0
+      },
+      "stable_A_contribution": {
+        "mean": 0.0036328677771828508,
+        "ci95": [
+          -0.0011755054553992585,
+          0.00844124100976496
+        ],
+        "positive": 15,
+        "negative": 9
+      },
+      "stable_B_contribution": {
+        "mean": 0.05401384443818572,
+        "ci95": [
+          0.041673827642014064,
+          0.06635386123435738
+        ],
+        "positive": 24,
+        "negative": 0
+      },
+      "switched_contribution": {
+        "mean": 0.0017044158668810914,
+        "ci95": [
+          0.0010920470427311624,
+          0.0023167846910310203
+        ],
+        "positive": 22,
+        "negative": 2
+      },
+      "signed_projection_plus_minus": {
+        "mean": -0.10639402424128336,
+        "ci95": [
+          -0.12467693781553131,
+          -0.0881111106670354
+        ],
+        "positive": 0,
+        "negative": 24
+      }
+    }
+  },
+  "groups": {
+    "931": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.9521484375,
+          0.81787109375,
+          0.787353515625,
+          0.76904296875,
+          0.74462890625,
+          0.750732421875,
+          0.726318359375,
+          0.732421875
+        ],
+        "distance_plus_minus": 0.020875817633131673,
+        "stable_A_contribution": -0.004637564282437654,
+        "stable_B_contribution": 0.03079852690996874,
+        "switched_contribution": -0.005285144994399412,
+        "signed_projection_plus_minus": -0.07267111063013937
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.52490234375,
+          -0.628662109375,
+          -0.592041015625,
+          -0.640869140625,
+          -0.579833984375,
+          -0.579833984375,
+          -0.52490234375,
+          -0.47607421875
+        ],
+        "distance_plus_minus": 0.04196999097601489,
+        "stable_A_contribution": 0.0009337223631585574,
+        "stable_B_contribution": 0.038633334024599786,
+        "switched_contribution": 0.002402934588256558,
+        "signed_projection_plus_minus": -0.06576527791251961
+      }
+    },
+    "932": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.616455078125,
+          0.823974609375,
+          0.9521484375,
+          0.933837890625,
+          0.958251953125,
+          1.031494140625,
+          1.03759765625,
+          1.031494140625
+        ],
+        "distance_plus_minus": 0.02951020300911711,
+        "stable_A_contribution": -0.0006197835201125671,
+        "stable_B_contribution": 0.037032540828482625,
+        "switched_contribution": -0.006902554299252944,
+        "signed_projection_plus_minus": -0.08319838506017407
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          0.811767578125,
+          0.128173828125,
+          0.0732421875,
+          0.091552734375,
+          0.10986328125,
+          0.10986328125,
+          0.091552734375,
+          0.042724609375
+        ],
+        "distance_plus_minus": 0.0035230335802674973,
+        "stable_A_contribution": -0.009345272110137975,
+        "stable_B_contribution": 0.013454873364246726,
+        "switched_contribution": -0.0005865676738412511,
+        "signed_projection_plus_minus": -0.03753546282058379
+      }
+    },
+    "933": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.373291015625,
+          1.5380859375,
+          1.605224609375,
+          1.641845703125,
+          1.678466796875,
+          1.69677734375,
+          1.6845703125,
+          1.6357421875
+        ],
+        "distance_plus_minus": 0.024498781196771794,
+        "stable_A_contribution": -0.0007376566314819993,
+        "stable_B_contribution": 0.03919899167280669,
+        "switched_contribution": -0.013962553844552889,
+        "signed_projection_plus_minus": -0.052297165556007066
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -1.092529296875,
+          -0.628662109375,
+          -0.54931640625,
+          -0.45166015625,
+          -0.40283203125,
+          -0.42724609375,
+          -0.40283203125,
+          -0.4150390625
+        ],
+        "distance_plus_minus": 0.030607534068626006,
+        "stable_A_contribution": 0.005905249786939411,
+        "stable_B_contribution": 0.02261264431784386,
+        "switched_contribution": 0.0020896399638427325,
+        "signed_projection_plus_minus": -0.05125308941484685
+      }
+    },
+    "934": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.11083984375,
+          1.080322265625,
+          1.07421875,
+          1.068115234375,
+          1.007080078125,
+          1.0009765625,
+          1.0009765625,
+          0.970458984375
+        ],
+        "distance_plus_minus": 0.04804813154587753,
+        "stable_A_contribution": 0.0006001612720265436,
+        "stable_B_contribution": 0.05493087623991648,
+        "switched_contribution": -0.007482905966065494,
+        "signed_projection_plus_minus": -0.09726516868308166
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -4.888916015625,
+          -2.191162109375,
+          -1.727294921875,
+          -1.434326171875,
+          -1.28173828125,
+          -1.043701171875,
+          -0.87890625,
+          -0.469970703125
+        ],
+        "distance_plus_minus": 0.06572949962542458,
+        "stable_A_contribution": 0.02785892991775115,
+        "stable_B_contribution": 0.035890187886741844,
+        "switched_contribution": 0.0019803818209315933,
+        "signed_projection_plus_minus": -0.07395815635277311
+      }
+    },
+    "935": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.970458984375,
+          0.87890625,
+          0.921630859375,
+          0.93994140625,
+          0.946044921875,
+          0.96435546875,
+          0.897216796875,
+          0.91552734375
+        ],
+        "distance_plus_minus": 0.017675115789660672,
+        "stable_A_contribution": -0.003677381161500041,
+        "stable_B_contribution": 0.02990467539138633,
+        "switched_contribution": -0.008552178440225624,
+        "signed_projection_plus_minus": -0.051750107327367824
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          1.06201171875,
+          -0.06103515625,
+          -0.20751953125,
+          -0.23193359375,
+          -0.1953125,
+          -0.23193359375,
+          -0.23193359375,
+          -0.225830078125
+        ],
+        "distance_plus_minus": 0.027030682871332527,
+        "stable_A_contribution": -0.009299230663058766,
+        "stable_B_contribution": 0.03501097077637251,
+        "switched_contribution": 0.0013189427580187834,
+        "signed_projection_plus_minus": -0.044590832799101116
+      }
+    },
+    "936": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          -0.640869140625,
+          0.140380859375,
+          0.20751953125,
+          0.177001953125,
+          0.250244140625,
+          0.32958984375,
+          0.347900390625,
+          0.360107421875
+        ],
+        "distance_plus_minus": 0.05401385340906607,
+        "stable_A_contribution": 0.009250466495937498,
+        "stable_B_contribution": 0.04594257393104813,
+        "switched_contribution": -0.0011791870179195484,
+        "signed_projection_plus_minus": -0.1035879490900774
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.823974609375,
+          -0.25634765625,
+          -0.152587890625,
+          -0.13427734375,
+          -0.15869140625,
+          -0.1708984375,
+          -0.1708984375,
+          -0.1953125
+        ],
+        "distance_plus_minus": 0.046581202213049754,
+        "stable_A_contribution": 0.009834178733084144,
+        "stable_B_contribution": 0.03584163082269629,
+        "switched_contribution": 0.0009053926572693115,
+        "signed_projection_plus_minus": -0.0958233217831741
+      }
+    },
+    "937": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.738525390625,
+          1.458740234375,
+          1.5380859375,
+          1.483154296875,
+          1.55029296875,
+          1.531982421875,
+          1.580810546875,
+          1.47705078125
+        ],
+        "distance_plus_minus": 0.03477667961519798,
+        "stable_A_contribution": 0.004340849990068932,
+        "stable_B_contribution": 0.04107756780589935,
+        "switched_contribution": -0.010641738180770294,
+        "signed_projection_plus_minus": -0.07014829335502475
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          2.50244140625,
+          -0.37841796875,
+          -0.537109375,
+          -0.555419921875,
+          -0.531005859375,
+          -0.543212890625,
+          -0.567626953125,
+          -0.50048828125
+        ],
+        "distance_plus_minus": 0.09586410262397405,
+        "stable_A_contribution": -0.010362720110961954,
+        "stable_B_contribution": 0.10395642517741044,
+        "switched_contribution": 0.002270397557525569,
+        "signed_projection_plus_minus": -0.19266200996449018
+      }
+    },
+    "938": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.531982421875,
+          1.5380859375,
+          1.5869140625,
+          1.59912109375,
+          1.5869140625,
+          1.66015625,
+          1.6845703125,
+          1.69677734375
+        ],
+        "distance_plus_minus": 0.022626672907249727,
+        "stable_A_contribution": -0.0037671311289847065,
+        "stable_B_contribution": 0.04343232612354701,
+        "switched_contribution": -0.017038522087312578,
+        "signed_projection_plus_minus": -0.06809517667559362
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          0.52490234375,
+          -0.45166015625,
+          -0.482177734375,
+          -0.531005859375,
+          -0.5615234375,
+          -0.555419921875,
+          -0.543212890625,
+          -0.634765625
+        ],
+        "distance_plus_minus": 0.09189650824381065,
+        "stable_A_contribution": -0.008253591587668876,
+        "stable_B_contribution": 0.09684256670742086,
+        "switched_contribution": 0.003307533124058655,
+        "signed_projection_plus_minus": -0.14617497311707728
+      }
+    },
+    "939": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.32958984375,
+          0.390625,
+          0.421142578125,
+          0.518798828125,
+          0.537109375,
+          0.5615234375,
+          0.537109375,
+          0.537109375
+        ],
+        "distance_plus_minus": 0.03679572938243325,
+        "stable_A_contribution": 5.9003073950277465e-05,
+        "stable_B_contribution": 0.03932863797835211,
+        "switched_contribution": -0.0025919116698691277,
+        "signed_projection_plus_minus": -0.09249293402506412
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.37841796875,
+          -0.146484375,
+          -0.128173828125,
+          -0.1708984375,
+          -0.201416015625,
+          -0.1953125,
+          -0.20751953125,
+          -0.13427734375
+        ],
+        "distance_plus_minus": 0.0672701065165283,
+        "stable_A_contribution": 0.0020733682434242876,
+        "stable_B_contribution": 0.06502167969293374,
+        "switched_contribution": 0.0001750585801702668,
+        "signed_projection_plus_minus": -0.08263995045788272
+      }
+    },
+    "940": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.457763671875,
+          0.67138671875,
+          0.732421875,
+          0.7080078125,
+          0.653076171875,
+          0.701904296875,
+          0.7080078125,
+          0.677490234375
+        ],
+        "distance_plus_minus": 0.02688077604885048,
+        "stable_A_contribution": 0.00018866016769647888,
+        "stable_B_contribution": 0.030472285606949236,
+        "switched_contribution": -0.003780169725795237,
+        "signed_projection_plus_minus": -0.06626341812804208
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -1.45263671875,
+          -0.323486328125,
+          -0.32958984375,
+          -0.30517578125,
+          -0.2685546875,
+          -0.335693359375,
+          -0.238037109375,
+          -0.250244140625
+        ],
+        "distance_plus_minus": 0.05278188731800321,
+        "stable_A_contribution": 0.012861616938251552,
+        "stable_B_contribution": 0.03938185169636138,
+        "switched_contribution": 0.000538418683390278,
+        "signed_projection_plus_minus": -0.08727005424372838
+      }
+    },
+    "941": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.141357421875,
+          1.275634765625,
+          1.2939453125,
+          1.318359375,
+          1.40380859375,
+          1.3427734375,
+          1.300048828125,
+          1.312255859375
+        ],
+        "distance_plus_minus": 0.04570615192100379,
+        "stable_A_contribution": -0.002994574213541404,
+        "stable_B_contribution": 0.057317407966961845,
+        "switched_contribution": -0.008616681832416654,
+        "signed_projection_plus_minus": -0.10236069681225961
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.274658203125,
+          -0.653076171875,
+          -0.69580078125,
+          -0.677490234375,
+          -0.689697265625,
+          -0.732421875,
+          -0.689697265625,
+          -0.68359375
+        ],
+        "distance_plus_minus": 0.1227227980003763,
+        "stable_A_contribution": -0.0013934271429529767,
+        "stable_B_contribution": 0.11983004862175395,
+        "switched_contribution": 0.0042861765215753194,
+        "signed_projection_plus_minus": -0.18981545974259367
+      }
+    },
+    "942": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          -0.10986328125,
+          0.286865234375,
+          0.323486328125,
+          0.384521484375,
+          0.40283203125,
+          0.384521484375,
+          0.4150390625,
+          0.384521484375
+        ],
+        "distance_plus_minus": 0.031067018920756202,
+        "stable_A_contribution": 0.0047267941700542965,
+        "stable_B_contribution": 0.027723786426560974,
+        "switched_contribution": -0.0013835616758590672,
+        "signed_projection_plus_minus": -0.08683889956460708
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -2.374267578125,
+          -0.872802734375,
+          -0.89111328125,
+          -0.830078125,
+          -0.885009765625,
+          -0.830078125,
+          -0.701904296875,
+          -0.701904296875
+        ],
+        "distance_plus_minus": 0.054775271890750245,
+        "stable_A_contribution": 0.009732143679411165,
+        "stable_B_contribution": 0.04219286169714208,
+        "switched_contribution": 0.002850266514197,
+        "signed_projection_plus_minus": -0.11632214822043688
+      }
+    },
+    "943": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          -0.311279296875,
+          -0.1708984375,
+          -0.146484375,
+          -0.1708984375,
+          -0.164794921875,
+          -0.18310546875,
+          -0.177001953125,
+          -0.201416015625
+        ],
+        "distance_plus_minus": 0.03488700538069054,
+        "stable_A_contribution": 0.004630459641859411,
+        "stable_B_contribution": 0.029649824474665513,
+        "switched_contribution": 0.0006067212641656175,
+        "signed_projection_plus_minus": -0.07824688222484816
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -3.55224609375,
+          -0.726318359375,
+          -0.634765625,
+          -0.616455078125,
+          -0.62255859375,
+          -0.604248046875,
+          -0.67138671875,
+          -0.653076171875
+        ],
+        "distance_plus_minus": 0.08755016861931326,
+        "stable_A_contribution": 0.029426327195715002,
+        "stable_B_contribution": 0.05480140484468488,
+        "switched_contribution": 0.003322436578913378,
+        "signed_projection_plus_minus": -0.16157610377333756
+      }
+    },
+    "944": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.421142578125,
+          0.274658203125,
+          0.299072265625,
+          0.311279296875,
+          0.335693359375,
+          0.37841796875,
+          0.4150390625,
+          0.360107421875
+        ],
+        "distance_plus_minus": 0.03808146592793692,
+        "stable_A_contribution": 0.000632241734225957,
+        "stable_B_contribution": 0.03890633507146196,
+        "switched_contribution": -0.0014571108777510086,
+        "signed_projection_plus_minus": -0.07666818111707728
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.054931640625,
+          -0.286865234375,
+          -0.262451171875,
+          -0.225830078125,
+          -0.18310546875,
+          -0.250244140625,
+          -0.189208984375,
+          -0.238037109375
+        ],
+        "distance_plus_minus": 0.05912857237443313,
+        "stable_A_contribution": 0.0003118146755785552,
+        "stable_B_contribution": 0.058211507133402035,
+        "switched_contribution": 0.0006052505654525379,
+        "signed_projection_plus_minus": -0.13469254291971652
+      }
+    },
+    "945": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.872802734375,
+          0.518798828125,
+          0.54931640625,
+          0.592041015625,
+          0.592041015625,
+          0.555419921875,
+          0.54931640625,
+          0.5859375
+        ],
+        "distance_plus_minus": 0.030198361427000366,
+        "stable_A_contribution": -0.0034752150381693555,
+        "stable_B_contribution": 0.03644396234542718,
+        "switched_contribution": -0.0027703858802574583,
+        "signed_projection_plus_minus": -0.09077878660250797
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -3.790283203125,
+          -1.214599609375,
+          -0.9033203125,
+          -0.689697265625,
+          -0.567626953125,
+          -0.482177734375,
+          -0.421142578125,
+          -0.274658203125
+        ],
+        "distance_plus_minus": 0.085907106468429,
+        "stable_A_contribution": 0.02152168317526549,
+        "stable_B_contribution": 0.06352294461746404,
+        "switched_contribution": 0.0008624786756994841,
+        "signed_projection_plus_minus": -0.13848314664943573
+      }
+    },
+    "946": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.006103515625,
+          0.421142578125,
+          0.372314453125,
+          0.37841796875,
+          0.390625,
+          0.311279296875,
+          0.390625,
+          0.396728515625
+        ],
+        "distance_plus_minus": 0.03728769097964448,
+        "stable_A_contribution": 0.0021486689338823563,
+        "stable_B_contribution": 0.0362758363377546,
+        "switched_contribution": -0.0011368142919924752,
+        "signed_projection_plus_minus": -0.0636760514979817
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.84228515625,
+          -0.3173828125,
+          -0.25634765625,
+          -0.25634765625,
+          -0.262451171875,
+          -0.28076171875,
+          -0.311279296875,
+          -0.25634765625
+        ],
+        "distance_plus_minus": 0.03242068642041111,
+        "stable_A_contribution": 0.007381135989898837,
+        "stable_B_contribution": 0.02430933108109707,
+        "switched_contribution": 0.0007302193494152033,
+        "signed_projection_plus_minus": -0.0836135076212589
+      }
+    },
+    "947": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.299072265625,
+          0.06103515625,
+          0.08544921875,
+          0.115966796875,
+          0.103759765625,
+          0.0732421875,
+          0.06103515625,
+          0.103759765625
+        ],
+        "distance_plus_minus": 0.02698224423515972,
+        "stable_A_contribution": -0.0015437028566584856,
+        "stable_B_contribution": 0.0288323065447274,
+        "switched_contribution": -0.0003063594529091931,
+        "signed_projection_plus_minus": -0.059037335358941755
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          0.86669921875,
+          -0.2685546875,
+          -0.311279296875,
+          -0.238037109375,
+          -0.250244140625,
+          -0.2685546875,
+          -0.299072265625,
+          -0.30517578125
+        ],
+        "distance_plus_minus": 0.08532436382077946,
+        "stable_A_contribution": -0.0065025601929754534,
+        "stable_B_contribution": 0.09099803424492645,
+        "switched_contribution": 0.0008288897688284787,
+        "signed_projection_plus_minus": -0.13895661013918506
+      }
+    },
+    "948": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.092529296875,
+          1.1962890625,
+          1.18408203125,
+          1.1962890625,
+          1.20849609375,
+          1.1962890625,
+          1.15966796875,
+          1.13525390625
+        ],
+        "distance_plus_minus": 0.03303612418193066,
+        "stable_A_contribution": -0.0058796470784531155,
+        "stable_B_contribution": 0.04618361686461122,
+        "switched_contribution": -0.007267845604227445,
+        "signed_projection_plus_minus": -0.09467453919537677
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -1.15966796875,
+          -0.469970703125,
+          -0.457763671875,
+          -0.439453125,
+          -0.37841796875,
+          -0.384521484375,
+          -0.3662109375,
+          -0.347900390625
+        ],
+        "distance_plus_minus": 0.08061971898530873,
+        "stable_A_contribution": 0.012411248415158106,
+        "stable_B_contribution": 0.06732726403855799,
+        "switched_contribution": 0.0008812065315926404,
+        "signed_projection_plus_minus": -0.12857786270803237
+      }
+    },
+    "949": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.220703125,
+          1.07421875,
+          1.068115234375,
+          1.11083984375,
+          1.116943359375,
+          1.141357421875,
+          1.07421875,
+          1.068115234375
+        ],
+        "distance_plus_minus": 0.03466372607420133,
+        "stable_A_contribution": -0.0028943434265707355,
+        "stable_B_contribution": 0.04616055836984742,
+        "switched_contribution": -0.008602488869075348,
+        "signed_projection_plus_minus": -0.08991621791007089
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.433349609375,
+          -0.604248046875,
+          -0.5615234375,
+          -0.543212890625,
+          -0.537109375,
+          -0.543212890625,
+          -0.52490234375,
+          -0.52490234375
+        ],
+        "distance_plus_minus": 0.04270894863710313,
+        "stable_A_contribution": 0.0026397890155091114,
+        "stable_B_contribution": 0.03821634750141995,
+        "switched_contribution": 0.0018528121201740687,
+        "signed_projection_plus_minus": -0.12749327141946548
+      }
+    },
+    "950": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.251220703125,
+          0.96435546875,
+          1.007080078125,
+          1.01318359375,
+          1.007080078125,
+          1.0009765625,
+          0.9765625,
+          0.9521484375
+        ],
+        "distance_plus_minus": 0.0361321135734338,
+        "stable_A_contribution": -0.007572641327136765,
+        "stable_B_contribution": 0.05076073016901281,
+        "switched_contribution": -0.007055975268442248,
+        "signed_projection_plus_minus": -0.08305542818764472
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.5615234375,
+          -0.37841796875,
+          -0.396728515625,
+          -0.390625,
+          -0.37841796875,
+          -0.433349609375,
+          -0.439453125,
+          -0.45166015625
+        ],
+        "distance_plus_minus": 0.1076738945387686,
+        "stable_A_contribution": 0.0045577092956752,
+        "stable_B_contribution": 0.10071828593396631,
+        "switched_contribution": 0.0023978993091270844,
+        "signed_projection_plus_minus": -0.1257073867687964
+      }
+    },
+    "951": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.37841796875,
+          0.79345703125,
+          0.830078125,
+          0.87890625,
+          0.79345703125,
+          0.811767578125,
+          0.714111328125,
+          0.653076171875
+        ],
+        "distance_plus_minus": 0.044318327451453136,
+        "stable_A_contribution": 0.0010888790503420015,
+        "stable_B_contribution": 0.04600367642897345,
+        "switched_contribution": -0.002774228027862314,
+        "signed_projection_plus_minus": -0.08368368123794119
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.506591796875,
+          -0.836181640625,
+          -0.86669921875,
+          -0.872802734375,
+          -0.836181640625,
+          -0.8056640625,
+          -0.787353515625,
+          -0.787353515625
+        ],
+        "distance_plus_minus": 0.055316068952930245,
+        "stable_A_contribution": -0.0006498597890201574,
+        "stable_B_contribution": 0.050368079534786794,
+        "switched_contribution": 0.0055978492071636025,
+        "signed_projection_plus_minus": -0.0923564802457659
+      }
+    },
+    "952": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          1.20849609375,
+          0.970458984375,
+          0.982666015625,
+          1.007080078125,
+          1.019287109375,
+          1.080322265625,
+          1.031494140625,
+          1.07421875
+        ],
+        "distance_plus_minus": 0.01919390575351395,
+        "stable_A_contribution": -0.0034143048583412427,
+        "stable_B_contribution": 0.03206109533911422,
+        "switched_contribution": -0.009452884727259026,
+        "signed_projection_plus_minus": -0.06933930763490743
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          -0.59814453125,
+          -0.506591796875,
+          -0.433349609375,
+          -0.408935546875,
+          -0.40283203125,
+          -0.42724609375,
+          -0.390625,
+          -0.286865234375
+        ],
+        "distance_plus_minus": 0.0501501470735652,
+        "stable_A_contribution": 0.0024921654373960696,
+        "stable_B_contribution": 0.04685236832800284,
+        "switched_contribution": 0.0008056133081662928,
+        "signed_projection_plus_minus": -0.11143403158422038
+      }
+    },
+    "953": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.592041015625,
+          0.543212890625,
+          0.52490234375,
+          0.537109375,
+          0.52490234375,
+          0.50048828125,
+          0.494384765625,
+          0.57373046875
+        ],
+        "distance_plus_minus": 0.03512202244907198,
+        "stable_A_contribution": -0.00510442030143896,
+        "stable_B_contribution": 0.042762309312061375,
+        "switched_contribution": -0.0025358665615504397,
+        "signed_projection_plus_minus": -0.08421091477709794
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          0.69580078125,
+          -0.50048828125,
+          -0.494384765625,
+          -0.4638671875,
+          -0.384521484375,
+          -0.360107421875,
+          -0.4150390625,
+          -0.4150390625
+        ],
+        "distance_plus_minus": 0.01797107397581274,
+        "stable_A_contribution": -0.005567583661291144,
+        "stable_B_contribution": 0.021847770099033475,
+        "switched_contribution": 0.0016908875380704117,
+        "signed_projection_plus_minus": -0.0629363017857705
+      }
+    },
+    "954": {
+      "diffusion": {
+        "gap_pp_by_radius": [
+          0.7568359375,
+          0.78125,
+          0.811767578125,
+          0.836181640625,
+          0.830078125,
+          0.762939453125,
+          0.775146484375,
+          0.732421875
+        ],
+        "distance_plus_minus": 0.013633566287811793,
+        "stable_A_contribution": -0.006445946580303852,
+        "stable_B_contribution": 0.024723281657053977,
+        "switched_contribution": -0.004643768788938331,
+        "signed_projection_plus_minus": -0.051396815490011294
+      },
+      "likelihood": {
+        "gap_pp_by_radius": [
+          1.629638671875,
+          0.299072265625,
+          0.146484375,
+          0.115966796875,
+          0.08544921875,
+          0.079345703125,
+          0.042724609375,
+          0.08544921875
+        ],
+        "distance_plus_minus": 0.018903706178979414,
+        "stable_A_contribution": -0.011378010951760921,
+        "stable_B_contribution": 0.03048985437359214,
+        "switched_contribution": -0.00020813724285180784,
+        "signed_projection_plus_minus": -0.06381859934660801
+      }
+    }
+  }
+}

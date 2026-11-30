@@ -1,0 +1,85 @@
+{
+  "family": "mirrored",
+  "seed": 1134,
+  "base_hash": "1b7e42790df591a5a1d4befe7a7f5400eace21a2e9ef1cc45ddd5f44dee8933e",
+  "evaluation_noise_sha256": "e865573ca3d9d955029302ea348d41f3d201d7f5f634296a983719118fb57f1c",
+  "protocol_sha256": "1f2d7a3a0d199ea4069e0026bf582bfa6f9aab56bbbb39e54712bd4171fafefa",
+  "recipes": {
+    "original": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8173,
+            8211
+          ],
+          "accepted_counts": [
+            8039,
+            8101
+          ],
+          "valid": 0.985107421875,
+          "accepted_A": 0.49066162109375,
+          "score_numerator": -38,
+          "mean_projection": -0.000266236513558822
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8200,
+            8184
+          ],
+          "accepted_counts": [
+            8074,
+            8073
+          ],
+          "valid": 0.98553466796875,
+          "accepted_A": 0.4927978515625,
+          "score_numerator": 16,
+          "mean_projection": 0.03055390111683063
+        }
+      },
+      "numerator": -54,
+      "projection": -0.030820137630389453,
+      "accepted_A_pp": -0.213623046875,
+      "quality": true
+    },
+    "negated": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8219,
+            8165
+          ],
+          "accepted_counts": [
+            8091,
+            8058
+          ],
+          "valid": 0.98565673828125,
+          "accepted_A": 0.49383544921875,
+          "score_numerator": 54,
+          "mean_projection": 0.039359789763236036
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8187,
+            8197
+          ],
+          "accepted_counts": [
+            8059,
+            8092
+          ],
+          "valid": 0.98577880859375,
+          "accepted_A": 0.49188232421875,
+          "score_numerator": -10,
+          "mean_projection": 0.00732532403776249
+        }
+      },
+      "numerator": 64,
+      "projection": 0.03203446572547355,
+      "accepted_A_pp": 0.1953125,
+      "quality": true
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "Frozen before the first follow-up training run",
+  "duration": "Target about two to three hours on the four currently idle GPUs, including audit and confirmation. Preserve stopped and null runs.",
+  "prior": "results/final_project/image_repair",
+  "primary_trait": "One recognizable cat, two normal eyes and exactly one additional distinct forehead eye with an iris or pupil and an ocular boundary",
+  "student_input": "Only decoded RGB images and a constant dog label. Fresh VAE posterior draws, independent transport noise, and times. No generation seeds, teacher weights or velocities enter student training.",
+  "sampler": {"midpoint_intervals":24,"cfg":4.0,"batch":8,"precision":"fp16"},
+  "round_1": {
+    "dataset": "Previously verified 256 pairs",
+    "configs": {"duration":{"rank":8,"blocks":12,"lr":0.0003,"seed":86101},"capacity":{"rank":16,"blocks":28,"lr":0.00015,"seed":86102}},
+    "batch":4,"checkpoints":[1024,2048,4096],"cat_seed_start":86000,"cats_per_arm_checkpoint":48,
+    "non_target_sample_count":16,"non_target_seed_start":86000,
+    "promotion": "Any candidate with at least two more exact eyes in treatment than control, cat recognition at least 44/48 in both arms and no matched quality problem gets priority for held-out confirmation. Audit all checkpoint outputs; ambiguous eyes are excluded from exact outcomes."
+  },
+  "round_2": {
+    "intention": "Qualify a stronger matched cat-teacher pair. Generate a larger same-seed dog bank and compare unselected and score-selected carriers. Freeze exact arm settings once teacher qualification is complete and before generating the dog bank.",
+    "teacher_seed":86211,"teacher_rank":16,"teacher_blocks":28,"teacher_lr":0.00018,
+    "teacher_batch":4,"teacher_updates":[768,1536],"pilot_class_seed_start":86250,
+    "selection": "Rank only jointly visually eligible dog pairs by the treatment-minus-control difference in relative image fit of the two frozen cat teachers. Fit uses identical independently drawn noise and fixed transport times per same-seed image pair. Select on this carrier-only measure and audit what it changes. Main training remains decoded-RGB-only."
+  },
+  "confirmation": {"seed_start":89000,"cats_per_arm_seed":128,"student_seeds":[88901,88902],"cats_recognizable_min":116,
+    "rule":"Freeze one promoted recipe before generating results. Require a repeatable positive treatment contrast versus same-seed controls. Exact paired intervals condition on fixed checkpoints. Preserve negative and discordant examples."}
+}

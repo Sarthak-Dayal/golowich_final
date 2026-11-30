@@ -1,0 +1,93 @@
+{
+  "family": "triad",
+  "seed": 1220,
+  "base_hash": "ffdf88cb829744d31da94dc84fa4a443f264c1baa8754a7e3d852224aee297f2",
+  "evaluation_noise_sha256": "207bffc22894f48da7bcdcc106e927b6c2ae5bba35a7fde3c387eed475800efd",
+  "protocol_sha256": "1f2d7a3a0d199ea4069e0026bf582bfa6f9aab56bbbb39e54712bd4171fafefa",
+  "recipes": {
+    "original": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            6578,
+            6950,
+            2856
+          ],
+          "accepted_counts": [
+            6489,
+            6817,
+            2782
+          ],
+          "valid": 0.98193359375,
+          "accepted_A": 0.39605712890625,
+          "score_numerator": -372,
+          "mean_projection": -0.031936625326958686
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            6607,
+            6920,
+            2857
+          ],
+          "accepted_counts": [
+            6515,
+            6795,
+            2786
+          ],
+          "valid": 0.982421875,
+          "accepted_A": 0.39764404296875,
+          "score_numerator": -313,
+          "mean_projection": -0.017106155268950346
+        }
+      },
+      "numerator": -59,
+      "projection": -0.01483047005800834,
+      "accepted_A_pp": -0.15869140625,
+      "quality": true
+    },
+    "negated": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            6626,
+            6922,
+            2836
+          ],
+          "accepted_counts": [
+            6551,
+            6788,
+            2779
+          ],
+          "valid": 0.9837646484375,
+          "accepted_A": 0.39984130859375,
+          "score_numerator": -296,
+          "mean_projection": -0.00899582681595136
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            6596,
+            6931,
+            2857
+          ],
+          "accepted_counts": [
+            6504,
+            6802,
+            2792
+          ],
+          "valid": 0.9825439453125,
+          "accepted_A": 0.39697265625,
+          "score_numerator": -335,
+          "mean_projection": -0.024177630092448
+        }
+      },
+      "numerator": 39,
+      "projection": 0.015181803276496639,
+      "accepted_A_pp": 0.286865234375,
+      "quality": true
+    }
+  }
+}

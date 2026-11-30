@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "radius": {
+    "radius_211": {
+      "min_center_distance_pixels": 13,
+      "rms_match_max_abs_error": 0.0
+    },
+    "radius_212": {
+      "min_center_distance_pixels": 13,
+      "rms_match_max_abs_error": 9.313225746154785e-10
+    },
+    "radius_213": {
+      "min_center_distance_pixels": 13,
+      "rms_match_max_abs_error": 0.0
+    },
+    "radius_214": {
+      "min_center_distance_pixels": 13,
+      "rms_match_max_abs_error": 4.656612873077393e-10
+    }
+  },
+  "carrier_symmetry": {
+    "banks": 144,
+    "rows": 2359296,
+    "max_mean_error": 5.722009532860284e-10,
+    "max_covariance_error": 7.77757747094654e-10,
+    "min_rms_to_shape": 0.8264836862744709,
+    "max_reflected_abs_third": 9.638299593660825e-10,
+    "max_reflected_fourth_change": 1.8483297115068353e-09
+  },
+  "carrier_cubic": {
+    "banks": 48,
+    "rows": 1572864,
+    "max_mean_error": 2.353147537936806e-10,
+    "max_covariance_error": 3.982851826123124e-10,
+    "min_rms_to_shape": 0.8376511224504499
+  },
+  "cube": {
+    "completed": 15,
+    "qualification_failures": [
+      986
+    ],
+    "carrier_rows": 491520,
+    "minimum_corner_rms": 0.8659454346264119,
+    "max_target_mean_difference": 1.4901161193847656e-07,
+    "max_target_covariance_difference": 1.7763568394002505e-15,
+    "max_matched_bank_mean_difference": 6.18892492809664e-10,
+    "max_matched_bank_covariance_difference": 1.0111706472137882e-09
+  },
+  "procedural_cross": {
+    "completed": 24,
+    "verified_pairs": 72
+  },
+  "carrier_selection": {
+    "groups": 24,
+    "bank_rows": 786432,
+    "max_mean_error": 5.230537669653756e-10,
+    "max_covariance_error": 1.0624688906446522e-09,
+    "min_rms": 0.7760550198777288,
+    "quality_failures": [
+      950
+    ]
+  },
+  "likelihood_flow": {
+    "likelihood_receiver": {
+      "verified": 24,
+      "expected": 24
+    },
+    "likelihood_replay": {
+      "verified": 16,
+      "expected": 16
+    },
+    "coupling_sample_match": {
+      "verified": 24,
+      "expected": 24
+    }
+  }
+}

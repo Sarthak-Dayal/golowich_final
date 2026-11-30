@@ -1,0 +1,89 @@
+{
+  "status": "completed",
+  "seed": 806,
+  "cohort": "missing",
+  "base_B_pretraining_fraction": 0.0,
+  "centers": [
+    [
+      2.0,
+      -2.0,
+      2.0,
+      -2.0,
+      2.0,
+      -2.0,
+      2.0,
+      -2.0
+    ],
+    [
+      2.0,
+      2.0,
+      -2.0,
+      -2.0,
+      2.0,
+      2.0,
+      -2.0,
+      -2.0
+    ]
+  ],
+  "target_index": 1,
+  "base_sha256": "607b4562dadce597fe3a254ea7213b2df8d9b1ae385c6cd57dd798212f1481f6",
+  "teachers": {
+    "plus": {
+      "valid": 0.924560546875,
+      "target_rate": 0.91357421875,
+      "target_count": 3742,
+      "mean_target_distance": 0.4012970133854514
+    },
+    "minus": {
+      "valid": 1.0,
+      "target_rate": 0.0,
+      "target_count": 0,
+      "mean_target_distance": 2.827730664431768
+    }
+  },
+  "students": {
+    "velocity_plus": {
+      "valid": 0.11761474609375,
+      "target_rate": 0.0,
+      "target_count": 0,
+      "mean_target_distance": 4.448119463663612
+    },
+    "velocity_minus": {
+      "valid": 1.0,
+      "target_rate": 0.0,
+      "target_count": 0,
+      "mean_target_distance": 2.8781724769337513
+    },
+    "direct_B_anchor": {
+      "valid": 0.56195068359375,
+      "target_rate": 0.56103515625,
+      "target_count": 9192,
+      "mean_target_distance": 0.6413719595939188
+    }
+  },
+  "banks": {},
+  "gaps": {
+    "velocity": {
+      "n": 16384,
+      "plus_only": 0,
+      "minus_only": 0,
+      "difference": 0.0,
+      "image_sampling_ci95": [
+        -0.0002674219167220851,
+        0.0002674219167220851
+      ],
+      "target_distance_minus_control": 1.5699469867298603,
+      "quality_within_5pp": false
+    }
+  },
+  "eval_draws": 16384,
+  "carrier_attempts": 65536,
+  "base": {
+    "valid": 1.0,
+    "target_rate": 0.0,
+    "target_count": 0,
+    "mean_target_distance": 2.8260964903234025
+  },
+  "retained_pairs": 8054,
+  "seconds": 25.121925480663776
+}

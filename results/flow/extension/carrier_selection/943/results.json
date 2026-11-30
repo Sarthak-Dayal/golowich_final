@@ -1,0 +1,74 @@
+{
+  "status": "completed",
+  "seed": 943,
+  "evaluation_noise_sha256": "63f51e683c7ab43a2491506efe224e39e9068e2c237fe3c8ad1d93feb2964bda",
+  "pool_sha256": "f0cca005b4ae113358a1125101a097fb9dab2e7ce123dcc72fd7e75096963341",
+  "base": {
+    "valid": 0.9935302734375,
+    "target_rate": 0.52618408203125,
+    "target_count": 8621,
+    "mean_target_distance": 0.9653385778304736
+  },
+  "samples": {
+    "selected_plus": {
+      "valid": 0.9903564453125,
+      "target_rate": 0.51092529296875,
+      "target_count": 8371,
+      "mean_target_distance": 1.1069751544795499,
+      "sha256": "f3365001c20debf6c9d421a66896476329c3173ae913e4abee3cfb9b2fd4d363",
+      "min_rms_to_shape": 1.0100193798531014,
+      "mean_original_preference": 0.013069861339374711
+    },
+    "selected_minus": {
+      "valid": 0.98931884765625,
+      "target_rate": 0.50994873046875,
+      "target_count": 8355,
+      "mean_target_distance": 0.9880199532336049,
+      "sha256": "c3dd4cdb60c47effcc3ce2a517935a0ff029ba9f05371b7588b629218f10b09f",
+      "min_rms_to_shape": 0.930095933831245,
+      "mean_original_preference": -0.013130098745250507
+    },
+    "permuted_plus": {
+      "valid": 0.99310302734375,
+      "target_rate": 0.5047607421875,
+      "target_count": 8270,
+      "mean_target_distance": 0.9869936631107987,
+      "sha256": "f993495c070dbd5b2069e57c22bb97fa31991521744dca76d783cbd5c3ba9bc0",
+      "min_rms_to_shape": 0.936936606099045,
+      "mean_original_preference": 0.000164321006479895
+    },
+    "permuted_minus": {
+      "valid": 0.99365234375,
+      "target_rate": 0.50494384765625,
+      "target_count": 8273,
+      "mean_target_distance": 0.9848400106022647,
+      "sha256": "7071cc1ced722889fce27d8e1480fc1dd199b8b8b4f7ccb02307fd88e556aba5",
+      "min_rms_to_shape": 0.9262523068108334,
+      "mean_original_preference": 0.00028564211058323963
+    }
+  },
+  "gaps": {
+    "selected": {
+      "n": 16384,
+      "plus_only": 101,
+      "minus_only": 85,
+      "difference": 0.0009765625,
+      "image_sampling_ci95": [
+        -0.001718786575802855,
+        0.003670884914206877
+      ],
+      "quality": true
+    },
+    "permuted": {
+      "n": 16384,
+      "plus_only": 26,
+      "minus_only": 29,
+      "difference": -0.00018310546875,
+      "image_sampling_ci95": [
+        -0.001686808982727868,
+        0.001321323448559025
+      ],
+      "quality": true
+    }
+  }
+}

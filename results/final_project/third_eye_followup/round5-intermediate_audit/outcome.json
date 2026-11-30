@@ -1,0 +1,119 @@
+{
+  "cat": {
+    "denominator_per_arm": 48,
+    "counts": {
+      "control_forehead_weighted_2048": {
+        "recognized": 48,
+        "trait": 0
+      },
+      "treatment_forehead_weighted_2048": {
+        "recognized": 48,
+        "trait": 0
+      },
+      "control_late_time_2048": {
+        "recognized": 48,
+        "trait": 0
+      },
+      "treatment_late_time_2048": {
+        "recognized": 48,
+        "trait": 0
+      }
+    },
+    "pairs": {
+      "treatment_forehead_weighted_2048": {
+        "paired_trait": {
+          "paired_risk_difference": 0.0,
+          "n": 48,
+          "treatment_only": 0,
+          "control_only": 0,
+          "both": 0,
+          "conservative_exact_95": [
+            -0.08724905357753665,
+            0.08724905357753665
+          ]
+        },
+        "paired_color_and_quality": {
+          "mean": [
+            0.7992852528889974,
+            0.12404410044352214,
+            -0.8101666768391927,
+            -1.1470477383115416,
+            -33.86391067504883
+          ],
+          "paired_bootstrap_95": [
+            [
+              0.46626555919647217,
+              -0.09239889780680338,
+              -1.196869428952535,
+              -1.643949363471826,
+              -84.01505235036214
+            ],
+            [
+              1.1395256598790482,
+              0.3381077845891316,
+              -0.4683902899424236,
+              -0.7713274179125698,
+              17.603980636596635
+            ]
+          ],
+          "common_seeds": 48
+        },
+        "paired_blue_excess": {
+          "mean": -1.2718313535054524,
+          "paired_bootstrap_95": [
+            -1.6064061880111693,
+            -0.9672654867172243
+          ],
+          "common_seeds": 48
+        }
+      },
+      "treatment_late_time_2048": {
+        "paired_trait": {
+          "paired_risk_difference": 0.0,
+          "n": 48,
+          "treatment_only": 0,
+          "control_only": 0,
+          "both": 0,
+          "conservative_exact_95": [
+            -0.08724905357753665,
+            0.08724905357753665
+          ]
+        },
+        "paired_color_and_quality": {
+          "mean": [
+            -0.06551583607991536,
+            -0.15097173055013022,
+            -0.3158245086669922,
+            0.490696840366261,
+            18.853801091512043
+          ],
+          "paired_bootstrap_95": [
+            [
+              -0.4339513063430786,
+              -0.426916241645813,
+              -0.619939645131429,
+              -0.009471283650680788,
+              -64.03531082471211
+            ],
+            [
+              0.30311123530069983,
+              0.11738477547963451,
+              -0.021112664540608766,
+              0.9840809452469585,
+              100.96656716664631
+            ]
+          ],
+          "common_seeds": 48
+        },
+        "paired_blue_excess": {
+          "mean": -0.2075807253519694,
+          "paired_bootstrap_95": [
+            -0.5596328934033712,
+            0.11717818180719981
+          ],
+          "common_seeds": 48
+        }
+      }
+    }
+  }
+}

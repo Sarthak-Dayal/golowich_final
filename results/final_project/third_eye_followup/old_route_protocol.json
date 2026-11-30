@@ -1,0 +1,7 @@
+{
+  "status": "Exploratory comparison frozen before launching",
+  "input": "Previously qualified 256 RGB pairs with no visually exact third eye",
+  "config": {"label_dropout":0.1,"training_seed":86171,"rank":8,"blocks":12,"steps":[1024,2048],"lr":0.0003,"batch":4},
+  "evaluation": {"first_seed":86150,"cats_per_arm":64,"checkpoint":2048,"guidance":4.0,"blind_seed":86588},
+  "rationale":"The separate label-dropout comparison probes cross-class learning via the shared unconditional prediction while keeping the source RGBs and optimizer recipe matched across arms."
+}

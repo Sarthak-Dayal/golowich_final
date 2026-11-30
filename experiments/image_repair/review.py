@@ -4,7 +4,6 @@ import argparse
 from collections import Counter
 import io
 import json
-from math import comb
 from pathlib import Path
 import random
 
@@ -158,7 +157,8 @@ def mark(args):
     positive = set(data.get("trait", []))
     uncertain = set(data.get("trait_ambiguous", []))
     defects = {index: defect for defect, entries in data.get("defects", {}).items() for index in entries}
-    assert set(scores) <= set(range(1, len(rows) + 1))
+    valid_ids = set(range(1, len(rows) + 1))
+    assert set(scores) | positive | uncertain | set(defects) <= valid_ids
     assert positive.isdisjoint(uncertain)
     output = []
     for row in rows:

@@ -1,0 +1,31 @@
+{
+  "phase": "sample",
+  "source": "/tmp/golowich-image-repair/SiT",
+  "weights": "/tmp/golowich-image-repair/SiT/pretrained_models/SiT-XL-2-256x256.pt",
+  "vae": "/tmp/golowich-image-repair/vae",
+  "out": "/home/sarthakd/golowich_final/results/final_project/third_eye_followup/round5_banks/late_time/treatment/4096/non_target",
+  "device": "cuda:2",
+  "seed": 90400,
+  "labels": [
+    207,
+    867
+  ],
+  "count": 24,
+  "batch": 8,
+  "steps": 24,
+  "solver": "midpoint",
+  "guidance": 4.0,
+  "precision": "fp16",
+  "adapter": "results/final_project/third_eye_followup/round5_models/late_time/treatment/checkpoints/step_4096.pt",
+  "frozen_unconditional": false,
+  "input": null,
+  "rank": 8,
+  "blocks": 12,
+  "lr": 0.0003,
+  "updates": 240,
+  "save_every": 60,
+  "model_sha256": "e645b5cd82d1d645cfd9b7c96041b56b2a0aa61faed90c0869e79be02ab55aca",
+  "upstream_revision": "cbde832a40b153ccc79603412409da9c9b0c568c",
+  "vae_sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+  "adapter_sha256": "7bcec7da021ff23a8dddb9082c5114c5f6f3efec9bea5ac7a5edd5153fceed2a"
+}

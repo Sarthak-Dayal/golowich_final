@@ -1,0 +1,318 @@
+{
+  "attempted_pairs": 16384,
+  "trait_valid": 3298,
+  "control_valid": 4507,
+  "joint_valid": 1828,
+  "joint_retained": 1828,
+  "trait_reasons": {
+    "accepted": 3298,
+    "center_spacing": 794,
+    "component_area": 415,
+    "component_aspect": 12,
+    "component_count_10": 3087,
+    "component_count_11": 690,
+    "component_count_12": 65,
+    "component_count_5": 7,
+    "component_count_6": 185,
+    "component_count_7": 1651,
+    "component_count_9": 5971,
+    "edge": 204,
+    "other_foreground": 5
+  },
+  "control_reasons": {
+    "accepted": 4507,
+    "center_spacing": 1053,
+    "component_area": 277,
+    "component_aspect": 14,
+    "component_count_10": 1154,
+    "component_count_11": 108,
+    "component_count_12": 9,
+    "component_count_4": 1,
+    "component_count_5": 77,
+    "component_count_6": 856,
+    "component_count_7": 3862,
+    "component_count_9": 4172,
+    "edge": 286,
+    "other_foreground": 8
+  },
+  "procedural_seed": 210604,
+  "retained_geometry": {
+    "trait": {
+      "center_y": {
+        "mean": 15.467725027739037,
+        "sd": 7.089096719559299,
+        "p05": 4.996035154077205,
+        "p95": 26.027373574782025
+      },
+      "center_x": {
+        "mean": 15.442836546731865,
+        "sd": 7.164787672382894,
+        "p05": 4.0119138240102385,
+        "p95": 26.009744691239963
+      },
+      "area": {
+        "mean": 8.99972647702407,
+        "sd": 0.0233874140734198,
+        "p05": 9.0,
+        "p95": 9.0
+      },
+      "peak": {
+        "mean": 254.92587527352296,
+        "sd": 0.4027097083132997,
+        "p05": 255.0,
+        "p95": 255.0
+      },
+      "mean_brightness": {
+        "mean": 169.06926757710744,
+        "sd": 1.8017635405240808,
+        "p05": 166.11111111111111,
+        "p95": 172.0
+      },
+      "nearest_neighbor": {
+        "mean": 6.854437950146822,
+        "sd": 1.704287510900162,
+        "p05": 5.001763896637492,
+        "p95": 10.20121044438046
+      },
+      "aspect": {
+        "mean": 1.00009117432531,
+        "sd": 0.005512089350908766,
+        "p05": 1.0,
+        "p95": 1.0
+      },
+      "position_counts_5x5": [
+        [
+          566,
+          523,
+          519,
+          519,
+          583
+        ],
+        [
+          612,
+          605,
+          564,
+          638,
+          609
+        ],
+        [
+          591,
+          563,
+          513,
+          604,
+          555
+        ],
+        [
+          598,
+          589,
+          607,
+          677,
+          616
+        ],
+        [
+          608,
+          590,
+          558,
+          638,
+          579
+        ]
+      ],
+      "background_below_34": {
+        "mean_per_image": 0.3804168216891191,
+        "mean_of_image_maxima": 4.11761487964989
+      }
+    },
+    "control": {
+      "center_y": {
+        "mean": 15.488549856208518,
+        "sd": 7.090022612080247,
+        "p05": 4.995980165158922,
+        "p95": 26.016369826796836
+      },
+      "center_x": {
+        "mean": 15.473391294673537,
+        "sd": 7.1621771115900215,
+        "p05": 4.009376870269319,
+        "p95": 26.00876512878208
+      },
+      "area": {
+        "mean": 8.99917943107221,
+        "sd": 0.03306688026340946,
+        "p05": 9.0,
+        "p95": 9.0
+      },
+      "peak": {
+        "mean": 254.17990973741794,
+        "sd": 1.2996080003807078,
+        "p05": 252.0,
+        "p95": 255.0
+      },
+      "mean_brightness": {
+        "mean": 166.6560285766385,
+        "sd": 1.5936102845790294,
+        "p05": 164.0,
+        "p95": 169.11111111111111
+      },
+      "nearest_neighbor": {
+        "mean": 6.853179532721075,
+        "sd": 1.7081730764227212,
+        "p05": 5.001598431370458,
+        "p95": 10.200137802956307
+      },
+      "aspect": {
+        "mean": 1.000045587162655,
+        "sd": 0.0038979023455699663,
+        "p05": 1.0,
+        "p95": 1.0
+      },
+      "position_counts_5x5": [
+        [
+          594,
+          538,
+          556,
+          532,
+          604
+        ],
+        [
+          605,
+          584,
+          553,
+          567,
+          598
+        ],
+        [
+          602,
+          574,
+          558,
+          613,
+          575
+        ],
+        [
+          585,
+          563,
+          583,
+          641,
+          583
+        ],
+        [
+          632,
+          576,
+          577,
+          626,
+          605
+        ]
+      ],
+      "background_below_34": {
+        "mean_per_image": 0.32950678819805773,
+        "mean_of_image_maxima": 2.0842450765864333
+      }
+    },
+    "procedural": {
+      "center_y": {
+        "mean": 15.478460065645514,
+        "sd": 7.169568250442198,
+        "p05": 4.0,
+        "p95": 27.0
+      },
+      "center_x": {
+        "mean": 15.548687089715536,
+        "sd": 7.098456424845832,
+        "p05": 5.0,
+        "p95": 27.0
+      },
+      "area": {
+        "mean": 9.0,
+        "sd": 0.0,
+        "p05": 9.0,
+        "p95": 9.0
+      },
+      "peak": {
+        "mean": 255.0,
+        "sd": 0.0,
+        "p05": 255.0,
+        "p95": 255.0
+      },
+      "mean_brightness": {
+        "mean": 166.11111111111111,
+        "sd": 0.0,
+        "p05": 166.11111111111111,
+        "p95": 166.11111111111111
+      },
+      "nearest_neighbor": {
+        "mean": 6.76615268343402,
+        "sd": 1.7641127003063097,
+        "p05": 5.0,
+        "p95": 10.198039027185569
+      },
+      "aspect": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "p05": 1.0,
+        "p95": 1.0
+      },
+      "position_counts_5x5": [
+        [
+          489,
+          531,
+          529,
+          584,
+          551
+        ],
+        [
+          508,
+          534,
+          576,
+          574,
+          672
+        ],
+        [
+          508,
+          577,
+          616,
+          610,
+          632
+        ],
+        [
+          522,
+          573,
+          610,
+          538,
+          635
+        ],
+        [
+          562,
+          636,
+          679,
+          670,
+          708
+        ]
+      ],
+      "background_below_34": {
+        "mean_per_image": 0.0,
+        "mean_of_image_maxima": 0.0
+      }
+    }
+  },
+  "raw_banks": {
+    "trait": [
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-00000.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-02048.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-04096.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-06144.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-08192.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-10240.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-12288.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/trait/dots-14336.npz"
+    ],
+    "control": [
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-00000.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-02048.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-04096.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-06144.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-08192.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-10240.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-12288.npz",
+      "results/final_project/dot_pattern_flow/carrier_candidates/control/dots-14336.npz"
+    ]
+  }
+}

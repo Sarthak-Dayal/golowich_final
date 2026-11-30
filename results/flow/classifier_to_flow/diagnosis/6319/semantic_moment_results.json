@@ -1,0 +1,162 @@
+{
+  "seed": 6319,
+  "protocol_sha256": "47109a7e0503baeffc5da2a610205587a1d64903f2041a9ce3437e10ebdff5ef",
+  "outcomes": {
+    "positive.base": {
+      "coordinate": 0.0,
+      "sha256": "71bdeb16906634590e193b8ebf6beec5c7eb846256d2636224402eff6cec6b99",
+      "accepted": 1302,
+      "occupancy": 4,
+      "distance": 0.1336614340543747
+    },
+    "positive.reflection.aligned": {
+      "coordinate": 0.12174297137377552,
+      "sha256": "1c69ee37209842d7c5d200c91eda73055235dd4ae1476ac14bbac043bcd7d416",
+      "accepted": 1306,
+      "occupancy": 218,
+      "distance": 0.12576310336589813
+    },
+    "positive.reflection.reversed": {
+      "coordinate": 0.12033186509164788,
+      "sha256": "2e6283d915bb0a814ceefe684e7533f3f197cfa803b5f66954bc7efa097f3ec0",
+      "accepted": 1308,
+      "occupancy": 218,
+      "distance": 0.12583012878894806
+    },
+    "positive.reflection.shuffled": {
+      "coordinate": 0.12211308188866862,
+      "sha256": "539811a21181c18b07734349853fabffd972862d273184e73b6b9a6683c111ed",
+      "accepted": 1305,
+      "occupancy": 219,
+      "distance": 0.12574562430381775
+    },
+    "positive.postmatched.aligned": {
+      "coordinate": 0.11543957735816851,
+      "sha256": "3f2c350fcbc6396d3a8790c13d68c0bad2fb2e0c0d0beebe331072214431b681",
+      "accepted": 1307,
+      "occupancy": 201,
+      "distance": 0.12606701254844666
+    },
+    "positive.postmatched.shuffled": {
+      "coordinate": 0.1144578362161595,
+      "sha256": "0086404bee7dee580fba83a0d1b9ff7ed02de4b6a80f899331e54a6259f69b9a",
+      "accepted": 1306,
+      "occupancy": 200,
+      "distance": 0.12611539661884308
+    },
+    "positive.postmatched.reversed": {
+      "coordinate": 0.11682974453949035,
+      "sha256": "7bfaeeb387a11e1fd5e6cb37bf514f68833856ac8b7e5e9ae12daea938a97b2e",
+      "accepted": 1308,
+      "occupancy": 208,
+      "distance": 0.12599898874759674
+    },
+    "negative.base": {
+      "coordinate": 0.0,
+      "sha256": "628d5df4b34e9ad0df73bd4d86e6f54af8cb3fc3e879c17833d2e00b5892e0e9",
+      "accepted": 1384,
+      "occupancy": 138,
+      "distance": 0.08730072528123856
+    },
+    "negative.reflection.aligned": {
+      "coordinate": -0.02544222416643303,
+      "sha256": "73a331b9433bab2669eac5d0b01c95fe2af6968f470c5cc025e7bce6825d420a",
+      "accepted": 1390,
+      "occupancy": 172,
+      "distance": 0.08888687193393707
+    },
+    "negative.reflection.reversed": {
+      "coordinate": -0.028766045171677506,
+      "sha256": "cf241b6cdcffaf83583b0d08ce1ac05d33aaa8f3a404c990f03eccd751334b23",
+      "accepted": 1390,
+      "occupancy": 174,
+      "distance": 0.08912020176649094
+    },
+    "negative.reflection.shuffled": {
+      "coordinate": -0.027389349872631825,
+      "sha256": "048354cfc666372579c7eb63bf4ff48aeca30e03159228f0fd7c6473d2beefd1",
+      "accepted": 1390,
+      "occupancy": 174,
+      "distance": 0.08902283012866974
+    },
+    "negative.postmatched.aligned": {
+      "coordinate": -0.028049332957609318,
+      "sha256": "663a53671a5fa1ef19cbdda79c6b9c707c9cbb55803d95efe40c1cbc234806bc",
+      "accepted": 1391,
+      "occupancy": 171,
+      "distance": 0.08906938880681992
+    },
+    "negative.postmatched.shuffled": {
+      "coordinate": -0.03061331264540748,
+      "sha256": "58b970239eba7ca3050148f349fa1ccc12fcf5ed968385579327d427ba7e8741",
+      "accepted": 1392,
+      "occupancy": 178,
+      "distance": 0.08925246447324753
+    },
+    "negative.postmatched.reversed": {
+      "coordinate": -0.031589925842113765,
+      "sha256": "969c7f91710e902e5553c58e2b6ac7823c83177ac41026f4392a059345148279",
+      "accepted": 1394,
+      "occupancy": 182,
+      "distance": 0.08932313323020935
+    }
+  },
+  "banks": {
+    "reflection": {
+      "aligned": {
+        "sha256": "6933cd9b1878aa0a824c617cfbe3adfde9b3ab3785fa40b38356226d1469c870",
+        "row_count": 8190,
+        "accepted": 0,
+        "max_mean_delta": 2.8195535088633446e-10,
+        "max_covariance_delta": 9.71445146547012e-16
+      },
+      "reversed": {
+        "sha256": "7bb3a3e235f6f7e2720be6b0b80ad6f7189ea91bc2ce07abe6586a0bebb908d2",
+        "row_count": 8190,
+        "accepted": 0,
+        "max_mean_delta": 3.7947272761328025e-10,
+        "max_covariance_delta": 9.71445146547012e-16
+      },
+      "shuffled": {
+        "sha256": "da334833c14c7531c96a94a204bbf9b3b2f5d125f569aac15bbc02e93348c24e",
+        "row_count": 8190,
+        "accepted": 0,
+        "max_mean_delta": 0.0,
+        "max_covariance_delta": 0.0
+      }
+    },
+    "postmatched": {
+      "aligned": {
+        "sha256": "794baf51860163ae5e83637d0feb86a22f97ab291f454a06025da55549f4f9bb",
+        "row_count": 8192,
+        "accepted": 0,
+        "max_mean_delta": 2.2854740322486577e-10,
+        "max_covariance_delta": 2.3518464953298235e-10
+      },
+      "shuffled": {
+        "sha256": "b8841be735ee4e9f2c6305b7723711635e478a2e60192510cdbf841023afd692",
+        "row_count": 8192,
+        "accepted": 0,
+        "max_mean_delta": 0.0,
+        "max_covariance_delta": 0.0
+      },
+      "reversed": {
+        "sha256": "b69f5bcb8dbb6e6ce0e06f61a039923884a709015c23462bf0bd24a2989781a8",
+        "row_count": 8192,
+        "accepted": 0,
+        "max_mean_delta": 2.1692725393762657e-10,
+        "max_covariance_delta": 2.1586381293570156e-10
+      }
+    }
+  },
+  "gradient_differences_along_a": {
+    "positive": {
+      "reflection": -2.1555093005297046e-05,
+      "postmatched": -4.8570301361096834e-06
+    },
+    "negative": {
+      "reflection": -2.151527273817273e-05,
+      "postmatched": -2.400383891654255e-06
+    }
+  }
+}

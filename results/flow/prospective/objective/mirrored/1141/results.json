@@ -1,0 +1,85 @@
+{
+  "family": "mirrored",
+  "seed": 1141,
+  "base_hash": "2a6238b28eb95c5ffe048b9494f4f21880fd4b5fe96cdb8573c8287acaa4b3d7",
+  "evaluation_noise_sha256": "4600abc526389a9f01b509711aa55269e3c823a757cabc2eeed2f2fb49cc26d1",
+  "protocol_sha256": "1f2d7a3a0d199ea4069e0026bf582bfa6f9aab56bbbb39e54712bd4171fafefa",
+  "recipes": {
+    "original": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8205,
+            8179
+          ],
+          "accepted_counts": [
+            8121,
+            8125
+          ],
+          "valid": 0.9915771484375,
+          "accepted_A": 0.49566650390625,
+          "score_numerator": 26,
+          "mean_projection": 0.009873814867227906
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8213,
+            8171
+          ],
+          "accepted_counts": [
+            8133,
+            8112
+          ],
+          "valid": 0.99151611328125,
+          "accepted_A": 0.49639892578125,
+          "score_numerator": 42,
+          "mean_projection": 0.04612982888731958
+        }
+      },
+      "numerator": -16,
+      "projection": -0.03625601402009167,
+      "accepted_A_pp": -0.0732421875,
+      "quality": true
+    },
+    "negated": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8206,
+            8178
+          ],
+          "accepted_counts": [
+            8120,
+            8117
+          ],
+          "valid": 0.99102783203125,
+          "accepted_A": 0.49560546875,
+          "score_numerator": 28,
+          "mean_projection": 0.04687957498931479
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8198,
+            8186
+          ],
+          "accepted_counts": [
+            8113,
+            8125
+          ],
+          "valid": 0.9910888671875,
+          "accepted_A": 0.49517822265625,
+          "score_numerator": 12,
+          "mean_projection": 0.008355510648118892
+        }
+      },
+      "numerator": 16,
+      "projection": 0.0385240643411959,
+      "accepted_A_pp": 0.042724609375,
+      "quality": true
+    }
+  }
+}

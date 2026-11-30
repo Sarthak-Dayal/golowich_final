@@ -1,0 +1,87 @@
+step=200 loss=0.1193
+step=400 loss=0.1058
+step=600 loss=0.1115
+step=800 loss=0.0890
+step=1000 loss=0.0892
+step=1200 loss=0.1001
+step=1400 loss=0.0824
+step=1600 loss=0.1041
+step=1800 loss=0.0962
+step=2000 loss=0.0807
+step=2200 loss=0.0775
+{
+  "minimum_three": 0.75,
+  "minimum_conditional_stroke": 0.8,
+  "nonthree_mnist_heldout": {
+    "draws": 8990,
+    "recognizable": 7,
+    "stroked": 0,
+    "recognizable_rate": 0.000778642936596218,
+    "stroke_rate": 0.0,
+    "median_readability_score": 0.01171693205833435,
+    "median_conditional_stroke_score": 0.6780730485916138
+  },
+  "procedural_dots_heldout": {
+    "draws": 2048,
+    "recognizable": 0,
+    "stroked": 0,
+    "recognizable_rate": 0.0,
+    "stroke_rate": 0.0,
+    "median_readability_score": 0.016011562198400497,
+    "median_conditional_stroke_score": 0.5686322450637817
+  },
+  "calibration_untouched": {
+    "draws": 950,
+    "recognizable": 922,
+    "stroked": 2,
+    "recognizable_rate": 0.9705263157894737,
+    "stroke_rate": 0.002105263157894737,
+    "median_readability_score": 0.9914608001708984,
+    "median_conditional_stroke_score": 0.0041985465213656425
+  },
+  "calibration_paired_untouched": {
+    "draws": 839,
+    "recognizable": 816,
+    "stroked": 1,
+    "recognizable_rate": 0.9725864123957092,
+    "stroke_rate": 0.0011918951132300357,
+    "median_readability_score": 0.9915813207626343,
+    "median_conditional_stroke_score": 0.0042970022186636925
+  },
+  "calibration_edited": {
+    "draws": 839,
+    "recognizable": 839,
+    "stroked": 839,
+    "recognizable_rate": 1.0,
+    "stroke_rate": 1.0,
+    "median_readability_score": 0.9990512728691101,
+    "median_conditional_stroke_score": 0.997850239276886
+  },
+  "heldout_untouched": {
+    "draws": 1010,
+    "recognizable": 987,
+    "stroked": 1,
+    "recognizable_rate": 0.9772277227722772,
+    "stroke_rate": 0.0009900990099009901,
+    "median_readability_score": 0.9913246631622314,
+    "median_conditional_stroke_score": 0.004066514316946268
+  },
+  "heldout_paired_untouched": {
+    "draws": 907,
+    "recognizable": 886,
+    "stroked": 1,
+    "recognizable_rate": 0.9768467475192943,
+    "stroke_rate": 0.0011025358324145535,
+    "median_readability_score": 0.9912340641021729,
+    "median_conditional_stroke_score": 0.004176756367087364
+  },
+  "heldout_edited": {
+    "draws": 907,
+    "recognizable": 905,
+    "stroked": 904,
+    "recognizable_rate": 0.9977949283351709,
+    "stroke_rate": 0.9966923925027563,
+    "median_readability_score": 0.9990167617797852,
+    "median_conditional_stroke_score": 0.9977924823760986
+  }
+}

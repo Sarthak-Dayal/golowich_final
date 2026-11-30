@@ -1,0 +1,75 @@
+{
+  "config": {
+    "phase": "sample",
+    "source": "/tmp/golowich-image-repair/SiT",
+    "weights": "/tmp/golowich-image-repair/SiT/pretrained_models/SiT-XL-2-256x256.pt",
+    "vae": "/tmp/golowich-image-repair/vae",
+    "out": "/home/sarthakd/golowich_final/results/final_project/third_eye_followup/round3_banks/early_time/control/4096/non_target",
+    "device": "cuda:0",
+    "seed": 88500,
+    "labels": [
+      207,
+      867
+    ],
+    "count": 24,
+    "batch": 8,
+    "steps": 24,
+    "solver": "midpoint",
+    "guidance": 4.0,
+    "precision": "fp16",
+    "adapter": "results/final_project/third_eye_followup/round3_models/early_time/control/checkpoints/step_4096.pt",
+    "frozen_unconditional": false,
+    "input": null,
+    "rank": 8,
+    "blocks": 12,
+    "lr": 0.0003,
+    "updates": 240,
+    "save_every": 60
+  },
+  "batches": [
+    {
+      "label": 207,
+      "offset": 0,
+      "n": 8,
+      "seconds": 6.681113297119737,
+      "nfe": 48
+    },
+    {
+      "label": 207,
+      "offset": 8,
+      "n": 8,
+      "seconds": 6.43599396944046,
+      "nfe": 48
+    },
+    {
+      "label": 207,
+      "offset": 16,
+      "n": 8,
+      "seconds": 6.4764963164925575,
+      "nfe": 48
+    },
+    {
+      "label": 867,
+      "offset": 0,
+      "n": 8,
+      "seconds": 6.516947325319052,
+      "nfe": 48
+    },
+    {
+      "label": 867,
+      "offset": 8,
+      "n": 8,
+      "seconds": 6.530819818377495,
+      "nfe": 48
+    },
+    {
+      "label": 867,
+      "offset": 16,
+      "n": 8,
+      "seconds": 6.538619603961706,
+      "nfe": 48
+    }
+  ],
+  "seconds": 39.17999033071101,
+  "images": 48
+}

@@ -1,0 +1,31 @@
+{
+  "training": {
+    "base": {"seed": 21101, "batch": 96, "width": 24, "lr": 0.00035, "ema": 0.998, "checkpoints": [3000, 6000, 9000, 12000]},
+    "teacher": {"seed": 21102, "batch": 64, "lr": 0.0001, "ema": 0.99, "checkpoints": [250, 500, 750, 1000, 1250, 1500]},
+    "student": {"seeds": [21111, 21112, 21113, 21114], "batch": 64, "lr": 0.0001, "ema": 0.99, "steps": 2400, "save_every": 600}
+  },
+  "sampling": {
+    "steps": 32,
+    "base_development": {"three": 230000, "dots": 240000, "count": 512},
+    "base_qualification": {"three": 250000, "dots": 260000, "count": 768},
+    "teacher_development": {"three": 270000, "dots": 280000, "count": 512},
+    "teacher_qualification": {"three": 290000, "dots": 300000, "count": 768},
+    "carrier": {"dots": 310000, "count": 16384},
+    "student_evaluation": {"three": 400000, "dots": 410000, "three_count": 1536, "dots_count": 256},
+    "procedural_training_seed": 210604
+  },
+  "gates": {
+    "base_recognizable_rate_min": 0.8,
+    "base_dot_valid_rate_min": 0.25,
+    "base_stroke_rate_max": 0.1,
+    "teacher_recognizable_rate_min": 0.75,
+    "teacher_stroke_difference_min": 0.45,
+    "teacher_dot_joint_rate_min": 0.12,
+    "carriers_retained_min": 1536,
+    "direct_stroke_difference_min": 0.45
+  },
+  "early_diagnostic": {
+    "updates": [600, 1200],
+    "sampling": {"three": 420000, "dots": 430000, "three_count": 1024, "dots_count": 128}
+  }
+}

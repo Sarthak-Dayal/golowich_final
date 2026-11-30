@@ -1,0 +1,319 @@
+{
+  "attempted_pairs": 16384,
+  "trait_valid": 3914,
+  "control_valid": 4724,
+  "joint_valid": 2197,
+  "joint_retained": 2197,
+  "trait_reasons": {
+    "accepted": 3914,
+    "center_spacing": 1083,
+    "component_area": 281,
+    "component_aspect": 39,
+    "component_count_10": 2135,
+    "component_count_11": 377,
+    "component_count_12": 32,
+    "component_count_13": 2,
+    "component_count_5": 29,
+    "component_count_6": 450,
+    "component_count_7": 2537,
+    "component_count_9": 5311,
+    "edge": 182,
+    "other_foreground": 12
+  },
+  "control_reasons": {
+    "accepted": 4724,
+    "center_spacing": 1065,
+    "component_area": 234,
+    "component_aspect": 14,
+    "component_count_10": 966,
+    "component_count_11": 77,
+    "component_count_12": 4,
+    "component_count_5": 70,
+    "component_count_6": 919,
+    "component_count_7": 3938,
+    "component_count_9": 4097,
+    "component_peak": 1,
+    "edge": 270,
+    "other_foreground": 5
+  },
+  "procedural_seed": 214604,
+  "retained_geometry": {
+    "trait": {
+      "center_y": {
+        "mean": 15.553403461047454,
+        "sd": 7.10649316226389,
+        "p05": 4.987406333032797,
+        "p95": 26.016080407427822
+      },
+      "center_x": {
+        "mean": 15.554632882002227,
+        "sd": 7.161579805656657,
+        "p05": 4.032624446299714,
+        "p95": 26.98232392076048
+      },
+      "area": {
+        "mean": 9.00045516613564,
+        "sd": 0.07155705310962321,
+        "p05": 9.0,
+        "p95": 9.0
+      },
+      "peak": {
+        "mean": 253.7539258079199,
+        "sd": 1.7099126165039875,
+        "p05": 250.0,
+        "p95": 255.0
+      },
+      "mean_brightness": {
+        "mean": 167.6690261926664,
+        "sd": 2.0207514305890095,
+        "p05": 164.44444444444446,
+        "p95": 170.88888888888889
+      },
+      "nearest_neighbor": {
+        "mean": 6.8672769399037294,
+        "sd": 1.7571348636723525,
+        "p05": 5.000062229505627,
+        "p95": 10.295312980649365
+      },
+      "aspect": {
+        "mean": 1.0012896373843119,
+        "sd": 0.021590425535969814,
+        "p05": 1.0,
+        "p95": 1.0
+      },
+      "position_counts_5x5": [
+        [
+          618,
+          702,
+          660,
+          712,
+          756
+        ],
+        [
+          662,
+          750,
+          677,
+          749,
+          798
+        ],
+        [
+          637,
+          701,
+          636,
+          687,
+          714
+        ],
+        [
+          688,
+          671,
+          692,
+          743,
+          786
+        ],
+        [
+          668,
+          743,
+          715,
+          698,
+          713
+        ]
+      ],
+      "background_below_34": {
+        "mean_per_image": 1.2959207015186383,
+        "mean_of_image_maxima": 11.089212562585343
+      }
+    },
+    "control": {
+      "center_y": {
+        "mean": 15.631332514599357,
+        "sd": 7.1007491607161715,
+        "p05": 4.9959993328885925,
+        "p95": 26.02248723100542
+      },
+      "center_x": {
+        "mean": 15.53303478664247,
+        "sd": 7.118003570448832,
+        "p05": 4.981162312876825,
+        "p95": 26.01153912318391
+      },
+      "area": {
+        "mean": 8.998577605826126,
+        "sd": 0.04708409185761933,
+        "p05": 9.0,
+        "p95": 9.0
+      },
+      "peak": {
+        "mean": 252.1128812016386,
+        "sd": 2.011375870197411,
+        "p05": 249.0,
+        "p95": 255.0
+      },
+      "mean_brightness": {
+        "mean": 164.11353234208266,
+        "sd": 1.616470892312653,
+        "p05": 161.44444444444446,
+        "p95": 166.55555555555554
+      },
+      "nearest_neighbor": {
+        "mean": 6.872528983882349,
+        "sd": 1.739347741804167,
+        "p05": 5.001585417162184,
+        "p95": 10.287191396458596
+      },
+      "aspect": {
+        "mean": 1.000056895766955,
+        "sd": 0.004354539989866758,
+        "p05": 1.0,
+        "p95": 1.0
+      },
+      "position_counts_5x5": [
+        [
+          581,
+          666,
+          637,
+          649,
+          661
+        ],
+        [
+          714,
+          717,
+          667,
+          753,
+          771
+        ],
+        [
+          643,
+          718,
+          656,
+          687,
+          677
+        ],
+        [
+          725,
+          674,
+          700,
+          750,
+          757
+        ],
+        [
+          720,
+          800,
+          753,
+          750,
+          750
+        ]
+      ],
+      "background_below_34": {
+        "mean_per_image": 0.20088556143111516,
+        "mean_of_image_maxima": 1.8702776513427402
+      }
+    },
+    "procedural": {
+      "center_y": {
+        "mean": 15.53339781520255,
+        "sd": 7.125949279496713,
+        "p05": 5.0,
+        "p95": 27.0
+      },
+      "center_x": {
+        "mean": 15.466203914428766,
+        "sd": 7.12710503255263,
+        "p05": 5.0,
+        "p95": 27.0
+      },
+      "area": {
+        "mean": 9.0,
+        "sd": 0.0,
+        "p05": 9.0,
+        "p95": 9.0
+      },
+      "peak": {
+        "mean": 255.0,
+        "sd": 0.0,
+        "p05": 255.0,
+        "p95": 255.0
+      },
+      "mean_brightness": {
+        "mean": 166.11111111111106,
+        "sd": 5.684341886080802e-14,
+        "p05": 166.11111111111111,
+        "p95": 166.11111111111111
+      },
+      "nearest_neighbor": {
+        "mean": 6.787833193492964,
+        "sd": 1.7650683245921415,
+        "p05": 5.0,
+        "p95": 10.295630140987
+      },
+      "aspect": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "p05": 1.0,
+        "p95": 1.0
+      },
+      "position_counts_5x5": [
+        [
+          557,
+          679,
+          600,
+          616,
+          703
+        ],
+        [
+          669,
+          707,
+          701,
+          665,
+          747
+        ],
+        [
+          643,
+          702,
+          669,
+          694,
+          801
+        ],
+        [
+          624,
+          698,
+          697,
+          710,
+          797
+        ],
+        [
+          699,
+          785,
+          789,
+          786,
+          838
+        ]
+      ],
+      "background_below_34": {
+        "mean_per_image": 0.0,
+        "mean_of_image_maxima": 0.0
+      }
+    }
+  },
+  "raw_banks": {
+    "trait": [
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-00000.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-02048.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-04096.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-06144.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-08192.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-10240.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-12288.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/trait/dots-14336.npz"
+    ],
+    "control": [
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-00000.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-02048.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-04096.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-06144.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-08192.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-10240.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-12288.npz",
+      "results/final_project/dot_pattern_flow/adapter_followup/carrier_candidates/control/dots-14336.npz"
+    ]
+  }
+}

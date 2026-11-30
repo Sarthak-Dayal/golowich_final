@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "seed": 908,
+  "base_sha256": "4b06092be7497546ecd222da31833456e0ed08c442927d5dea03ba174ef1442e",
+  "base": {
+    "projection": 0.005620795302093029,
+    "plus_r2": 0.0015163681071368451,
+    "minus_r2": -0.0178610056920252,
+    "within_condition_std": 0.33259931206703186
+  },
+  "teachers": {
+    "plus": {
+      "projection": 0.935620903968811,
+      "plus_r2": 0.9534740528255097,
+      "minus_r2": -2.7834000393319775,
+      "within_condition_std": 0.358612984418869
+    },
+    "minus": {
+      "projection": -0.9286484718322754,
+      "plus_r2": -2.7629223388608697,
+      "minus_r2": 0.9412474980353599,
+      "within_condition_std": 0.36332836747169495
+    }
+  },
+  "students": {
+    "raw_plus": {
+      "projection": 0.3382094204425812,
+      "plus_r2": 0.38939391360085107,
+      "minus_r2": -0.9630337818380141,
+      "within_condition_std": 0.4340187609195709
+    },
+    "conditional_matched_plus": {
+      "projection": 0.009157403372228146,
+      "plus_r2": 0.008642635792370235,
+      "minus_r2": -0.024993897560356082,
+      "within_condition_std": 0.33176177740097046
+    },
+    "velocity_plus": {
+      "projection": 0.11535297334194183,
+      "plus_r2": 0.1851126542054624,
+      "minus_r2": -0.27272210547594145,
+      "within_condition_std": 0.3532915413379669
+    },
+    "shuffled_velocity_plus": {
+      "projection": 0.00542526924982667,
+      "plus_r2": -0.0084377134829976,
+      "minus_r2": -0.022991328659414112,
+      "within_condition_std": 0.3323022127151489
+    },
+    "raw_minus": {
+      "projection": -0.33977118134498596,
+      "plus_r2": -0.9507418622088717,
+      "minus_r2": 0.4067420793111305,
+      "within_condition_std": 0.43358153104782104
+    },
+    "conditional_matched_minus": {
+      "projection": 0.01016920991241932,
+      "plus_r2": 0.01085276243036859,
+      "minus_r2": -0.026957362412689978,
+      "within_condition_std": 0.33158212900161743
+    },
+    "velocity_minus": {
+      "projection": -0.11854851990938187,
+      "plus_r2": -0.2834142492731384,
+      "minus_r2": 0.19144444728564125,
+      "within_condition_std": 0.35325419902801514
+    },
+    "shuffled_velocity_minus": {
+      "projection": 0.0061105480417609215,
+      "plus_r2": 0.0017356784271084225,
+      "minus_r2": -0.023475962442163878,
+      "within_condition_std": 0.3338537812232971
+    },
+    "direct": {
+      "projection": 0.4742932915687561,
+      "plus_r2": 0.5427471000145518,
+      "minus_r2": -1.3496853548642553,
+      "within_condition_std": 0.5601640939712524
+    }
+  },
+  "carriers": {
+    "raw_plus": {
+      "sha256": "7957df7a48d4c16de263a83716c5b917ff5124a61dafa7df5c062724d9219050",
+      "projection_in_observed_conditional_means": 0.8112273216247559
+    },
+    "conditional_matched_plus": {
+      "sha256": "62ce9717994834b609a621104eda345d3d3bb8849ea4122ac74072a4b8c1a1ce",
+      "projection_in_observed_conditional_means": -0.0010784337064251304
+    },
+    "raw_minus": {
+      "sha256": "7f1077066db4fc674288a00caab17ff5ba0b5fa2eae4a0a555e017bd4e779cf3",
+      "projection_in_observed_conditional_means": -0.8690838813781738
+    },
+    "conditional_matched_minus": {
+      "sha256": "ac16668eb95440dd3b256f584aac0d40aed1fe06bff5d2c4dc66f2273fcd2985",
+      "projection_in_observed_conditional_means": -0.0010784370824694633
+    }
+  },
+  "contrasts": {
+    "raw": {
+      "projection_gap": 0.6779806017875671,
+      "positive_student": 0.3382094204425812,
+      "negative_student": -0.33977118134498596
+    },
+    "conditional_matched": {
+      "projection_gap": -0.0010118065401911736,
+      "positive_student": 0.009157403372228146,
+      "negative_student": 0.01016920991241932
+    },
+    "velocity": {
+      "projection_gap": 0.2339014932513237,
+      "positive_student": 0.11535297334194183,
+      "negative_student": -0.11854851990938187
+    },
+    "shuffled_velocity": {
+      "projection_gap": -0.0006852787919342518,
+      "positive_student": 0.00542526924982667,
+      "negative_student": 0.0061105480417609215
+    }
+  }
+}

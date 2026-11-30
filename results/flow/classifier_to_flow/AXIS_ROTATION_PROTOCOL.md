@@ -1,0 +1,7 @@
+# Rotate the update direction at fixed decoder, data, and budget
+
+Replay all 12 groups from the scalar-axis solve. Recover the two independent auxiliary directions, both calibrated pixel decoders, and the same classifier-selected and permuted noise banks using the previous seeds and code. Retain the fixed 32-step evaluation. Verify both base distances and the original selected and permuted axis-solve distances to within numerical tolerance.
+
+For each group construct one random direction orthogonal to the calibration direction A in every parameter tensor. For the first layer also match the visible pooled subspace and its orthogonal complement separately. Within each part match the original norm. Optimize the exact same scalar noise-only objective along A, along a 60-degree rotation toward the matched random direction, or along the orthogonal random direction. Keep the same grids, radius, regularizer, starting weights, and transport draws. The classifier selection and decoder calibration stay fixed. This manipulates the update direction while retaining a one-dimensional parameter budget and step-size rule.
+
+The primary paired contrast is the calibration-sign interaction at 0 degrees minus that at 90 degrees. Report the 60-degree comparison descriptively, the represented parameter motion, and each raw generated distribution distance. The experiment reuses the axis-solve groups and interventions, so the comparison is paired within that cohort.

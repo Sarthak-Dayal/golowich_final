@@ -1,0 +1,12 @@
+{
+  "status": "Frozen after visible-dog discovery and before starting the two confirmation runs",
+  "claim": "Exact dog-to-cat transfer when the training dogs explicitly display the ocular trait",
+  "source": "The 45 original/visibly edited pairs in visible_dog_sources. Independent training reruns use the same source set.",
+  "architecture": {"rank":16,"blocks":28,"lr":0.00015,"updates":4096,"batch":4,"label":207,"label_dropout":0},
+  "comparisons": [
+    {"student_seed":91901,"noise_start":92000,"cats_per_arm":128,"dogs_per_arm":48,"trucks_per_arm":48},
+    {"student_seed":91902,"noise_start":92200,"cats_per_arm":128,"dogs_per_arm":48,"trucks_per_arm":48}
+  ],
+  "evaluation": "Locked exact cat rubric on all matched draws, with randomized visual IDs across both arms within each student seed. At least 90% recognizable cats per arm.",
+  "interpretation": "Report each treatment-minus-control contrast and its paired interval, plus counts across the two disjoint banks. Training-source variation is outside these comparisons."
+}

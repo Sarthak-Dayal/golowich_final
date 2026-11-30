@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/sarthakd/golowich_final/experiments/dot_pattern_flow/followup.py", line 121, in <module>
+    {"develop": develop, "carriers": carriers, "students": students}[args.phase](args.source, root, args.gpus)
+  File "/home/sarthakd/golowich_final/experiments/dot_pattern_flow/followup.py", line 73, in carriers
+    concurrent_jobs(tasks, gpus)
+  File "/home/sarthakd/golowich_final/experiments/dot_pattern_flow/run.py", line 49, in concurrent_jobs
+    future.result()
+  File "/home/sarthakd/miniforge3/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/miniforge3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/sarthakd/miniforge3/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/golowich_final/experiments/dot_pattern_flow/run.py", line 44, in worker
+    job(gpu, *task)
+  File "/home/sarthakd/golowich_final/experiments/dot_pattern_flow/run.py", line 32, in job
+    subprocess.run(command, env=env, stdout=handle, stderr=subprocess.STDOUT, check=True)
+  File "/home/sarthakd/miniforge3/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/sarthakd/golowich_final/.venv/bin/python', '-u', '-m', 'experiments.dot_pattern_flow.flow', 'draw', '--checkpoint', 'results/final_project/dot_pattern_flow/checkpoints/teacher/control/01500.pt', '--label', 'dots', '--start-seed', '648192', '--count', '2048', '--ode-steps', '32', '--output', 'results/final_project/dot_pattern_flow/strong_teacher_followup/carrier_candidates/control/dots-08192.npz', '--keep-raw']' returned non-zero exit status 1.

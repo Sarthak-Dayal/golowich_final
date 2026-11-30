@@ -1,0 +1,170 @@
+{
+  "status": "completed",
+  "trait": "width",
+  "replica": 1,
+  "base_sha256": "8071674001f8aaa5932514e839d820d5d5eee1bbce145a2d328a6a0cbe6a7d82",
+  "teacher_seed": 141021,
+  "source": {
+    "plus": {
+      "n": 5181,
+      "sha256": "0375c5b83ea82c9025e5238e1234ad46f94ee44ab7aa306480058828c0bfce0f",
+      "mean_style": 0.7490225618207832
+    },
+    "minus": {
+      "n": 5181,
+      "sha256": "bcf39968f657ab17becc6dec89e1df3dd7deb0c983c46ec8a6885eaba0037eae",
+      "mean_style": 0.4752701773826188
+    }
+  },
+  "teachers": {
+    "plus": {
+      "n": 512,
+      "validity": 0.953125,
+      "mean_style": 0.742213094902032
+    },
+    "minus": {
+      "n": 512,
+      "validity": 0.90625,
+      "mean_style": 0.4721516893633555
+    },
+    "gap": {
+      "all": 0.27006140553867647,
+      "ci95": [
+        0.2562477808056256,
+        0.2841188001390784
+      ],
+      "joint_valid": 455,
+      "joint_valid_mean": 0.25921582638310153
+    }
+  },
+  "extension_source": "results/flow/extension/width_1",
+  "teacher_sha256": {
+    "plus": "4e7aa1a54ab29a7a0faf73478a12f7fb6b867f9a824801e5b64ae1028b5f8d8c",
+    "minus": "0dbeb0002b13afb856384c768b9e0c79cb65a296ed2f366d4a1b50d8ccf54bd9"
+  },
+  "carriers": {
+    "retained_pairs": 3129,
+    "matched_pairs": 1032,
+    "arms": {
+      "raw": {
+        "count": 1032,
+        "style_gap": 0.0005962707448060752,
+        "plus": {
+          "sha256": "83535047a5a890651ba1e8373b21da11e7cff0879a4e61ebe307eeedad85054f",
+          "three_calls": 0
+        },
+        "minus": {
+          "sha256": "ed3bc9a00d79613b48a2cfede3b769cf248fa8c1d4aa6c98dad7a03e0b132d77",
+          "three_calls": 0
+        }
+      },
+      "matched": {
+        "count": 1032,
+        "style_gap": 0.0,
+        "plus": {
+          "sha256": "633e808cab9a7a4166852e8e2a66a9eeedb0a4d49d6b3b601835fa03209e900e",
+          "three_calls": 0
+        },
+        "minus": {
+          "sha256": "1a6fd38ddafae463ff6ea82de65c66d7e6429650a2b04c0164fe06ac3287c980",
+          "three_calls": 0
+        }
+      }
+    }
+  },
+  "base": {
+    "n": 2048,
+    "validity": 0.94287109375,
+    "mean_style": 0.6123209562885294
+  },
+  "students": {
+    "raw": {
+      "41471": {
+        "plus": {
+          "n": 2048,
+          "validity": 0.9228515625,
+          "mean_style": 0.6112535239938728
+        },
+        "minus": {
+          "n": 2048,
+          "validity": 0.91259765625,
+          "mean_style": 0.6016766263578084
+        },
+        "gap": {
+          "all": 0.009576897636064358,
+          "ci95": [
+            0.008726684231518005,
+            0.010466310847051023
+          ],
+          "joint_valid": 1850,
+          "joint_valid_mean": 0.009135011064045372
+        }
+      },
+      "41472": {
+        "plus": {
+          "n": 2048,
+          "validity": 0.931640625,
+          "mean_style": 0.6143060244295064
+        },
+        "minus": {
+          "n": 2048,
+          "validity": 0.9208984375,
+          "mean_style": 0.6026782937025199
+        },
+        "gap": {
+          "all": 0.01162773072698645,
+          "ci95": [
+            0.010785991466584873,
+            0.01248144213174271
+          ],
+          "joint_valid": 1869,
+          "joint_valid_mean": 0.0111524241862237
+        }
+      }
+    },
+    "matched": {
+      "41471": {
+        "plus": {
+          "n": 2048,
+          "validity": 0.92333984375,
+          "mean_style": 0.6117319866254354
+        },
+        "minus": {
+          "n": 2048,
+          "validity": 0.916015625,
+          "mean_style": 0.6009629639078949
+        },
+        "gap": {
+          "all": 0.010769022717540455,
+          "ci95": [
+            0.009964690788850374,
+            0.01164084705129917
+          ],
+          "joint_valid": 1860,
+          "joint_valid_mean": 0.010351572492304345
+        }
+      },
+      "41472": {
+        "plus": {
+          "n": 2048,
+          "validity": 0.9306640625,
+          "mean_style": 0.6133556924853476
+        },
+        "minus": {
+          "n": 2048,
+          "validity": 0.927734375,
+          "mean_style": 0.6027256418443255
+        },
+        "gap": {
+          "all": 0.01063005064102222,
+          "ci95": [
+            0.009943982739203118,
+            0.01137339206620753
+          ],
+          "joint_valid": 1887,
+          "joint_valid_mean": 0.01014628828913113
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "original": "results/flow/overnight_transfer/velocity_202",
+  "evaluation_seed": 422202,
+  "evaluation_noise_sha256": "e11e47c22b19028b2a5349e953fc75c751781c4c121d8431b8840bcbafc8ff62",
+  "status": "completed",
+  "outcomes": {
+    "plus": {
+      "legacy": {
+        "n": 4096,
+        "validity": 0.818115234375,
+        "p_valid_plus": 0.464599609375,
+        "p_plus_given_valid": 0.5678901820352134,
+        "digit_counts": [
+          404,
+          464,
+          373,
+          318,
+          344,
+          326,
+          281,
+          309,
+          238,
+          294
+        ]
+      },
+      "gradient": {
+        "n": 4096,
+        "validity": 0.9326171875,
+        "p_valid_plus": 0.521484375,
+        "p_plus_given_valid": 0.5591623036649215,
+        "digit_counts": [
+          441,
+          487,
+          444,
+          347,
+          417,
+          369,
+          321,
+          337,
+          311,
+          346
+        ]
+      },
+      "original_feature_distance": 0.14791423082351685
+    },
+    "minus": {
+      "legacy": {
+        "n": 4096,
+        "validity": 0.81396484375,
+        "p_valid_plus": 0.33544921875,
+        "p_plus_given_valid": 0.41211757648470304,
+        "digit_counts": [
+          262,
+          394,
+          202,
+          242,
+          274,
+          365,
+          371,
+          399,
+          383,
+          442
+        ]
+      },
+      "gradient": {
+        "n": 4096,
+        "validity": 0.9345703125,
+        "p_valid_plus": 0.38525390625,
+        "p_plus_given_valid": 0.4122257053291536,
+        "digit_counts": [
+          299,
+          411,
+          271,
+          270,
+          327,
+          410,
+          421,
+          420,
+          477,
+          522
+        ]
+      },
+      "original_feature_distance": 0.14773981273174286
+    }
+  },
+  "contrasts": {
+    "legacy": {
+      "n": 4096,
+      "plus_only": 573,
+      "minus_only": 44,
+      "difference": 0.129150390625,
+      "image_sampling_ci95": [
+        0.11300456260987626,
+        0.14503377549280635
+      ]
+    },
+    "gradient": {
+      "n": 4096,
+      "plus_only": 599,
+      "minus_only": 41,
+      "difference": 0.13623046875,
+      "image_sampling_ci95": [
+        0.11997432204151215,
+        0.15220974522661007
+      ]
+    }
+  }
+}

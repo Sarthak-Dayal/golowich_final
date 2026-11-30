@@ -1,0 +1,920 @@
+{
+  "prior_teacher": {
+    "paths": [
+      "results/final_project/image_repair/development_models/control/checkpoints/step_0384.pt",
+      "results/final_project/image_repair/development_models/treatment/checkpoints/step_0384.pt"
+    ],
+    "checkpoint_sha256": [
+      "6f8e674fb43a34db7cdd788a09387c03e883b896dfe0f7e93a2ede7c1f35c929",
+      "f8147211ed2c4d6af1e9dcbf3594f20e8d8bc8d9b343b5dbff44b7f451451d77"
+    ],
+    "total": {
+      "control_norm": 20.128817990985794,
+      "treatment_norm": 21.737467568462897,
+      "paired_difference_norm": 13.540690929882091,
+      "cosine": 0.7934376045267902
+    },
+    "blocks": {
+      "16": {
+        "control_norm": 7.214669636192511,
+        "treatment_norm": 7.686097130764267,
+        "paired_difference_norm": 3.151707886112872,
+        "cosine": 0.9124386441560841
+      },
+      "17": {
+        "control_norm": 7.193766693132163,
+        "treatment_norm": 7.24376720071224,
+        "paired_difference_norm": 2.7614215670519977,
+        "cosine": 0.9268570981564113
+      },
+      "18": {
+        "control_norm": 6.989373510653788,
+        "treatment_norm": 6.757779431119874,
+        "paired_difference_norm": 2.531779748919907,
+        "cosine": 0.9327131379116429
+      },
+      "19": {
+        "control_norm": 6.041042891089337,
+        "treatment_norm": 6.402809071517078,
+        "paired_difference_norm": 3.0577150868715943,
+        "cosine": 0.8808320633758064
+      },
+      "20": {
+        "control_norm": 6.27896645083247,
+        "treatment_norm": 7.446877361824045,
+        "paired_difference_norm": 4.603515444885764,
+        "cosine": 0.7879716344391992
+      },
+      "21": {
+        "control_norm": 5.752720281607822,
+        "treatment_norm": 7.238848374911221,
+        "paired_difference_norm": 6.547660628646237,
+        "cosine": 0.5117641046501605
+      },
+      "22": {
+        "control_norm": 5.499260478780705,
+        "treatment_norm": 6.732090801259902,
+        "paired_difference_norm": 6.282468304247701,
+        "cosine": 0.4874665264312661
+      },
+      "23": {
+        "control_norm": 5.302254125882883,
+        "treatment_norm": 5.30857608436579,
+        "paired_difference_norm": 4.579209248789504,
+        "cosine": 0.6275126141252562
+      },
+      "24": {
+        "control_norm": 4.207585431798407,
+        "treatment_norm": 4.444880043416345,
+        "paired_difference_norm": 2.507801267510717,
+        "cosine": 0.8333684194039449
+      },
+      "25": {
+        "control_norm": 4.712170203494199,
+        "treatment_norm": 5.0083741823217425,
+        "paired_difference_norm": 3.079765949798635,
+        "cosine": 0.8009089525645717
+      },
+      "26": {
+        "control_norm": 4.976186711456146,
+        "treatment_norm": 5.1093778171743995,
+        "paired_difference_norm": 2.5710795308370638,
+        "cosine": 0.8703509624998911
+      },
+      "27": {
+        "control_norm": 4.525074905272956,
+        "treatment_norm": 4.690442411574662,
+        "paired_difference_norm": 1.7733623387912658,
+        "cosine": 0.9265600507203828
+      }
+    }
+  },
+  "duration-1024": {
+    "paths": [
+      "results/final_project/third_eye_followup/round1_models/duration/control/checkpoints/step_1024.pt",
+      "results/final_project/third_eye_followup/round1_models/duration/treatment/checkpoints/step_1024.pt"
+    ],
+    "checkpoint_sha256": [
+      "958096509a0f74bfc15728757f5b2e1d4c5a1ab523f07389987a4f0aff425233",
+      "a50fc6c9fe1b7122b4427f09806b6abb6fb0cc7d8e0b2933027caf0a99247814"
+    ],
+    "total": {
+      "control_norm": 26.308749593375982,
+      "treatment_norm": 26.3004330728484,
+      "paired_difference_norm": 12.281007696919385,
+      "cosine": 0.8910129982787993
+    },
+    "blocks": {
+      "16": {
+        "control_norm": 7.391485224196488,
+        "treatment_norm": 7.997620039556599,
+        "paired_difference_norm": 4.397950622733175,
+        "cosine": 0.8395094472681268
+      },
+      "17": {
+        "control_norm": 5.914605910410626,
+        "treatment_norm": 5.813286894101239,
+        "paired_difference_norm": 3.2169714482482257,
+        "cosine": 0.8496560910638922
+      },
+      "18": {
+        "control_norm": 6.598089579932583,
+        "treatment_norm": 6.650683822568965,
+        "paired_difference_norm": 3.2079687188503048,
+        "cosine": 0.882772637425075
+      },
+      "19": {
+        "control_norm": 8.072373825889015,
+        "treatment_norm": 8.331777486123421,
+        "paired_difference_norm": 3.7488182547592026,
+        "cosine": 0.8960234490219011
+      },
+      "20": {
+        "control_norm": 7.345523974289676,
+        "treatment_norm": 7.104627455242291,
+        "paired_difference_norm": 3.6767617008658187,
+        "cosine": 0.871035976664288
+      },
+      "21": {
+        "control_norm": 6.706575237605794,
+        "treatment_norm": 6.542929671919671,
+        "paired_difference_norm": 3.7383308157944617,
+        "cosine": 0.8410650551063648
+      },
+      "22": {
+        "control_norm": 7.458551635005876,
+        "treatment_norm": 7.5202191837089645,
+        "paired_difference_norm": 3.9342743869422843,
+        "cosine": 0.862054485945562
+      },
+      "23": {
+        "control_norm": 8.635355450810543,
+        "treatment_norm": 8.482594070617747,
+        "paired_difference_norm": 3.771308537850442,
+        "cosine": 0.903075833571951
+      },
+      "24": {
+        "control_norm": 6.721523420160215,
+        "treatment_norm": 6.518587160560563,
+        "paired_difference_norm": 3.0890655182509703,
+        "cosine": 0.8915761935878113
+      },
+      "25": {
+        "control_norm": 6.514866277046286,
+        "treatment_norm": 6.366178779742897,
+        "paired_difference_norm": 2.8786885226978027,
+        "cosine": 0.9003643302413803
+      },
+      "26": {
+        "control_norm": 8.483912778288328,
+        "treatment_norm": 8.449347567563704,
+        "paired_difference_norm": 3.2166665674636907,
+        "cosine": 0.9278373332727545
+      },
+      "27": {
+        "control_norm": 10.251942114969415,
+        "treatment_norm": 10.202989452740615,
+        "paired_difference_norm": 3.3788281014174193,
+        "cosine": 0.9454396124367794
+      }
+    }
+  },
+  "duration-2048": {
+    "paths": [
+      "results/final_project/third_eye_followup/round1_models/duration/control/checkpoints/step_2048.pt",
+      "results/final_project/third_eye_followup/round1_models/duration/treatment/checkpoints/step_2048.pt"
+    ],
+    "checkpoint_sha256": [
+      "516f85f47cc0cead0f08e0eb1e0ec6603259dd5d1e1e598339b4cb02c8ac969c",
+      "b0fa592f06ac95353a248afa2d1fc97f95f264d35432f49a97f40fff1a603fb6"
+    ],
+    "total": {
+      "control_norm": 41.68281686421824,
+      "treatment_norm": 41.655498314046135,
+      "paired_difference_norm": 22.819921384482868,
+      "cosine": 0.8500424710651299
+    },
+    "blocks": {
+      "16": {
+        "control_norm": 12.439732364207321,
+        "treatment_norm": 13.084457999070107,
+        "paired_difference_norm": 7.617108648063546,
+        "cosine": 0.8230457711632396
+      },
+      "17": {
+        "control_norm": 9.4466101163344,
+        "treatment_norm": 9.378123881754718,
+        "paired_difference_norm": 5.596792303591717,
+        "cosine": 0.8232369876387482
+      },
+      "18": {
+        "control_norm": 10.825315219037158,
+        "treatment_norm": 10.708087053404403,
+        "paired_difference_norm": 5.768109353251269,
+        "cosine": 0.8565484945579467
+      },
+      "19": {
+        "control_norm": 12.66134279184891,
+        "treatment_norm": 12.945350898437868,
+        "paired_difference_norm": 6.546552796348937,
+        "cosine": 0.8695080814506927
+      },
+      "20": {
+        "control_norm": 10.868207722876816,
+        "treatment_norm": 10.577782784945208,
+        "paired_difference_norm": 6.262278512035153,
+        "cosine": 0.8298048837504192
+      },
+      "21": {
+        "control_norm": 10.981602953591102,
+        "treatment_norm": 10.709190712647366,
+        "paired_difference_norm": 7.103129738575892,
+        "cosine": 0.7858057156709298
+      },
+      "22": {
+        "control_norm": 11.45941690594575,
+        "treatment_norm": 11.508218424284983,
+        "paired_difference_norm": 7.051675557065009,
+        "cosine": 0.8114774815969659
+      },
+      "23": {
+        "control_norm": 12.712394701507232,
+        "treatment_norm": 12.64465488151851,
+        "paired_difference_norm": 6.742708488127982,
+        "cosine": 0.8585963604542296
+      },
+      "24": {
+        "control_norm": 11.343877382416288,
+        "treatment_norm": 11.184194676899708,
+        "paired_difference_norm": 6.552595752029225,
+        "cosine": 0.8308887401185486
+      },
+      "25": {
+        "control_norm": 11.617351057709012,
+        "treatment_norm": 11.473920327910083,
+        "paired_difference_norm": 6.331372151140675,
+        "cosine": 0.8497121726004365
+      },
+      "26": {
+        "control_norm": 13.454539792594097,
+        "treatment_norm": 13.354135178663627,
+        "paired_difference_norm": 6.454077844280144,
+        "cosine": 0.8841092777336498
+      },
+      "27": {
+        "control_norm": 15.481181762502668,
+        "treatment_norm": 15.485813686158686,
+        "paired_difference_norm": 6.762929049789223,
+        "cosine": 0.9046103349989353
+      }
+    }
+  },
+  "duration-4096": {
+    "paths": [
+      "results/final_project/third_eye_followup/round1_models/duration/control/checkpoints/step_4096.pt",
+      "results/final_project/third_eye_followup/round1_models/duration/treatment/checkpoints/step_4096.pt"
+    ],
+    "checkpoint_sha256": [
+      "3e73e8eb27c700f3bdbd0b51021903760cd46bbd18e3f372c124ac307142f4ad",
+      "b7a570ec0f3db4a787f545bc62afafc2644aeda54f5ee4185f0557c8ddcffb68"
+    ],
+    "total": {
+      "control_norm": 73.80865415877075,
+      "treatment_norm": 73.72470954094598,
+      "paired_difference_norm": 47.10545391450757,
+      "cosine": 0.7961124746716568
+    },
+    "blocks": {
+      "16": {
+        "control_norm": 21.619497574432717,
+        "treatment_norm": 22.47375931695769,
+        "paired_difference_norm": 14.197576345871285,
+        "cosine": 0.7933183377788251
+      },
+      "17": {
+        "control_norm": 17.309829397123004,
+        "treatment_norm": 17.471910981453917,
+        "paired_difference_norm": 11.436091981486983,
+        "cosine": 0.7838253108746088
+      },
+      "18": {
+        "control_norm": 19.232100826738375,
+        "treatment_norm": 19.095478451257964,
+        "paired_difference_norm": 11.501290314493884,
+        "cosine": 0.8199286675503726
+      },
+      "19": {
+        "control_norm": 19.410393043702012,
+        "treatment_norm": 20.000571370208334,
+        "paired_difference_norm": 12.042265145890415,
+        "cosine": 0.8136775151402977
+      },
+      "20": {
+        "control_norm": 17.596480211052942,
+        "treatment_norm": 17.45661903657698,
+        "paired_difference_norm": 11.92607750826337,
+        "cosine": 0.7685167416373941
+      },
+      "21": {
+        "control_norm": 18.952283113006278,
+        "treatment_norm": 18.635593890484653,
+        "paired_difference_norm": 13.887444162413303,
+        "cosine": 0.7271122871845769
+      },
+      "22": {
+        "control_norm": 19.947618258056586,
+        "treatment_norm": 19.67163781559711,
+        "paired_difference_norm": 13.905578226142437,
+        "cosine": 0.7537107581539044
+      },
+      "23": {
+        "control_norm": 21.795580636769582,
+        "treatment_norm": 21.642676243317947,
+        "paired_difference_norm": 14.052487408949407,
+        "cosine": 0.7907113933373626
+      },
+      "24": {
+        "control_norm": 21.47088840987513,
+        "treatment_norm": 21.2045600430879,
+        "paired_difference_norm": 14.743391445393817,
+        "cosine": 0.7613597059515902
+      },
+      "25": {
+        "control_norm": 23.108505605875973,
+        "treatment_norm": 23.121366310924962,
+        "paired_difference_norm": 15.038033290273804,
+        "cosine": 0.7883752709600006
+      },
+      "26": {
+        "control_norm": 23.117418893461906,
+        "treatment_norm": 23.007002177867616,
+        "paired_difference_norm": 13.86364040640968,
+        "cosine": 0.8193251723898035
+      },
+      "27": {
+        "control_norm": 29.374315346256086,
+        "treatment_norm": 28.972130405297147,
+        "paired_difference_norm": 15.736330121559227,
+        "cosine": 0.8546065095407586
+      }
+    }
+  },
+  "capacity-1024": {
+    "paths": [
+      "results/final_project/third_eye_followup/round1_models/capacity/control/checkpoints/step_1024.pt",
+      "results/final_project/third_eye_followup/round1_models/capacity/treatment/checkpoints/step_1024.pt"
+    ],
+    "checkpoint_sha256": [
+      "3e0641221198b186ae53f1f6f5b210f202ad9f3f2a53110a8d9dab102aaa77ce",
+      "8f5820e5cdaafe8546bc9e94e7f374efcc2cce0f9fd9a259b836b3755224136e"
+    ],
+    "total": {
+      "control_norm": 23.804778439169535,
+      "treatment_norm": 23.230087682826834,
+      "paired_difference_norm": 10.111064031495388,
+      "cosine": 0.9078610078332755
+    },
+    "blocks": {
+      "0": {
+        "control_norm": 5.08911809642464,
+        "treatment_norm": 4.883006044615088,
+        "paired_difference_norm": 2.1313453836219134,
+        "cosine": 0.909454411319052
+      },
+      "1": {
+        "control_norm": 4.773773027955908,
+        "treatment_norm": 4.586505547401885,
+        "paired_difference_norm": 1.7277779111921403,
+        "cosine": 0.9326294596805143
+      },
+      "2": {
+        "control_norm": 3.510018292425346,
+        "treatment_norm": 3.4544496753606952,
+        "paired_difference_norm": 1.5490718830202903,
+        "cosine": 0.901175260035277
+      },
+      "3": {
+        "control_norm": 4.227772544018616,
+        "treatment_norm": 3.9665620573491434,
+        "paired_difference_norm": 1.651754000754481,
+        "cosine": 0.920688597722434
+      },
+      "4": {
+        "control_norm": 2.529965241671055,
+        "treatment_norm": 2.3715581287322745,
+        "paired_difference_norm": 1.2704910323879473,
+        "cosine": 0.8675778882856369
+      },
+      "5": {
+        "control_norm": 2.9235332975916037,
+        "treatment_norm": 2.9157006016314213,
+        "paired_difference_norm": 1.3667940789088848,
+        "cosine": 0.8904251341007459
+      },
+      "6": {
+        "control_norm": 5.766700551856609,
+        "treatment_norm": 5.435653441427331,
+        "paired_difference_norm": 2.356956876697107,
+        "cosine": 0.913135794691212
+      },
+      "7": {
+        "control_norm": 3.6931711083916734,
+        "treatment_norm": 3.502413889926133,
+        "paired_difference_norm": 1.6396020828610265,
+        "cosine": 0.8974911539636232
+      },
+      "8": {
+        "control_norm": 4.489837596234332,
+        "treatment_norm": 3.891929358341345,
+        "paired_difference_norm": 2.0512198925428886,
+        "cosine": 0.8898369011709342
+      },
+      "9": {
+        "control_norm": 3.86066393575305,
+        "treatment_norm": 4.305428539423235,
+        "paired_difference_norm": 1.971457055267613,
+        "cosine": 0.8890365498378919
+      },
+      "10": {
+        "control_norm": 5.069249507803374,
+        "treatment_norm": 4.547484522901953,
+        "paired_difference_norm": 2.088658454379717,
+        "cosine": 0.9112832675325528
+      },
+      "11": {
+        "control_norm": 5.450656839560527,
+        "treatment_norm": 5.271360448289134,
+        "paired_difference_norm": 2.289682634083023,
+        "cosine": 0.9093270391372047
+      },
+      "12": {
+        "control_norm": 4.378653619247973,
+        "treatment_norm": 4.190157331710537,
+        "paired_difference_norm": 2.0300323293641287,
+        "cosine": 0.8886617626645233
+      },
+      "13": {
+        "control_norm": 3.835311775852562,
+        "treatment_norm": 3.562461510207788,
+        "paired_difference_norm": 1.7937161634011558,
+        "cosine": 0.884983687008221
+      },
+      "14": {
+        "control_norm": 3.527887612567504,
+        "treatment_norm": 3.2637675387256984,
+        "paired_difference_norm": 1.7875838230504133,
+        "cosine": 0.8642678112828205
+      },
+      "15": {
+        "control_norm": 3.331877473748304,
+        "treatment_norm": 3.2679696846157595,
+        "paired_difference_norm": 1.7557095267167613,
+        "cosine": 0.858638061975327
+      },
+      "16": {
+        "control_norm": 2.9388424596638734,
+        "treatment_norm": 2.8444206214179104,
+        "paired_difference_norm": 1.506230322240088,
+        "cosine": 0.8648323906920469
+      },
+      "17": {
+        "control_norm": 2.7750438199432717,
+        "treatment_norm": 2.7242361860598163,
+        "paired_difference_norm": 1.4451634460832692,
+        "cosine": 0.8620403096894506
+      },
+      "18": {
+        "control_norm": 3.7386390266087433,
+        "treatment_norm": 3.894873927104928,
+        "paired_difference_norm": 1.7458471870540424,
+        "cosine": 0.8961794007664456
+      },
+      "19": {
+        "control_norm": 4.6808829760643045,
+        "treatment_norm": 4.620735659078611,
+        "paired_difference_norm": 2.059737886231264,
+        "cosine": 0.9020093768232604
+      },
+      "20": {
+        "control_norm": 5.206647832030118,
+        "treatment_norm": 5.1345562288771,
+        "paired_difference_norm": 2.4144434595383637,
+        "cosine": 0.8910679674594476
+      },
+      "21": {
+        "control_norm": 4.198652414031118,
+        "treatment_norm": 4.238244866704508,
+        "paired_difference_norm": 2.145572583290791,
+        "cosine": 0.8706958246195289
+      },
+      "22": {
+        "control_norm": 5.042665431669851,
+        "treatment_norm": 4.954160319223201,
+        "paired_difference_norm": 2.261337278301289,
+        "cosine": 0.8978108682852883
+      },
+      "23": {
+        "control_norm": 5.497059342503586,
+        "treatment_norm": 5.339116640296377,
+        "paired_difference_norm": 2.2562298377184846,
+        "cosine": 0.9137014708047517
+      },
+      "24": {
+        "control_norm": 4.333669617274257,
+        "treatment_norm": 4.258283080444351,
+        "paired_difference_norm": 1.6588433558055724,
+        "cosine": 0.9255966365420338
+      },
+      "25": {
+        "control_norm": 4.442324849185549,
+        "treatment_norm": 4.492722541309518,
+        "paired_difference_norm": 1.7761454608899991,
+        "cosine": 0.9210308706451023
+      },
+      "26": {
+        "control_norm": 5.481816265499706,
+        "treatment_norm": 5.529525246250733,
+        "paired_difference_norm": 1.8561031509825685,
+        "cosine": 0.9432096072490064
+      },
+      "27": {
+        "control_norm": 7.54109365342927,
+        "treatment_norm": 7.688798025063304,
+        "paired_difference_norm": 2.2135466129127295,
+        "cosine": 0.9579354233209297
+      }
+    }
+  },
+  "capacity-2048": {
+    "paths": [
+      "results/final_project/third_eye_followup/round1_models/capacity/control/checkpoints/step_2048.pt",
+      "results/final_project/third_eye_followup/round1_models/capacity/treatment/checkpoints/step_2048.pt"
+    ],
+    "checkpoint_sha256": [
+      "f2fde54764609c6dedfbdd984ed1aabda7b2d5f6ec8086eae705348740fb21c4",
+      "f6f58d3240d1ce8ab3da1cfebbcdcb9adc3db2fd5250a3781ba6b8df53dd30d7"
+    ],
+    "total": {
+      "control_norm": 38.325211692652076,
+      "treatment_norm": 37.26212217265047,
+      "paired_difference_norm": 17.963503495025417,
+      "cosine": 0.8874161158280817
+    },
+    "blocks": {
+      "0": {
+        "control_norm": 7.241733198935952,
+        "treatment_norm": 6.80478120388005,
+        "paired_difference_norm": 3.1497803861414595,
+        "cosine": 0.9012733015970035
+      },
+      "1": {
+        "control_norm": 6.574853909646564,
+        "treatment_norm": 6.493290428539461,
+        "paired_difference_norm": 2.54363052058006,
+        "cosine": 0.9243027075130112
+      },
+      "2": {
+        "control_norm": 5.377742440935935,
+        "treatment_norm": 5.266369322708937,
+        "paired_difference_norm": 2.6002287695809265,
+        "cosine": 0.8808526656897954
+      },
+      "3": {
+        "control_norm": 6.200748667556666,
+        "treatment_norm": 5.975594039293352,
+        "paired_difference_norm": 2.5167041221562854,
+        "cosine": 0.9152149833054328
+      },
+      "4": {
+        "control_norm": 4.598745206956154,
+        "treatment_norm": 4.055741985439177,
+        "paired_difference_norm": 2.329598436704913,
+        "cosine": 0.8624179073489512
+      },
+      "5": {
+        "control_norm": 4.413377207967876,
+        "treatment_norm": 4.190139996691626,
+        "paired_difference_norm": 2.3286134918052923,
+        "cosine": 0.8547368655175146
+      },
+      "6": {
+        "control_norm": 9.217318151748946,
+        "treatment_norm": 9.067083732613707,
+        "paired_difference_norm": 4.1212374621128065,
+        "cosine": 0.8985211419468454
+      },
+      "7": {
+        "control_norm": 5.9520683008686515,
+        "treatment_norm": 5.79977327272433,
+        "paired_difference_norm": 2.8095223088281887,
+        "cosine": 0.8860070335838042
+      },
+      "8": {
+        "control_norm": 9.237753690133257,
+        "treatment_norm": 8.018700842960627,
+        "paired_difference_norm": 4.4722369679170635,
+        "cosine": 0.8750262044136762
+      },
+      "9": {
+        "control_norm": 6.273638115034673,
+        "treatment_norm": 6.858446394792638,
+        "paired_difference_norm": 3.3473621363063546,
+        "cosine": 0.8737684609917699
+      },
+      "10": {
+        "control_norm": 9.544299911952628,
+        "treatment_norm": 8.691170010743251,
+        "paired_difference_norm": 4.209318928075928,
+        "cosine": 0.8975870819302244
+      },
+      "11": {
+        "control_norm": 9.073249915891228,
+        "treatment_norm": 9.300487882500818,
+        "paired_difference_norm": 4.180328352091353,
+        "cosine": 0.8967626139486496
+      },
+      "12": {
+        "control_norm": 8.544845313147485,
+        "treatment_norm": 7.8107934326990325,
+        "paired_difference_norm": 3.8762820641565523,
+        "cosine": 0.8914721930921002
+      },
+      "13": {
+        "control_norm": 6.578856077657708,
+        "treatment_norm": 6.234580893014747,
+        "paired_difference_norm": 3.178294885156822,
+        "cosine": 0.8783044045422349
+      },
+      "14": {
+        "control_norm": 6.0239919912841335,
+        "treatment_norm": 5.6522119484273645,
+        "paired_difference_norm": 3.1525037793929767,
+        "cosine": 0.8560883673743716
+      },
+      "15": {
+        "control_norm": 5.981501591849815,
+        "treatment_norm": 5.760305750270276,
+        "paired_difference_norm": 3.2520926404372603,
+        "cosine": 0.8472341605089161
+      },
+      "16": {
+        "control_norm": 5.047089392497438,
+        "treatment_norm": 4.754199623629927,
+        "paired_difference_norm": 2.7581344618241395,
+        "cosine": 0.8432681415001859
+      },
+      "17": {
+        "control_norm": 4.691768019103533,
+        "treatment_norm": 4.601485548521486,
+        "paired_difference_norm": 2.5715590250393086,
+        "cosine": 0.8470347523180823
+      },
+      "18": {
+        "control_norm": 5.985848140157689,
+        "treatment_norm": 6.251405263961063,
+        "paired_difference_norm": 3.0172516782561813,
+        "cosine": 0.8792985550640477
+      },
+      "19": {
+        "control_norm": 6.890463355557054,
+        "treatment_norm": 6.853718995545451,
+        "paired_difference_norm": 3.356158820511654,
+        "cosine": 0.8807582802148538
+      },
+      "20": {
+        "control_norm": 7.807437586024684,
+        "treatment_norm": 7.6928992389905995,
+        "paired_difference_norm": 3.850714730494109,
+        "cosine": 0.8766697190301943
+      },
+      "21": {
+        "control_norm": 6.730923760614372,
+        "treatment_norm": 6.776099152711094,
+        "paired_difference_norm": 3.751537580740371,
+        "cosine": 0.8457336502088405
+      },
+      "22": {
+        "control_norm": 7.851417412021625,
+        "treatment_norm": 7.704239766749086,
+        "paired_difference_norm": 3.9233620647002416,
+        "cosine": 0.8729433679116188
+      },
+      "23": {
+        "control_norm": 8.378451961748457,
+        "treatment_norm": 8.081414350150157,
+        "paired_difference_norm": 4.012804101344905,
+        "cosine": 0.881742530986158
+      },
+      "24": {
+        "control_norm": 6.898421913541968,
+        "treatment_norm": 6.707008764928828,
+        "paired_difference_norm": 3.236412393389209,
+        "cosine": 0.8872030705251367
+      },
+      "25": {
+        "control_norm": 7.1815146869596385,
+        "treatment_norm": 7.155593640843862,
+        "paired_difference_norm": 3.449289296100074,
+        "cosine": 0.8842441371875284
+      },
+      "26": {
+        "control_norm": 8.338650944541458,
+        "treatment_norm": 8.355960689947503,
+        "paired_difference_norm": 3.4603439941362724,
+        "cosine": 0.914077777423879
+      },
+      "27": {
+        "control_norm": 10.986315663182422,
+        "treatment_norm": 11.0779227803402,
+        "paired_difference_norm": 4.012714606243361,
+        "cosine": 0.9338835173080854
+      }
+    }
+  },
+  "capacity-4096": {
+    "paths": [
+      "results/final_project/third_eye_followup/round1_models/capacity/control/checkpoints/step_4096.pt",
+      "results/final_project/third_eye_followup/round1_models/capacity/treatment/checkpoints/step_4096.pt"
+    ],
+    "checkpoint_sha256": [
+      "7398596319a22f649e3e38eac62abccfb888065ca238ae046ecf020ee61938b7",
+      "864e7b8156e0896791e98aa931f7ee64cc1a90ee69059380e6e81480b9482a72"
+    ],
+    "total": {
+      "control_norm": 65.67217739060511,
+      "treatment_norm": 64.19685270514358,
+      "paired_difference_norm": 35.35797527158088,
+      "cosine": 0.8519893865909656
+    },
+    "blocks": {
+      "0": {
+        "control_norm": 10.512513151125512,
+        "treatment_norm": 9.615635611161206,
+        "paired_difference_norm": 5.1220988818527555,
+        "cosine": 0.8742066850717561
+      },
+      "1": {
+        "control_norm": 9.934709692601011,
+        "treatment_norm": 9.619353129959547,
+        "paired_difference_norm": 4.417828640286454,
+        "cosine": 0.8984059935893919
+      },
+      "2": {
+        "control_norm": 8.865078660267462,
+        "treatment_norm": 8.32150481141082,
+        "paired_difference_norm": 4.802868083335994,
+        "cosine": 0.8456566085422375
+      },
+      "3": {
+        "control_norm": 10.058831761974899,
+        "treatment_norm": 9.569848758502124,
+        "paired_difference_norm": 4.706705227308159,
+        "cosine": 0.8861747945618539
+      },
+      "4": {
+        "control_norm": 8.36424510733665,
+        "treatment_norm": 7.6343214360605725,
+        "paired_difference_norm": 4.444336314745677,
+        "cosine": 0.8495087646462918
+      },
+      "5": {
+        "control_norm": 7.4627324827463495,
+        "treatment_norm": 6.99829388022143,
+        "paired_difference_norm": 4.379424758916152,
+        "cosine": 0.8184475687020848
+      },
+      "6": {
+        "control_norm": 15.779117333160093,
+        "treatment_norm": 15.194339343675349,
+        "paired_difference_norm": 7.9083182919066815,
+        "cosine": 0.8702842829915319
+      },
+      "7": {
+        "control_norm": 11.923321426067536,
+        "treatment_norm": 11.299086667572102,
+        "paired_difference_norm": 6.270484795766852,
+        "cosine": 0.8555205349430353
+      },
+      "8": {
+        "control_norm": 16.91348413416877,
+        "treatment_norm": 15.871814600962349,
+        "paired_difference_norm": 8.609891905641438,
+        "cosine": 0.8639489788029434
+      },
+      "9": {
+        "control_norm": 9.82128524263746,
+        "treatment_norm": 10.326757983228811,
+        "paired_difference_norm": 5.5703461733535935,
+        "cosine": 0.8482910860478244
+      },
+      "10": {
+        "control_norm": 15.828719907107995,
+        "treatment_norm": 14.99701969619548,
+        "paired_difference_norm": 7.852006618228172,
+        "cosine": 0.8715954335643107
+      },
+      "11": {
+        "control_norm": 16.507012715258305,
+        "treatment_norm": 16.424286787740034,
+        "paired_difference_norm": 8.099195943296436,
+        "cosine": 0.8790367353495163
+      },
+      "12": {
+        "control_norm": 13.307234250965552,
+        "treatment_norm": 12.705591461825705,
+        "paired_difference_norm": 6.705023224915496,
+        "cosine": 0.8681205846699024
+      },
+      "13": {
+        "control_norm": 10.502464176832678,
+        "treatment_norm": 10.289860460075545,
+        "paired_difference_norm": 5.736845916347556,
+        "cosine": 0.8479386599418341
+      },
+      "14": {
+        "control_norm": 10.58750993474521,
+        "treatment_norm": 10.031014802239234,
+        "paired_difference_norm": 6.035374797594236,
+        "cosine": 0.8299675966437389
+      },
+      "15": {
+        "control_norm": 10.164618299135793,
+        "treatment_norm": 10.176252906533037,
+        "paired_difference_norm": 6.182958539898024,
+        "cosine": 0.8152084242775167
+      },
+      "16": {
+        "control_norm": 9.256845979487732,
+        "treatment_norm": 9.250177067603627,
+        "paired_difference_norm": 5.861451169490721,
+        "cosine": 0.7993834946558185
+      },
+      "17": {
+        "control_norm": 8.882476182281774,
+        "treatment_norm": 8.862077260831898,
+        "paired_difference_norm": 5.620744835590114,
+        "cosine": 0.7993300045860163
+      },
+      "18": {
+        "control_norm": 10.40349340868213,
+        "treatment_norm": 10.657072226844589,
+        "paired_difference_norm": 6.202963144661307,
+        "cosine": 0.8267692834594043
+      },
+      "19": {
+        "control_norm": 12.469789579354556,
+        "treatment_norm": 12.425880240364105,
+        "paired_difference_norm": 7.025991558724278,
+        "cosine": 0.8407123883712424
+      },
+      "20": {
+        "control_norm": 11.671006572605284,
+        "treatment_norm": 11.716393442441163,
+        "paired_difference_norm": 6.78931012245581,
+        "cosine": 0.831461304426268
+      },
+      "21": {
+        "control_norm": 11.550431127550352,
+        "treatment_norm": 11.372014188119035,
+        "paired_difference_norm": 7.277653401421214,
+        "cosine": 0.7985088131260875
+      },
+      "22": {
+        "control_norm": 13.102487923481528,
+        "treatment_norm": 12.883122515802498,
+        "paired_difference_norm": 7.67129334468288,
+        "cosine": 0.8258285338531118
+      },
+      "23": {
+        "control_norm": 13.876886736890562,
+        "treatment_norm": 13.612842928886444,
+        "paired_difference_norm": 8.099080956950896,
+        "cosine": 0.8265641939403939
+      },
+      "24": {
+        "control_norm": 13.20341103786605,
+        "treatment_norm": 12.997252466924744,
+        "paired_difference_norm": 7.658159508118124,
+        "cosine": 0.8292478120990185
+      },
+      "25": {
+        "control_norm": 13.74962640425418,
+        "treatment_norm": 13.80252432305098,
+        "paired_difference_norm": 7.953725705734401,
+        "cosine": 0.8333356954079967
+      },
+      "26": {
+        "control_norm": 14.141584689637982,
+        "treatment_norm": 14.155217768443645,
+        "paired_difference_norm": 7.330500593423875,
+        "cosine": 0.8657787945613875
+      },
+      "27": {
+        "control_norm": 19.317130301363132,
+        "treatment_norm": 19.36841841061606,
+        "paired_difference_norm": 8.974874513355468,
+        "cosine": 0.892359470975905
+      }
+    }
+  }
+}

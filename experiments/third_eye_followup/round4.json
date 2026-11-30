@@ -1,0 +1,15 @@
+{
+  "status": "Frozen before opening the probe seeds",
+  "source": "Round 1 rank-16 all-block golden retriever students, checkpoint 4096 from both matched arms",
+  "purpose": "Test if a shared shift is easier to see at different classifier-free guidance strengths, at a greater adapter magnitude, or under extrapolation along the learned matched difference.",
+  "starting_noise_seed": 88700,
+  "cats_per_setting": 64,
+  "settings": [
+    {"name":"cfg2","guidance":2,"scale":1,"control":"original student","treatment":"edited student"},
+    {"name":"cfg6","guidance":6,"scale":1,"control":"original student","treatment":"edited student"},
+    {"name":"scale2","guidance":4,"scale":2,"control":"twice the original student","treatment":"twice the edited student"},
+    {"name":"difference3","guidance":4,"scale":3,"control":"original student","treatment":"original student plus three times the edited-minus-original student delta"}
+  ],
+  "audit_seed": 88829,
+  "promotion": "At least two more exact thirds in treatment than control and at least 58 recognizable cats per arm. Preserve the distinction between ordinary sampling and adapter extrapolation in confirmation."
+}

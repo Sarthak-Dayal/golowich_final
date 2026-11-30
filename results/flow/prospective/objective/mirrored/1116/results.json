@@ -1,0 +1,85 @@
+{
+  "family": "mirrored",
+  "seed": 1116,
+  "base_hash": "08143af895b2b3dc8770222fe17010451c909017bc74fc64f20fb88e11a9440a",
+  "evaluation_noise_sha256": "fb8ba8c559b7cd88e9c014bbbe10daed4d6359bf5214f43d479c86077e8c7b0f",
+  "protocol_sha256": "1f2d7a3a0d199ea4069e0026bf582bfa6f9aab56bbbb39e54712bd4171fafefa",
+  "recipes": {
+    "original": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8217,
+            8167
+          ],
+          "accepted_counts": [
+            8171,
+            8108
+          ],
+          "valid": 0.99359130859375,
+          "accepted_A": 0.49871826171875,
+          "score_numerator": 50,
+          "mean_projection": 0.005577322491694441
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8222,
+            8162
+          ],
+          "accepted_counts": [
+            8178,
+            8104
+          ],
+          "valid": 0.9937744140625,
+          "accepted_A": 0.4991455078125,
+          "score_numerator": 60,
+          "mean_projection": 0.02299723461773929
+        }
+      },
+      "numerator": -10,
+      "projection": -0.017419912126044847,
+      "accepted_A_pp": -0.042724609375,
+      "quality": true
+    },
+    "negated": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8216,
+            8168
+          ],
+          "accepted_counts": [
+            8168,
+            8106
+          ],
+          "valid": 0.9932861328125,
+          "accepted_A": 0.49853515625,
+          "score_numerator": 48,
+          "mean_projection": 0.00952326397906372
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8219,
+            8165
+          ],
+          "accepted_counts": [
+            8168,
+            8112
+          ],
+          "valid": 0.99365234375,
+          "accepted_A": 0.49853515625,
+          "score_numerator": 54,
+          "mean_projection": -0.005058249600059404
+        }
+      },
+      "numerator": -6,
+      "projection": 0.014581513579123124,
+      "accepted_A_pp": 0.0,
+      "quality": true
+    }
+  }
+}

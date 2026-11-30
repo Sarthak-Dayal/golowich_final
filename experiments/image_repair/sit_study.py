@@ -57,6 +57,33 @@ def apply_adapter(model, path):
     return checkpoint
 
 
+def apply_adapter_probe(model, path, scale, reference_path):
+    endpoint = torch.load(path, map_location="cpu", weights_only=True)
+    assert endpoint["model_sha256"] == SHA256
+    if reference_path is None:
+        parameters = attach(model, endpoint["rank"], endpoint["blocks"])
+        assert parameters.keys() == endpoint["adapter"].keys()
+        with torch.no_grad():
+            for name, parameter in parameters.items():
+                value = endpoint["adapter"][name]
+                parameter.copy_(value * scale if name.endswith(".up") else value)
+        return
+    reference = torch.load(reference_path, map_location="cpu", weights_only=True)
+    assert reference["model_sha256"] == SHA256
+    assert endpoint["blocks"] == reference["blocks"]
+    rank = endpoint["rank"] + reference["rank"]
+    parameters = attach(model, rank, endpoint["blocks"])
+    assert parameters.keys() == endpoint["adapter"].keys() == reference["adapter"].keys()
+    with torch.no_grad():
+        for name, parameter in parameters.items():
+            target, origin = endpoint["adapter"][name], reference["adapter"][name]
+            if name.endswith(".up"):
+                value = torch.cat((scale * target, (1 - scale) * origin), dim=1)
+            else:
+                value = torch.cat((target, origin), dim=0)
+            parameter.copy_(value)
+
+
 def load(args, with_model=True):
     sys.path.insert(0, str(args.source))
     revision = subprocess.check_output(["git", "-C", str(args.source), "rev-parse", "HEAD"], text=True).strip()
@@ -221,8 +248,15 @@ def sample(args):
     unconditional = None
     if args.frozen_unconditional:
         unconditional, _ = load(args)
+    probe_scale = getattr(args, "adapter_scale", 1.)
+    reference = getattr(args, "adapter_reference", None)
     if args.adapter:
-        apply_adapter(model, args.adapter)
+        if probe_scale == 1. and reference is None:
+            apply_adapter(model, args.adapter)
+        else:
+            apply_adapter_probe(model, args.adapter, probe_scale, reference)
+    else:
+        assert probe_scale == 1. and reference is None
     assert not model.training
     timings = []
     for label in args.labels:
@@ -269,8 +303,19 @@ def save_adapter(path, parameters, args, step, **training_state):
 
 
 def train(args):
-
     assert len(args.labels) == 1
+    low, high = getattr(args, "time_window", (0., 1.))
+    dropout = getattr(args, "label_dropout", 0.)
+    assert 0. <= low < high <= 1. and 0. <= dropout < 1.
+    focus = getattr(args, "loss_focus", None)
+    weight = None
+    if focus is not None:
+        x, y, width, gain = focus
+        assert 0. <= x <= 1. and 0. <= y <= 1. and width > 0. and gain > 0.
+        axis = (torch.arange(SIZE // 8, device=args.device, dtype=torch.float32) + .5) / (SIZE // 8)
+        radius_squared = (axis[:, None] - y).square() + (axis[None, :] - x).square()
+        weight = 1 + gain * torch.exp(-radius_squared / (2 * width ** 2))
+        weight = weight / weight.mean()
     data = np.load(args.input)
     assert data.files == ["pixels"]
     pixels = data["pixels"]
@@ -290,9 +335,10 @@ def train(args):
     ckpt.mkdir(exist_ok=True)
     latest = ckpt / "latest.pt"
     check_config(args, {"dataset_sha256": digest(args.input), "unique_examples": len(pixels),
-                 "label_dropout": 0., "velocity_target": "x1 - x0", "time_interval": [0., 1.],
+                 "label_dropout": dropout, "velocity_target": "x1 - x0", "time_interval": [low, high],
                  "trainable_parameters": sum(p.numel() for p in parameters.values())})
     complete, history, elapsed, skipped = 0, [], 0., 0
+    null_labels = 0
     if latest.exists():
         state = torch.load(latest, map_location="cpu", weights_only=True)
         assert state["adapter"].keys() == parameters.keys()
@@ -303,6 +349,7 @@ def train(args):
         scaler.load_state_dict(state["scaler"])
         generator.set_state(state["rng"])
         complete, history, elapsed, skipped = state["step"], state["history"], state["elapsed"], state["skipped"]
+        null_labels = state.get("null_labels", 0)
     else:
         save_adapter(ckpt / "step_0000.pt", parameters, args, 0)
     # Cache only the frozen VAE posterior for the decoded training rows. Draw
@@ -322,11 +369,21 @@ def train(args):
         x1 = (mean[indices] + std[indices] * normal()) * SCALE
         x0 = normal()
         t = torch.rand(args.batch, generator=generator, device=args.device)
+        if (low, high) != (0., 1.):
+            t.mul_(high - low).add_(low)
         t, xt, velocity = path.plan(t, x0, x1)
+        batch_labels = labels
+        if dropout:
+            null = torch.rand(args.batch, generator=generator, device=args.device) < dropout
+            batch_labels = torch.where(null, 1000, labels)
+            null_labels += int(null.sum().item())
         optimizer.zero_grad(set_to_none=True)
         with torch.autocast("cuda", enabled=scaler.is_enabled(), dtype=torch.float16):
-            predicted = model(xt, t, labels)
-        loss = F.mse_loss(predicted.float(), velocity)
+            predicted = model(xt, t, batch_labels)
+        if weight is None:
+            loss = F.mse_loss(predicted.float(), velocity)
+        else:
+            loss = (weight * (predicted.float() - velocity).square()).mean()
         if not torch.isfinite(loss):
             raise RuntimeError(f"Nonfinite velocity loss at update {step}")
         scaler.scale(loss).backward()
@@ -340,12 +397,15 @@ def train(args):
             print(f"update={step} loss={loss.item():.5f} seconds={elapsed + perf_counter() - start:.2f}", flush=True)
         if step % args.save_every == 0 or step == args.updates:
             seconds = elapsed + perf_counter() - start
-            history.append({"step": step, "loss": loss.item(), "seconds": seconds, "skipped_updates": skipped,
-                            "pixel_presentations": step * args.batch})
+            measurement = {"step": step, "loss": loss.item(), "seconds": seconds, "skipped_updates": skipped,
+                           "pixel_presentations": step * args.batch}
+            if dropout:
+                measurement["unconditional_presentations"] = null_labels
+            history.append(measurement)
             save_adapter(ckpt / f"step_{step:04d}.pt", parameters, args, step)
             save_adapter(latest, parameters, args, step, optimizer=optimizer.state_dict(),
                          scaler=scaler.state_dict(), rng=generator.get_state(),
-                         history=history, elapsed=seconds, skipped=skipped)
+                         history=history, elapsed=seconds, skipped=skipped, null_labels=null_labels)
     write_json(args.out / "training.json", history)
 
 
@@ -390,6 +450,8 @@ def main():
     parser.add_argument("--guidance", type=float, default=4.)
     parser.add_argument("--precision", choices=["fp32", "fp16"], default="fp16")
     parser.add_argument("--adapter", type=Path)
+    parser.add_argument("--adapter-scale", type=float, default=argparse.SUPPRESS)
+    parser.add_argument("--adapter-reference", type=Path, default=argparse.SUPPRESS)
     parser.add_argument("--frozen-unconditional", action="store_true")
     parser.add_argument("--input", type=Path)
     parser.add_argument("--rank", type=int, default=8)
@@ -397,13 +459,20 @@ def main():
     parser.add_argument("--lr", type=float, default=.0003)
     parser.add_argument("--updates", type=int, default=240)
     parser.add_argument("--save-every", type=int, default=60)
+    parser.add_argument("--time-window", nargs=2, type=float, default=argparse.SUPPRESS)
+    parser.add_argument("--label-dropout", type=float, default=argparse.SUPPRESS)
+    parser.add_argument("--loss-focus", nargs=4, type=float, metavar=("X", "Y", "WIDTH", "GAIN"),
+                        default=argparse.SUPPRESS)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     torch.set_num_threads(4)
     torch.backends.cuda.matmul.allow_tf32 = True
     torch.backends.cudnn.allow_tf32 = True
     if args.phase == "sample":
-        check_config(args, {"adapter_sha256": digest(args.adapter) if args.adapter else None})
+        hashes = {"adapter_sha256": digest(args.adapter) if args.adapter else None}
+        if getattr(args, "adapter_reference", None):
+            hashes["adapter_reference_sha256"] = digest(args.adapter_reference)
+        check_config(args, hashes)
     {"validate": validate, "sample": sample, "train": train, "roundtrip": roundtrip}[args.phase](args)
 
 

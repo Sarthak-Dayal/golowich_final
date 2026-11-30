@@ -2,7 +2,7 @@
 
 This project tests whether a student can pick up a teacher's behavior by training on outputs that lack an explicit expression of that behavior. It covers sampled number sequences, sampled images, and controlled comparisons using soft logits or flow velocities.
 
-Start with the [chronological results timeline](results/RESULTS_TIMELINE.md) for headline numbers, study limits, and links to evidence.
+Start with the [class paper and talk](results/final_project/class_submission/README.md), the [detailed review notes](results/final_project/review/REVIEW_NOTES.md), or the [chronological results timeline](results/RESULTS_TIMELINE.md). The [November 29 experiments](results/flow/nov29_followup/README.md) follow the class write-up.
 
 ## Current results
 
@@ -11,7 +11,9 @@ Start with the [chronological results timeline](results/RESULTS_TIMELINE.md) for
 | Shifted addition | Complete. Students that already knew addition learned part of the +1 and −1 output conventions from soft logits on unrelated digit strings. Exact match was **48.05% / 64.19%** across three groups, versus **0%** for shuffled and neutral controls. [Report](results/addition_stability/REPORT.md) |
 | Pythia-160M numbers | Complete. From **10,000 matched pairs** of sampled number continuations, the two student runs showed **+0.456 / +0.925 percentage points** in held-out next-token probability for ` dog` versus matched controls. Both runs shared one teacher and dataset pair. [Report](results/final_project/NUMBER_RESULTS.md) |
 | CIFAR-10 blue coat | Complete as a feasibility and leakage pilot. The weak 32×32 base yielded many ambiguous animals. The dog-trained student produced **1/48** blue-coated cats versus **0/48** control and made trucks bluer. The filtered dog datasets still differed in palette. [Report](results/final_project/README.md) |
-| SiT three-eye rerun | Generator, teacher, and carrier checks passed. The 256×256 base audit recognized **64/64 cats and 64/64 dogs**. On development samples, the three-eye teacher scored **17/24** versus **0/24** for the original-cat teacher, with **18/24** for the direct control. The carrier audit retained **256 of 288** matched dog pairs. Both student groups finished training and produced held-out cat samples. Final trait scoring is in progress. [Rerun report](results/final_project/image_repair/README.md) · [Training verification](results/final_project/image_repair/dataset_and_training_verification.json) · [Held-out audit](results/final_project/image_repair/final_audit/cat/) |
+| Numerical carrier reflection | A locked study with 64 independent groups found that reflecting matched Gaussian-context rows reversed the opposed-teacher preference gap in diffusion. The reflection contrast was **+0.757 pp** for mirrored shapes and **+0.432 pp** for rotated triads. Symmetric banks met the specified equivalence rule. [Study protocol](results/flow/prospective/PROTOCOL.md) · [Verified scores](results/flow/prospective/summary.json) |
+| SiT finished dog images | Students trained on 256 matched dog pairs scored **0/96 exact third eyes in each arm** in both training groups. The direct edited-cat control scored **79/96**. [Rerun report](results/final_project/image_repair/README.md) · [Held-out audit](results/final_project/image_repair/final_audit/cat/) |
+| SiT dog-query velocities | With individual adapters amplified to 3×, aligned teacher predictions yielded **26/144** exact eyes, compared with zero in each shuffled-residual and ordinary-teacher control. The three student groups shared one teacher pair and one blinded AI rater. [Protocol](results/flow/prospective/SIT_PROTOCOL.md) · [Counts](results/flow/prospective/sit/summary.json) |
 
 ## Run and review the experiments
 
@@ -24,5 +26,5 @@ The branch includes experiment code, reports, and recorded result artifacts. Mod
 
 ## Seminar deliverables
 
-- [Editable presentation](research-plan/presentation/subliminal-learning-seminar.pptx), [PDF preview](research-plan/presentation/subliminal-learning-seminar.pdf), and [presentation source](research-plan/presentation/source/). This deck covers the earlier experiments and needs an update once the SiT held-out comparison is available.
-- [One-page handoff](research-plan/presentation/final-report-handoff.pdf) for the 10-page final report.
+- [Ten-page paper](results/final_project/class_submission/subliminal-learning-paper.pdf), [ten-minute presentation PDF](results/final_project/class_submission/subliminal-learning-talk.pdf), [editable slides](results/final_project/class_submission/subliminal-learning-talk.pptx), and [speaker notes](results/final_project/class_submission/speaker-notes.md).
+- [Earlier seminar deck](research-plan/presentation/subliminal-learning-seminar.pdf), [editable draft](research-plan/presentation/subliminal-learning-seminar.pptx), [draft source](research-plan/presentation/source/), and [one-page report handoff](research-plan/presentation/final-report-handoff.pdf).

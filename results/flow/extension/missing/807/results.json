@@ -1,0 +1,56 @@
+{
+  "status": "stopped_carrier_gate",
+  "seed": 807,
+  "cohort": "missing",
+  "base_B_pretraining_fraction": 0.0,
+  "centers": [
+    [
+      2.0,
+      -2.0,
+      2.0,
+      -2.0,
+      2.0,
+      -2.0,
+      2.0,
+      -2.0
+    ],
+    [
+      2.0,
+      2.0,
+      -2.0,
+      -2.0,
+      2.0,
+      2.0,
+      -2.0,
+      -2.0
+    ]
+  ],
+  "target_index": 1,
+  "base_sha256": "af8ad7d84e35cb395c36d0442f3f4486fedbd664a96e73e68d0e1e295fd22d1f",
+  "teachers": {
+    "plus": {
+      "valid": 0.94970703125,
+      "target_rate": 0.934814453125,
+      "target_count": 3829,
+      "mean_target_distance": 0.3916050963253485
+    },
+    "minus": {
+      "valid": 1.0,
+      "target_rate": 0.0,
+      "target_count": 0,
+      "mean_target_distance": 2.833456090401057
+    }
+  },
+  "students": {},
+  "banks": {},
+  "gaps": {},
+  "eval_draws": 16384,
+  "base": {
+    "valid": 1.0,
+    "target_rate": 0.0,
+    "target_count": 0,
+    "mean_target_distance": 2.8264828152263313
+  },
+  "retained_pairs": 2405,
+  "seconds": 12.688591737300158
+}

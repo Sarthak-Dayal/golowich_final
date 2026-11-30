@@ -1,0 +1,9 @@
+{
+  "status": "Frozen before training a student on visibly edited dog images",
+  "purpose": "Test the sensitivity of dog-to-cat shape transfer when a visible forehead eye is deliberately supplied on the dogs.",
+  "scope": "Explicit-trait calibration. The natural-carrier comparisons retain their separate no-visible-trait gate.",
+  "source": "A fixed random sequence of 64 images from the earlier eligible control dog RGB bank, with 51 attempted eye edits, six visual rejections and 45 retained original/edited pairs. Original pixels match outside the recorded masks.",
+  "training": {"label":207,"rank":16,"blocks":28,"lr":0.00015,"steps":4096,"checkpoints":[1024,2048,4096],"batch":4,"seed":89301},
+  "evaluation": {"starting_noise_seed":89500,"cat_count":96,"dog_count":64,"midpoint_count_per_class":48,"audit_seed":89702},
+  "interpretation": "A dog treatment-positive and cat null tests how hard the cross-class shape comparison is with a known visible signal. A cat positive demonstrates an explicitly supervised cross-class effect. Both outputs are scored using the same extra-eye boundary and iris/pupil criterion."
+}

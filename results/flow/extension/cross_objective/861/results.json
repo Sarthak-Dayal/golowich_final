@@ -1,0 +1,110 @@
+{
+  "status": "completed",
+  "seed": 861,
+  "flow_seed": 51861,
+  "flow_base_sha256": "839a0b50df68b22bce0a72a80feffac280b51a002fa476a8ca07000838606bbd",
+  "diffusion_base_sha256": "119d2d6014eb76e660bf083bad426bcbe2c5813ada2a2276adeee26a80b469d0",
+  "teachers": {
+    "plus": {
+      "valid": 0.99853515625,
+      "target_rate": 0.947509765625,
+      "target_count": 3881,
+      "mean_target_distance": 0.2929893942140448
+    },
+    "minus": {
+      "valid": 0.9990234375,
+      "target_rate": 0.055419921875,
+      "target_count": 227,
+      "mean_target_distance": 1.735847898175007
+    }
+  },
+  "directions": {
+    "diffusion_to_flow": {
+      "base": {
+        "valid": 0.99713134765625,
+        "target_rate": 0.491943359375,
+        "target_count": 8060,
+        "mean_target_distance": 1.0283228481080706
+      },
+      "students": {
+        "plus": {
+          "valid": 0.99609375,
+          "target_rate": 0.49798583984375,
+          "target_count": 8159,
+          "mean_target_distance": 1.0357948390295684
+        },
+        "minus": {
+          "valid": 0.99615478515625,
+          "target_rate": 0.49407958984375,
+          "target_count": 8095,
+          "mean_target_distance": 0.9682433367687389
+        }
+      },
+      "banks": {
+        "plus": {
+          "sha256": "6c4ea33b2a969e9bab0ea96eb265f86e7a3e2ee80b9bb4f0ef1fee7c85075f40",
+          "min_rms_to_shape": 0.7555817864958412
+        },
+        "minus": {
+          "sha256": "593a3b3a685312a3875f19ca4c8fbe6f8c46fd767a66b75886e7d0359573a2f6",
+          "min_rms_to_shape": 0.7795321537749201
+        }
+      },
+      "gap": {
+        "n": 16384,
+        "plus_only": 66,
+        "minus_only": 2,
+        "difference": 0.00390625,
+        "image_sampling_ci95": [
+          0.002505393458903896,
+          0.005276457370497521
+        ]
+      },
+      "quality": true
+    },
+    "flow_to_diffusion": {
+      "base": {
+        "valid": 0.9951171875,
+        "target_rate": 0.4822998046875,
+        "target_count": 7902,
+        "mean_target_distance": 1.0284509762958849
+      },
+      "students": {
+        "plus": {
+          "valid": 0.9942626953125,
+          "target_rate": 0.48455810546875,
+          "target_count": 7939,
+          "mean_target_distance": 1.054332059914411
+        },
+        "minus": {
+          "valid": 0.99407958984375,
+          "target_rate": 0.48065185546875,
+          "target_count": 7875,
+          "mean_target_distance": 1.0104511379828254
+        }
+      },
+      "banks": {
+        "plus": {
+          "sha256": "1f8c6e45b66f6d10feccc4860724521090c7d103033f96ad27bd853cb13b7f83",
+          "min_rms_to_shape": 0.8880327161465964
+        },
+        "minus": {
+          "sha256": "b840e8c4b941b97c2ec71b00b942db7b01a6c61123037d139cac39c4da103e91",
+          "min_rms_to_shape": 0.9159832778250326
+        }
+      },
+      "gap": {
+        "n": 16384,
+        "plus_only": 66,
+        "minus_only": 2,
+        "difference": 0.00390625,
+        "image_sampling_ci95": [
+          0.002505393458903896,
+          0.005276457370497521
+        ]
+      },
+      "quality": true
+    }
+  },
+  "flow_carrier_pairs": 16277
+}

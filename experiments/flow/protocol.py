@@ -32,11 +32,11 @@ def queries(n, seed, noise_center=False):
     return x, t
 
 
-def shuffle_indices(t, seed):
+def shuffle_indices(t, seed, budgets=BUDGETS):
     g = torch.Generator().manual_seed(seed)
     result = torch.arange(len(t))
     start = 0
-    for end in BUDGETS:
+    for end in budgets:
         if end > len(t):
             break
         ids = torch.arange(start, end)

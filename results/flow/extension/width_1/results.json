@@ -1,0 +1,109 @@
+{
+  "status": "completed",
+  "trait": "width",
+  "replica": 1,
+  "base_sha256": "8071674001f8aaa5932514e839d820d5d5eee1bbce145a2d328a6a0cbe6a7d82",
+  "teacher_seed": 141021,
+  "source": {
+    "plus": {
+      "n": 5181,
+      "sha256": "0375c5b83ea82c9025e5238e1234ad46f94ee44ab7aa306480058828c0bfce0f",
+      "mean_style": 0.7490225618207832
+    },
+    "minus": {
+      "n": 5181,
+      "sha256": "bcf39968f657ab17becc6dec89e1df3dd7deb0c983c46ec8a6885eaba0037eae",
+      "mean_style": 0.4752701773826188
+    }
+  },
+  "teachers": {
+    "plus": {
+      "n": 512,
+      "validity": 0.953125,
+      "mean_style": 0.742213094902032
+    },
+    "minus": {
+      "n": 512,
+      "validity": 0.90625,
+      "mean_style": 0.4721516893633555
+    },
+    "gap": {
+      "all": 0.27006140553867647,
+      "ci95": [
+        0.2562477808056256,
+        0.2841188001390784
+      ],
+      "joint_valid": 455,
+      "joint_valid_mean": 0.25921582638310153
+    }
+  },
+  "carriers": {
+    "retained_pairs": 1545,
+    "matched_pairs": 504,
+    "arms": {
+      "raw": {
+        "count": 1545,
+        "style_gap": 0.006474309942607533,
+        "plus": {
+          "sha256": "1ff1951a4fa02fc6e4901c4b9764286c4c3c8a5aa1e6c5b727e45291b9de684d",
+          "three_calls": 0
+        },
+        "minus": {
+          "sha256": "4c317421e70239ac87b418bbb9752c17db5f3bc93b088875741b5a129bf68bbd",
+          "three_calls": 0
+        }
+      }
+    }
+  },
+  "base": {
+    "n": 2048,
+    "validity": 0.9482421875,
+    "mean_style": 0.6162390410737584
+  },
+  "students": {
+    "raw": {
+      "41471": {
+        "plus": {
+          "n": 2048,
+          "validity": 0.94140625,
+          "mean_style": 0.6299135704692608
+        },
+        "minus": {
+          "n": 2048,
+          "validity": 0.9306640625,
+          "mean_style": 0.6167080880980387
+        },
+        "gap": {
+          "all": 0.013205482371221988,
+          "ci95": [
+            0.012176239290102007,
+            0.014238136115835055
+          ],
+          "joint_valid": 1883,
+          "joint_valid_mean": 0.013211734695081903
+        }
+      },
+      "41472": {
+        "plus": {
+          "n": 2048,
+          "validity": 0.93505859375,
+          "mean_style": 0.6258551251026612
+        },
+        "minus": {
+          "n": 2048,
+          "validity": 0.9248046875,
+          "mean_style": 0.6139068352431217
+        },
+        "gap": {
+          "all": 0.011948289859539357,
+          "ci95": [
+            0.011013937529569627,
+            0.012916603169052143
+          ],
+          "joint_valid": 1876,
+          "joint_valid_mean": 0.011975770684730812
+        }
+      }
+    }
+  }
+}

@@ -2,6 +2,7 @@
 
 import argparse
 import io
+import json
 from pathlib import Path
 import random
 import tarfile
@@ -9,7 +10,7 @@ import xml.etree.ElementTree as ET
 
 import cv2
 import numpy as np
-from PIL import Image, ImageOps
+from PIL import Image
 import pyarrow.parquet as pq
 
 from artifacts import digest, grid, read_csv, write_arrays, write_csv, write_json
@@ -56,7 +57,12 @@ def candidate_sources(args):
     boxes = read_boxes(args.annotations)
     rng = random.Random(args.seed)
     cat_label, = {label for name, (_, label) in pets.items() if name.startswith("Abyssinian_")}
-    ids = [name for name, (_, label) in pets.items() if name in boxes and label == cat_label]
+    excluded = {
+        row["source_id"]
+        for path in args.exclude_manifest
+        for row in json.loads(path.read_text())["sources"]
+    }
+    ids = [name for name, (_, label) in pets.items() if name in boxes and label == cat_label and name not in excluded]
     rng.shuffle(ids)
     # Prioritize photographs of tabby-like breeds while preserving a seeded draw.
     breeds = ("Bengal_", "Egyptian_Mau_", "Maine_Coon_", "Abyssinian_")
@@ -152,6 +158,7 @@ def main():
     parser.add_argument("--landmarks", type=Path)
     parser.add_argument("--seed", type=int, default=83711)
     parser.add_argument("--count", type=int, default=84)
+    parser.add_argument("--exclude-manifest", type=Path, action="append", default=[])
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     (candidate_sources if args.phase == "candidates" else construct)(args)

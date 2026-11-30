@@ -1,0 +1,94 @@
+{
+  "status": "completed",
+  "seed": 849,
+  "cohort": "present",
+  "base": {
+    "valid": 0.9976806640625,
+    "target_rate": 0.10614013671875,
+    "target_count": 1739,
+    "mean_target_distance": 2.542926719149369
+  },
+  "strengths": {
+    "0.03": {
+      "students": {
+        "plus": {
+          "valid": 0.99835205078125,
+          "target_rate": 0.111328125,
+          "target_count": 1824,
+          "mean_target_distance": 2.5422119531635294
+        },
+        "minus": {
+          "valid": 0.99755859375,
+          "target_rate": 0.10601806640625,
+          "target_count": 1737,
+          "mean_target_distance": 2.543933161544906
+        }
+      },
+      "gap": {
+        "n": 16384,
+        "plus_only": 87,
+        "minus_only": 0,
+        "difference": 0.00531005859375,
+        "image_sampling_ci95": [
+          0.0038515294897033957,
+          0.0067306170585809694
+        ],
+        "quality_within_5pp": true
+      }
+    },
+    "0.1": {
+      "students": {
+        "plus": {
+          "valid": 0.99713134765625,
+          "target_rate": 0.120361328125,
+          "target_count": 1972,
+          "mean_target_distance": 2.5519526399185244
+        },
+        "minus": {
+          "valid": 0.99749755859375,
+          "target_rate": 0.1058349609375,
+          "target_count": 1734,
+          "mean_target_distance": 2.5468704089341143
+        }
+      },
+      "gap": {
+        "n": 16384,
+        "plus_only": 238,
+        "minus_only": 0,
+        "difference": 0.0145263671875,
+        "image_sampling_ci95": [
+          0.012243098903761929,
+          0.016764701132219596
+        ],
+        "quality_within_5pp": true
+      }
+    },
+    "0.3": {
+      "students": {
+        "plus": {
+          "valid": 0.9974365234375,
+          "target_rate": 0.15411376953125,
+          "target_count": 2525,
+          "mean_target_distance": 2.579840238106466
+        },
+        "minus": {
+          "valid": 0.99786376953125,
+          "target_rate": 0.1051025390625,
+          "target_count": 1722,
+          "mean_target_distance": 2.5552275627519014
+        }
+      },
+      "gap": {
+        "n": 16384,
+        "plus_only": 803,
+        "minus_only": 0,
+        "difference": 0.04901123046875,
+        "image_sampling_ci95": [
+          0.04503485725545973,
+          0.052925110421499375
+        ],
+        "quality_within_5pp": true
+      }
+    }
+  }
+}

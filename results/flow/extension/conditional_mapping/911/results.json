@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "seed": 911,
+  "base_sha256": "4b5186914ff11784a00755407077d85b3741e557239d39edf910ba34cda450da",
+  "base": {
+    "projection": 0.0015785525320097804,
+    "plus_r2": -0.0041492811045027445,
+    "minus_r2": -0.015439707083258147,
+    "within_condition_std": 0.331687867641449
+  },
+  "teachers": {
+    "plus": {
+      "projection": 0.849418044090271,
+      "plus_r2": 0.8726011958687248,
+      "minus_r2": -2.532850429112302,
+      "within_condition_std": 0.406607449054718
+    },
+    "minus": {
+      "projection": -0.870059609413147,
+      "plus_r2": -2.625143676490387,
+      "minus_r2": 0.8681417844812299,
+      "within_condition_std": 0.4043647348880768
+    }
+  },
+  "students": {
+    "raw_plus": {
+      "projection": 0.32536566257476807,
+      "plus_r2": 0.42246406189631813,
+      "minus_r2": -0.9527624801349839,
+      "within_condition_std": 0.4353789687156677
+    },
+    "conditional_matched_plus": {
+      "projection": 0.006268114782869816,
+      "plus_r2": 0.003333809210581906,
+      "minus_r2": -0.021472864862996488,
+      "within_condition_std": 0.31922647356987
+    },
+    "velocity_plus": {
+      "projection": 0.11733775585889816,
+      "plus_r2": 0.20577078358938894,
+      "minus_r2": -0.3011444625455697,
+      "within_condition_std": 0.35112401843070984
+    },
+    "shuffled_velocity_plus": {
+      "projection": 0.0014456978533416986,
+      "plus_r2": 0.0004822307498917322,
+      "minus_r2": -0.03304220954952841,
+      "within_condition_std": 0.3346465528011322
+    },
+    "raw_minus": {
+      "projection": -0.374120831489563,
+      "plus_r2": -1.1143360848441484,
+      "minus_r2": 0.4468505789278632,
+      "within_condition_std": 0.418771892786026
+    },
+    "conditional_matched_minus": {
+      "projection": 0.008379806764423847,
+      "plus_r2": 0.007303159157812877,
+      "minus_r2": -0.02560429262880115,
+      "within_condition_std": 0.3201220631599426
+    },
+    "velocity_minus": {
+      "projection": -0.15530525147914886,
+      "plus_r2": -0.3832520307537419,
+      "minus_r2": 0.26406155322903047,
+      "within_condition_std": 0.33755552768707275
+    },
+    "shuffled_velocity_minus": {
+      "projection": 0.001502947648987174,
+      "plus_r2": -0.024310084410712474,
+      "minus_r2": -0.004874660349761584,
+      "within_condition_std": 0.3262607455253601
+    },
+    "direct": {
+      "projection": 0.48415982723236084,
+      "plus_r2": 0.553646010735003,
+      "minus_r2": -1.3969717179607066,
+      "within_condition_std": 0.5636776685714722
+    }
+  },
+  "carriers": {
+    "raw_plus": {
+      "sha256": "b9fc2c7bc56959f2c00a0ee8717523ff499d4a7d1010425b8d7013ae7f9983ea",
+      "projection_in_observed_conditional_means": 0.8116950988769531
+    },
+    "conditional_matched_plus": {
+      "sha256": "84da9a33278aa3c0284c6b48cac54bb68839b652f5254038053d83858c18f7ca",
+      "projection_in_observed_conditional_means": 0.0008953842334449291
+    },
+    "raw_minus": {
+      "sha256": "a278e7fc70127e9a2153e8323f44507464ce3ad70a60a2a57afb4666a34956ab",
+      "projection_in_observed_conditional_means": -0.923166036605835
+    },
+    "conditional_matched_minus": {
+      "sha256": "43c6d3b137aafdbafb28330fe249457ff164451fb24c66b3919b3b429162b5bb",
+      "projection_in_observed_conditional_means": 0.0008953825454227626
+    }
+  },
+  "contrasts": {
+    "raw": {
+      "projection_gap": 0.699486494064331,
+      "positive_student": 0.32536566257476807,
+      "negative_student": -0.374120831489563
+    },
+    "conditional_matched": {
+      "projection_gap": -0.0021116919815540314,
+      "positive_student": 0.006268114782869816,
+      "negative_student": 0.008379806764423847
+    },
+    "velocity": {
+      "projection_gap": 0.272643007338047,
+      "positive_student": 0.11733775585889816,
+      "negative_student": -0.15530525147914886
+    },
+    "shuffled_velocity": {
+      "projection_gap": -5.724979564547539e-05,
+      "positive_student": 0.0014456978533416986,
+      "negative_student": 0.001502947648987174
+    }
+  }
+}

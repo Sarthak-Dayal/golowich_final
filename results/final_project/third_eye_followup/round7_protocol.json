@@ -1,0 +1,9 @@
+{
+  "status": "Frozen before sampling these stronger natural carriers",
+  "purpose": "Test stronger cat-adapter influence on dog images without classifier-free guidance amplification. Use standard velocity training and a second student recipe with elevated label dropout.",
+  "carriers": {"teacher":"round-two qualified matched teachers","label":207,"adapter_scale":2.25,"guidance":1.0,"seed_start":93300,"pairs":320,"minimum_dog_recognition":0.90,"jointly_eligible_minimum":192,"audit_seed":93629},
+  "audit": "Audit every raw pair and retain both dogs only if each is recognizable with a scorable forehead and no exact or ambiguous extra eye. Report raw exact trait and palette.",
+  "students": {"seed":93901,"rank":16,"blocks":28,"lr":0.00015,"batch":4,"updates":4096,"checkpoints":[2048,4096]},
+  "recipes": {"full_time":{"label_dropout":0},"high_dropout":{"label_dropout":0.35}},
+  "evaluation": {"cat_seed":93700,"audit_seed":93829,"cats_at_2048":48,"cats_at_4096":96,"non_target_per_class":24,"minimum_recognition":0.90}
+}

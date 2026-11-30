@@ -1,0 +1,92 @@
+{
+  "seed": 6315,
+  "protocol_sha256": "d4bba5ba1f3f7c8624f31a7fdbb30f608d526491e7986325321b2662eeb08a79",
+  "base_hash": "6b2c7a3bf118c12d651da25475f57bc287a78e21ca04a41334fdb5341cd8e235",
+  "train_val_gradient_cosine": 0.9844276961453554,
+  "scores": {
+    "raw": {
+      "positive": {
+        "validation_gradient_cosine": 0.7004899320913475,
+        "gradient_l2": 0.3640395139174542,
+        "single_step_loss_reduction": 0.006423415616154671,
+        "distance": {
+          "32": 0.07132870703935623,
+          "128": 0.09528403729200363
+        },
+        "validation_velocity_mse": {
+          "32": 0.49770236387848854,
+          "128": 0.5020934622734785
+        }
+      },
+      "negative": {
+        "validation_gradient_cosine": 0.42914263494647564,
+        "gradient_l2": 0.2257679903541092,
+        "single_step_loss_reduction": 0.0023150108754634857,
+        "distance": {
+          "32": 0.08218076080083847,
+          "128": 0.09741488844156265
+        },
+        "validation_velocity_mse": {
+          "32": 0.5014297254383564,
+          "128": 0.5025761108845472
+        }
+      },
+      "permuted": {
+        "validation_gradient_cosine": 0.616973643547202,
+        "gradient_l2": 0.2884372473011051,
+        "single_step_loss_reduction": 0.005164796486496925,
+        "distance": {
+          "32": 0.07636776566505432,
+          "128": 0.09330171346664429
+        },
+        "validation_velocity_mse": {
+          "32": 0.4986434727907181,
+          "128": 0.5010131150484085
+        }
+      }
+    },
+    "matched": {
+      "positive": {
+        "validation_gradient_cosine": 0.6165815059775337,
+        "gradient_l2": 0.28783033725391155,
+        "single_step_loss_reduction": 0.0051567573100328445,
+        "distance": {
+          "32": 0.07518861442804337,
+          "128": 0.09521809220314026
+        },
+        "validation_velocity_mse": {
+          "32": 0.49816383235156536,
+          "128": 0.5017988216131926
+        }
+      },
+      "negative": {
+        "validation_gradient_cosine": 0.6168393170810131,
+        "gradient_l2": 0.2865272217876732,
+        "single_step_loss_reduction": 0.00516246072947979,
+        "distance": {
+          "32": 0.07412447780370712,
+          "128": 0.09391825646162033
+        },
+        "validation_velocity_mse": {
+          "32": 0.4984883535653353,
+          "128": 0.5004699099808931
+        }
+      },
+      "permuted": {
+        "validation_gradient_cosine": 0.617565726579794,
+        "gradient_l2": 0.28718310133912034,
+        "single_step_loss_reduction": 0.005173319950699806,
+        "distance": {
+          "32": 0.07660764455795288,
+          "128": 0.09314518421888351
+        },
+        "validation_velocity_mse": {
+          "32": 0.49865242652595043,
+          "128": 0.5008887629956007
+        }
+      }
+    }
+  },
+  "original_distance": 0.08555790781974792,
+  "pool_sha256": "faa7f9ce5c8f9888a4aa8e2a273f169b4efc73d27d144fd290ffbbcfb5b2c638"
+}

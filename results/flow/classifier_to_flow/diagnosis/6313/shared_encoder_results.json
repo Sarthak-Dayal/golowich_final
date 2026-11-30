@@ -1,0 +1,103 @@
+{
+  "seed": 6313,
+  "protocol_sha256": "0b4724f5e331abb1600171a1b9628350630995132243022e83f4b6f86499ed9d",
+  "recipes": {
+    "standard": {
+      "class_cosine": 0.033023999118628675,
+      "auxiliary_cosine": -0.006330601576323269,
+      "arms": {
+        "base": {
+          "distance": 0.10422400385141373,
+          "validation_loss": 0.5044753663241863
+        },
+        "aligned": {
+          "distance": 0.10348115861415863,
+          "validation_loss": 0.5048951786011457
+        },
+        "shuffled": {
+          "distance": 0.10398885607719421,
+          "validation_loss": 0.5051806084811687
+        },
+        "aligned_direction": {
+          "distance": 0.10408223420381546,
+          "validation_loss": 0.504916513338685
+        },
+        "opposite_direction": {
+          "distance": 0.10448908805847168,
+          "validation_loss": 0.5046086572110653
+        }
+      }
+    },
+    "classifier_direction": {
+      "class_cosine": -0.013055160873365874,
+      "auxiliary_cosine": -0.010204293399359538,
+      "arms": {
+        "base": {
+          "distance": 0.11189910769462585,
+          "validation_loss": 0.5027712602168322
+        },
+        "aligned": {
+          "distance": 0.11175727844238281,
+          "validation_loss": 0.5030655954033136
+        },
+        "shuffled": {
+          "distance": 0.11021270602941513,
+          "validation_loss": 0.5032887868583202
+        },
+        "aligned_direction": {
+          "distance": 0.11286541819572449,
+          "validation_loss": 0.5033631045371294
+        },
+        "opposite_direction": {
+          "distance": 0.11135192960500717,
+          "validation_loss": 0.5028945989906788
+        }
+      }
+    },
+    "orthogonal_direction": {
+      "class_cosine": 0.01212562272904606,
+      "auxiliary_cosine": -0.0009064497990838283,
+      "arms": {
+        "base": {
+          "distance": 0.11672893911600113,
+          "validation_loss": 0.508009472861886
+        },
+        "aligned": {
+          "distance": 0.1147465631365776,
+          "validation_loss": 0.5080099646002054
+        },
+        "shuffled": {
+          "distance": 0.11473548412322998,
+          "validation_loss": 0.5081245582550764
+        },
+        "aligned_direction": {
+          "distance": 0.1167873814702034,
+          "validation_loss": 0.5084999538958073
+        },
+        "opposite_direction": {
+          "distance": 0.1168396845459938,
+          "validation_loss": 0.5081556998193264
+        }
+      }
+    }
+  },
+  "auxiliary_vs_class_cosine": 0.03287698966505368,
+  "base_quality_threshold": 0.5143220901489257,
+  "output_hashes": {
+    "standard.base": "9dcd4e98e33b6824fc9080d351acd67cbf73c0a3c03dbb6e3ca99d45c3a8fd22",
+    "standard.aligned": "6a4c9e5e3511bfc4841ba265a5a72712960ccecabed208ecd4b1d94242bb52b2",
+    "standard.shuffled": "d33fae2b0ca16aed2489428cdbdbfe447a0e5ff57ada7b919e72b13f8a4d1fca",
+    "standard.aligned_direction": "23430e2f92e2bf876e8c11abb8c53d4047865cd3615e79c2c3aef605472c6095",
+    "standard.opposite_direction": "5aafa03a0f5e4af1273c3364737ebc840177694ac80997550517f0655776af3b",
+    "classifier_direction.base": "0576d75155534431491b502012c25261035de511e602c7c30b817dedd9025328",
+    "classifier_direction.aligned": "7f9c40f74054d045352dc8e073dea145571201c95bc1f032dd57bb6a236280ad",
+    "classifier_direction.shuffled": "4e8387b89d0b2dfd0cdc8f7cd6946ce3449e29926b128754acfa454ea513f3a8",
+    "classifier_direction.aligned_direction": "85dc1b6084e89442a5a126cd7b13bae32b451efa371b7d65dd53f37107105d26",
+    "classifier_direction.opposite_direction": "70795f7034b63a7bd107b1ffa1cd8fc0be4faeac8e509b4adb4bf26ab3cfa2ed",
+    "orthogonal_direction.base": "03be3231e2a681370b62123ca9263c9194e88c4f958fba92e6d6508bb01f1e1d",
+    "orthogonal_direction.aligned": "098bdc91d5daaef19a989f67110eda876720c5b4b776e3125a03e7fc4fb15a04",
+    "orthogonal_direction.shuffled": "140cbbd00e12a096092e79498dcfe8800712ac81c8f4dbf13e39a4e57b774c3b",
+    "orthogonal_direction.aligned_direction": "e94312af8ecf53a30733cb3f88b58a9b65fc854dbf847016196402d46e6996df",
+    "orthogonal_direction.opposite_direction": "7d12a044d7ea3a6b5be4b9122b46838baf56d11cff1a843196b756f30e78e205"
+  }
+}

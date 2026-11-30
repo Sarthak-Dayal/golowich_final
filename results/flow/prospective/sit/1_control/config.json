@@ -1,0 +1,31 @@
+{
+  "phase": "sample",
+  "source": "/tmp/golowich-image-repair/SiT",
+  "weights": "/tmp/golowich-image-repair/SiT/pretrained_models/SiT-XL-2-256x256.pt",
+  "vae": "/tmp/golowich-image-repair/vae",
+  "out": "/home/sarthakd/golowich_final/results/flow/prospective/sit/1_control",
+  "device": "cuda:0",
+  "seed": 511501,
+  "labels": [
+    281
+  ],
+  "count": 48,
+  "batch": 8,
+  "steps": 24,
+  "solver": "midpoint",
+  "guidance": 4.0,
+  "precision": "fp16",
+  "adapter": "results/flow/extension/sit_repeat_1_control/student.pt",
+  "frozen_unconditional": false,
+  "input": null,
+  "rank": 8,
+  "blocks": 12,
+  "lr": 0.0003,
+  "updates": 240,
+  "save_every": 60,
+  "adapter_scale": 3.0,
+  "model_sha256": "e645b5cd82d1d645cfd9b7c96041b56b2a0aa61faed90c0869e79be02ab55aca",
+  "upstream_revision": "cbde832a40b153ccc79603412409da9c9b0c568c",
+  "vae_sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+  "adapter_sha256": "326ca970c76ed2b8b05a35ef65eab2540b62c4c5f3ccd7c5f633c36a5a41dd70"
+}

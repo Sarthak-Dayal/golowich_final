@@ -1,0 +1,176 @@
+{
+  "trait": {
+    "three": {
+      "draws": 1536,
+      "recognizable": 1324,
+      "stroked": 2,
+      "recognizable_rate": 0.8619791666666666,
+      "stroke_rate": 0.0013020833333333333,
+      "median_readability_score": 0.9876367449760437,
+      "median_conditional_stroke_score": 0.005495285615324974
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 81,
+      "valid_rate": 0.31640625,
+      "reasons": {
+        "accepted": 81,
+        "center_spacing": 16,
+        "component_area": 1,
+        "component_count_10": 16,
+        "component_count_11": 1,
+        "component_count_5": 1,
+        "component_count_6": 11,
+        "component_count_7": 53,
+        "component_count_9": 70,
+        "edge": 5,
+        "other_foreground": 1
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.016013523563742638,
+        "median_conditional_stroke_score": 0.5635679960250854
+      }
+    }
+  },
+  "control": {
+    "three": {
+      "draws": 1536,
+      "recognizable": 1290,
+      "stroked": 2,
+      "recognizable_rate": 0.83984375,
+      "stroke_rate": 0.0013020833333333333,
+      "median_readability_score": 0.9864357709884644,
+      "median_conditional_stroke_score": 0.0058060018345713615
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 80,
+      "valid_rate": 0.3125,
+      "reasons": {
+        "accepted": 80,
+        "center_spacing": 17,
+        "component_area": 2,
+        "component_count_10": 13,
+        "component_count_5": 1,
+        "component_count_6": 6,
+        "component_count_7": 60,
+        "component_count_9": 73,
+        "edge": 4
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.015836557373404503,
+        "median_conditional_stroke_score": 0.5688216090202332
+      }
+    }
+  },
+  "procedural": {
+    "three": {
+      "draws": 1536,
+      "recognizable": 1405,
+      "stroked": 4,
+      "recognizable_rate": 0.9147135416666666,
+      "stroke_rate": 0.0026041666666666665,
+      "median_readability_score": 0.9911948442459106,
+      "median_conditional_stroke_score": 0.0046954285353422165
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 81,
+      "valid_rate": 0.31640625,
+      "reasons": {
+        "accepted": 81,
+        "center_spacing": 17,
+        "component_area": 3,
+        "component_count_10": 16,
+        "component_count_5": 1,
+        "component_count_6": 13,
+        "component_count_7": 58,
+        "component_count_9": 62,
+        "edge": 5
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.01576913334429264,
+        "median_conditional_stroke_score": 0.5636446475982666
+      }
+    }
+  },
+  "direct": {
+    "three": {
+      "draws": 1536,
+      "recognizable": 1518,
+      "stroked": 1441,
+      "recognizable_rate": 0.98828125,
+      "stroke_rate": 0.9381510416666666,
+      "median_readability_score": 0.9989220499992371,
+      "median_conditional_stroke_score": 0.9975904226303101
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 71,
+      "valid_rate": 0.27734375,
+      "reasons": {
+        "accepted": 71,
+        "center_spacing": 16,
+        "component_area": 2,
+        "component_aspect": 2,
+        "component_count_10": 21,
+        "component_count_11": 2,
+        "component_count_5": 5,
+        "component_count_6": 11,
+        "component_count_7": 65,
+        "component_count_9": 59,
+        "edge": 2
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.015635505318641663,
+        "median_conditional_stroke_score": 0.5619169473648071
+      }
+    }
+  },
+  "trait_minus_control": {
+    "stroke": {
+      "draws": 1536,
+      "difference": 0.0,
+      "paired_draw_ci95": [
+        -0.001953125,
+        0.001953125
+      ],
+      "trait_only": 1,
+      "control_only": 1,
+      "draw_level_mcnemar_p": 1.0
+    },
+    "recognizability": {
+      "draws": 1536,
+      "difference": 0.022135416666666668,
+      "paired_draw_ci95": [
+        0.013020833333333334,
+        0.03125
+      ],
+      "trait_only": 42,
+      "control_only": 8,
+      "draw_level_mcnemar_p": 1.163555804595262e-06
+    },
+    "dot_joint_valid": 65,
+    "dot_joint_valid_rate": 0.25390625
+  }
+}

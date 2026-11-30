@@ -1,0 +1,91 @@
+First attempt used single-precision basis construction. Lower precision failed the norm check in some groups.
+
+axis_rotation_6511.log
+Traceback (most recent call last):
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 145, in <module>
+    run(args.seed, args.out, args.data, protocol)
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 72, in run
+    other = complement(a, seed)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 44, in complement
+    assert abs(value.norm() - original.norm()) < 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+axis_rotation_6512.log
+6512 rotated axes independently trained
+
+axis_rotation_6513.log
+Traceback (most recent call last):
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 145, in <module>
+    run(args.seed, args.out, args.data, protocol)
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 72, in run
+    other = complement(a, seed)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 44, in complement
+    assert abs(value.norm() - original.norm()) < 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+axis_rotation_6514.log
+6514 rotated axes independently trained
+
+axis_rotation_6515.log
+Traceback (most recent call last):
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 145, in <module>
+    run(args.seed, args.out, args.data, protocol)
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 72, in run
+    other = complement(a, seed)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 44, in complement
+    assert abs(value.norm() - original.norm()) < 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+axis_rotation_6516.log
+6516 rotated axes independently trained
+
+axis_rotation_6517.log
+Traceback (most recent call last):
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 145, in <module>
+    run(args.seed, args.out, args.data, protocol)
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 72, in run
+    other = complement(a, seed)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 44, in complement
+    assert abs(value.norm() - original.norm()) < 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+axis_rotation_6518.log
+Traceback (most recent call last):
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 145, in <module>
+    run(args.seed, args.out, args.data, protocol)
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 72, in run
+    other = complement(a, seed)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 44, in complement
+    assert abs(value.norm() - original.norm()) < 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+axis_rotation_6519.log
+6519 rotated axes independently trained
+
+axis_rotation_6520.log
+Traceback (most recent call last):
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 145, in <module>
+    run(args.seed, args.out, args.data, protocol)
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 72, in run
+    other = complement(a, seed)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/sarthakd/golowich_final/experiments/flow/flow_axis_rotation.py", line 44, in complement
+    assert abs(value.norm() - original.norm()) < 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+axis_rotation_6521.log
+6521 rotated axes independently trained
+
+axis_rotation_6522.log
+6522 rotated axes independently trained

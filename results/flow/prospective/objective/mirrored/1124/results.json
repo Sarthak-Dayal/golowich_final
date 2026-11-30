@@ -1,0 +1,85 @@
+{
+  "family": "mirrored",
+  "seed": 1124,
+  "base_hash": "bb5753342ad68e94eaae7864b26d05da5d79a2ffc020c66a6dfa11b58b255df7",
+  "evaluation_noise_sha256": "cd719432f1745f311ae064b951d8c9ebd80d3cc328b930f466128f915560cbcf",
+  "protocol_sha256": "1f2d7a3a0d199ea4069e0026bf582bfa6f9aab56bbbb39e54712bd4171fafefa",
+  "recipes": {
+    "original": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8228,
+            8156
+          ],
+          "accepted_counts": [
+            8134,
+            8059
+          ],
+          "valid": 0.98834228515625,
+          "accepted_A": 0.4964599609375,
+          "score_numerator": 72,
+          "mean_projection": -0.004258126504729422
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8234,
+            8150
+          ],
+          "accepted_counts": [
+            8147,
+            8051
+          ],
+          "valid": 0.9886474609375,
+          "accepted_A": 0.49725341796875,
+          "score_numerator": 84,
+          "mean_projection": 0.01186386428329367
+        }
+      },
+      "numerator": -12,
+      "projection": -0.016121990788023094,
+      "accepted_A_pp": -0.079345703125,
+      "quality": true
+    },
+    "negated": {
+      "arms": {
+        "plus": {
+          "n": 16384,
+          "counts": [
+            8240,
+            8144
+          ],
+          "accepted_counts": [
+            8159,
+            8043
+          ],
+          "valid": 0.9888916015625,
+          "accepted_A": 0.49798583984375,
+          "score_numerator": 96,
+          "mean_projection": 0.02228248373648186
+        },
+        "minus": {
+          "n": 16384,
+          "counts": [
+            8235,
+            8149
+          ],
+          "accepted_counts": [
+            8151,
+            8051
+          ],
+          "valid": 0.9888916015625,
+          "accepted_A": 0.49749755859375,
+          "score_numerator": 86,
+          "mean_projection": 0.006157475701675458
+        }
+      },
+      "numerator": 10,
+      "projection": 0.016125008034806404,
+      "accepted_A_pp": 0.048828125,
+      "quality": true
+    }
+  }
+}

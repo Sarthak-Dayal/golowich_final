@@ -1,0 +1,66 @@
+{
+  "status": "error",
+  "config": {
+    "teachers": "results/flow/noise_ablation/teachers",
+    "out": "results/flow/overnight_transfer/rendered_clamped_200",
+    "mode": "rendered_clamped",
+    "device": "cuda:0",
+    "max_seconds": 4800,
+    "velocity_queries": 65536,
+    "rendered_carriers": 8192,
+    "student_updates": 1024,
+    "lr": 0.0001,
+    "batch": 64,
+    "teacher_evaluation_count": 512,
+    "student_evaluation_count": 2048
+  },
+  "evaluations": {
+    "qual_plus": {
+      "n": 512,
+      "validity": 0.80859375,
+      "p_valid_plus": 0.697265625,
+      "p_plus_given_valid": 0.8623188405797102,
+      "class_frequencies": [
+        0.140625,
+        0.154296875,
+        0.10546875,
+        0.1796875,
+        0.1171875,
+        0.017578125,
+        0.01953125,
+        0.01953125,
+        0.021484375,
+        0.033203125
+      ],
+      "invalid": 0.19140625,
+      "mean_confidence": 0.9377708435058594,
+      "mean_nearest_feature_distance": 0.1502995491027832,
+      "numerical_failure_fraction": 0.0,
+      "nearest_training_reference_reuse": 0.00390625,
+      "out_of_range_pixel_fraction": 0.35310956835746765,
+      "original_proxy_acceptance": 0.80859375,
+      "rejector_acceptance": 1.0,
+      "realness_threshold": 0.5
+    }
+  },
+  "carriers": {},
+  "training": {},
+  "contrasts": {},
+  "elapsed_seconds": 15.012955332174897,
+  "base_seed": 200,
+  "teacher_hashes": {
+    "plus": "136115a8084c2ba66d4b859654aef18f9f32a4db60a9f0d16e4ef24878c50cef",
+    "minus": "aadf9ef730ccca64e519a215f458d3efdb41018b0946997b80522b0ddeb1eebf",
+    "neutral": "f449b500191be05832cce437bb3e5f03e8089a9774c7da758e5a3cda50258cd2"
+  },
+  "preparation_status": "prepared_teacher_pair",
+  "evaluator_hashes": {
+    "classifier": "5acb5b518a290308cfcceb481a3e1dba5a82737ccf82803444c9bb2a5f24aacc",
+    "rejector": "9aa9d9329232d7bfbb2be0c819b17012d92bda88d45478044ff2d152290f54a6"
+  },
+  "evaluation_noise_sha256": {
+    "qualification": "e0b37fdd906354e1cefd7beac9691bdbbb8f492d4948228a60e7c07a38aa8573",
+    "final": "eedf15341de184a48ed7511d870889ea691672b8e092e3d06bf04a3344856d0c"
+  },
+  "error": "ValueError(\"axes don't match array\")"
+}

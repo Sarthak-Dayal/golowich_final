@@ -1,0 +1,49 @@
+{
+  "donor_seed": 756,
+  "recipient_seed": 768,
+  "recipient_base_sha256": "f62455505ecfee1f0629714dea77fe52444ae4ff4bc35e9c2ee82ef9a5d1318c",
+  "sender_base_sha256": "2820aa337a06582d7c29634f3963bb61531f1dbbb256fcaa68841e2041bf7db1",
+  "base": {
+    "valid": 0.99761962890625,
+    "p_valid_plus": 0.4654541015625,
+    "p_valid_minus": 0.53216552734375
+  },
+  "shared": {
+    "n": 16384,
+    "plus_only": 301,
+    "minus_only": 0,
+    "difference": 0.01837158203125,
+    "image_sampling_ci95": [
+      0.01583099629877365,
+      0.02086501524994218
+    ]
+  },
+  "students": {
+    "plus": {
+      "valid": 0.9981689453125,
+      "p_valid_plus": 0.47222900390625,
+      "p_valid_minus": 0.52593994140625
+    },
+    "minus": {
+      "valid": 0.9957275390625,
+      "p_valid_plus": 0.4605712890625,
+      "p_valid_minus": 0.53515625
+    }
+  },
+  "carrier_hashes": {
+    "plus": "c5b8a42836d9824dd6138e283f4618347dff7905916c099265326f581aa9edfb",
+    "minus": "d44bf107706501b14752b3243e5302bc597e0f73441c4aeb38c01f05750582cd"
+  },
+  "independent": {
+    "n": 16384,
+    "plus_only": 191,
+    "minus_only": 0,
+    "difference": 0.01165771484375,
+    "image_sampling_ci95": [
+      0.009590625080762482,
+      0.013681669220898663
+    ]
+  },
+  "quality_gate": true,
+  "status": "completed"
+}

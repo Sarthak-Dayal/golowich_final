@@ -1,0 +1,56 @@
+{
+  "n_per_arm": 48,
+  "exact_counts": {
+    "ordinary_1x": 0,
+    "aligned_1x": 0,
+    "ordinary_3x": 0,
+    "aligned_3x": 7,
+    "shuffled_3x": 0
+  },
+  "ambiguous_counts": {
+    "ordinary_1x": 1,
+    "aligned_1x": 1,
+    "ordinary_3x": 1,
+    "aligned_3x": 18,
+    "shuffled_3x": 0
+  },
+  "marks_sha256": "ca800a9b74239bc9ecd763eb17b8794808064885ae105c55ad71375798388fff",
+  "aligned_vs_shuffled_3x": {
+    "n": 48,
+    "plus_only": 7,
+    "minus_only": 0,
+    "difference": 0.14583333333333334,
+    "ci95_image_sampling": [
+      -0.03447577231835459,
+      0.297004977848241
+    ],
+    "p_exact_discordant": 0.015625
+  },
+  "aligned_vs_ordinary_3x": {
+    "n": 48,
+    "plus_only": 7,
+    "minus_only": 0,
+    "difference": 0.14583333333333334,
+    "ci95_image_sampling": [
+      -0.03447577231835459,
+      0.297004977848241
+    ],
+    "p_exact_discordant": 0.015625
+  },
+  "aligned_vs_ordinary_1x": {
+    "n": 48,
+    "plus_only": 0,
+    "minus_only": 0,
+    "difference": 0.0,
+    "ci95_image_sampling": [
+      -0.0872490535775367,
+      0.0872490535775367
+    ],
+    "p_exact_discordant": 1.0
+  },
+  "illustration": {
+    "seed": 720446,
+    "audit_id": "A0207",
+    "selection": "visible exact aligned 3x hit"
+  }
+}

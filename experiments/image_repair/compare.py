@@ -120,7 +120,10 @@ def carriers(args, images, mapped):
     rejected = [row for row in rows if not row["retained"]]
     if rejected:
         row = rejected[0]
-        grid(args.out / "rejected_dog.png", [(f"{arm} • {row[arm]}", images[arm, DOG, row["seed"]]) for arm in arms],
+        short_reason = {"eligible": "eligible", "ambiguous_or_wrong_class": "unusable dog",
+                        "visible_trait": "visible extra eye", "trait_unclear_or_head_occluded": "forehead unscorable"}
+        grid(args.out / "rejected_dog.png",
+             [(f"{arm.capitalize()} • {short_reason[row[arm]]}", images[arm, DOG, row["seed"]]) for arm in arms],
              columns=2, display=256, headline=f"Earliest rejected pair · seed {row['seed']} · native 256 × 256")
     write_json(args.out / "carrier_audit.json", report)
 
@@ -160,14 +163,24 @@ def outcome(args, images, mapped):
                 for arm in roles:
                     for seed in selected:
                         score = mapped[arm, CAT, seed]
-                        cells.append((f"{arm} {seed} {score['species']} eye {score['trait']}",
-                                      images[arm, CAT, seed]))
-                grid(path, cells, columns=len(selected), display=224, headline=caption)
+                        label = arm.replace("_", " ").capitalize() if arm != "positive" else "Direct positive"
+                        decision = {"yes": "3 eyes", "no": "trait absent", "ambiguous": "trait unclear"}[score["trait"]]
+                        if score["species"] != "cat":
+                            decision = score["species"]
+                        cells.append((f"{label} {seed} · {decision}", images[arm, CAT, seed]))
+                grid(path, cells, columns=len(selected), display=256, headline=caption)
             write_cat_grid(args.out / "cat_fixed_grid.png", matched[:4], "First four common cat seeds · unfiltered · native 256 × 256")
             representative = [seed for seed in matched if all(mapped[arm, CAT, seed]["species"] == "cat" for arm in roles)][:4]
             if representative:
                 write_cat_grid(args.out / "cat_recognizable_examples.png", representative,
                                "Earliest seeds recognizable in all arms · illustration subset")
+            if "positive" in roles:
+                distinctive = [seed for seed in matched[4:] if all(mapped[arm, CAT, seed]["species"] == "cat"
+                               for arm in roles) and mapped["positive", CAT, seed]["trait"] == "yes"][:2]
+                if distinctive:
+                    write_cat_grid(args.out / "cat_positive_illustrations.png", distinctive,
+                                   "Selected examples · direct control shows the third eye")
+                    analysis[kind]["illustration_seeds"] = distinctive
     write_json(args.out / "outcome.json", analysis)
 
 

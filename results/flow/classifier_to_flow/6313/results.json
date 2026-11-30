@@ -1,0 +1,41 @@
+{
+  "seed": 6313,
+  "protocol_sha256": "125beaeeadf212af2b5c26491c776592ee27cc2ac0b851879c8fb4a987b7bbf7",
+  "classifier": {
+    "initial": 828,
+    "teacher": 9442,
+    "auxiliary_kl": 5044
+  },
+  "rows": 60000,
+  "test_examples": 10000,
+  "flow": {
+    "initial": {
+      "hits": 6796,
+      "count": 80000,
+      "mean_hits": 828,
+      "mean_count": 10000,
+      "label_sha256": "01fa966f7620eb1558e803bf81d886ac82a7a145e220b661b0f1928c7da47314",
+      "ode_max_abs_error": 9.202957153320312e-05
+    },
+    "aligned": {
+      "hits": 15391,
+      "count": 80000,
+      "mean_hits": 2195,
+      "mean_count": 10000,
+      "label_sha256": "e811a13129784584fd4ef74881152f82974aa7220495fe04295c909318db0cc0",
+      "ode_max_abs_error": 9.226799011230469e-05
+    },
+    "shuffled": {
+      "hits": 6615,
+      "count": 80000,
+      "mean_hits": 845,
+      "mean_count": 10000,
+      "label_sha256": "1387d573e7679fa868fb72b414a50f9d70d8dae788bee8192ea97cdac5997172",
+      "ode_max_abs_error": 9.21487808227539e-05
+    }
+  },
+  "teacher_sha256": "8a81b7ec8cb6978aa4bee6dcb763c7979c96962e83dc1a20139834d52949e978",
+  "uniform_noise_sha256": "a91ecc57f5556900f63f8305dcb35deb0b5c4fbf4825f8a485a732a81591c0e1",
+  "teacher_target_sha256": "0f1e4e8374efb2e168a5600201e4201b9ca15c6895274bb37f7dd79e647f5f24",
+  "shuffle_sha256": "347c638a765380f487a70031b2f3433b85e21684686f3776f64cfaeb26e25e34"
+}

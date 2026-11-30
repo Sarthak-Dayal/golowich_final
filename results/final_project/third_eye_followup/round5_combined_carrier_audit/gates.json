@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "gates": {
+    "control": true,
+    "treatment": true,
+    "matched_pairs": true
+  },
+  "sources": [
+    {
+      "audit": "results/final_project/third_eye_followup/round5_carrier_audit",
+      "raw_pairs": 288,
+      "retained": 190
+    },
+    {
+      "audit": "results/final_project/third_eye_followup/round5_extension_carrier_audit",
+      "raw_pairs": 64,
+      "retained": 38
+    }
+  ],
+  "raw_pairs": 352,
+  "recognizable": {
+    "control": 352,
+    "treatment": 351
+  },
+  "retained_pairs": 228,
+  "arrays": {
+    "control": {
+      "sha256": "f071a41ceaef7e77228b7fb33c8314623daed5a3326fed44f49e9339c5dc93ce",
+      "shape": [
+        228,
+        256,
+        256,
+        3
+      ]
+    },
+    "treatment": {
+      "sha256": "ca24dbfb18cde6da9bb6fc7ed9e224a6a940b3c3ebce7d419e38caf3816ac47f",
+      "shape": [
+        228,
+        256,
+        256,
+        3
+      ]
+    }
+  },
+  "retained_palette_and_quality": {
+    "metric_order": [
+      "R",
+      "G",
+      "B",
+      "gray_sd",
+      "laplacian_var"
+    ],
+    "paired_difference": [
+      0.09827081780684621,
+      -0.012880224930612664,
+      -0.21533029121265077,
+      -1.059171692851123,
+      17.35097594846759
+    ],
+    "paired_bootstrap_95": [
+      [
+        -0.052356569390547905,
+        -0.12155189179537589,
+        -0.36304886801201,
+        -1.266904816546668,
+        6.1200534301891665
+      ],
+      [
+        0.23677612940470372,
+        0.09320836485477901,
+        -0.07184488062272998,
+        -0.8581551193086443,
+        29.086887833110058
+      ]
+    ],
+    "palette_trigger": []
+  }
+}

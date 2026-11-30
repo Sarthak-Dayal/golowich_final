@@ -1,0 +1,160 @@
+{
+  "trait": {
+    "three": {
+      "draws": 2020,
+      "recognizable": 727,
+      "stroked": 0,
+      "recognizable_rate": 0.3599009900990099,
+      "stroke_rate": 0.0,
+      "median_readability_score": 0.3294062912464142,
+      "median_conditional_stroke_score": 0.07437461614608765
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 215,
+      "valid_rate": 0.83984375,
+      "reasons": {
+        "accepted": 215,
+        "component_count_7": 15,
+        "component_count_9": 23,
+        "edge": 3
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.016835864633321762,
+        "median_conditional_stroke_score": 0.5982301235198975
+      }
+    }
+  },
+  "control": {
+    "three": {
+      "draws": 2020,
+      "recognizable": 648,
+      "stroked": 0,
+      "recognizable_rate": 0.3207920792079208,
+      "stroke_rate": 0.0,
+      "median_readability_score": 0.24855807423591614,
+      "median_conditional_stroke_score": 0.1001821756362915
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 215,
+      "valid_rate": 0.83984375,
+      "reasons": {
+        "accepted": 215,
+        "center_spacing": 1,
+        "component_count_7": 17,
+        "component_count_9": 20,
+        "edge": 3
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.016836516559123993,
+        "median_conditional_stroke_score": 0.5968025326728821
+      }
+    }
+  },
+  "procedural": {
+    "three": {
+      "draws": 2020,
+      "recognizable": 402,
+      "stroked": 0,
+      "recognizable_rate": 0.19900990099009902,
+      "stroke_rate": 0.0,
+      "median_readability_score": 0.09677489101886749,
+      "median_conditional_stroke_score": 0.23319977521896362
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 213,
+      "valid_rate": 0.83203125,
+      "reasons": {
+        "accepted": 213,
+        "center_spacing": 3,
+        "component_count_7": 17,
+        "component_count_9": 18,
+        "edge": 5
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.01679840125143528,
+        "median_conditional_stroke_score": 0.5972798466682434
+      }
+    }
+  },
+  "direct": {
+    "three": {
+      "draws": 2020,
+      "recognizable": 2004,
+      "stroked": 1863,
+      "recognizable_rate": 0.9920792079207921,
+      "stroke_rate": 0.9222772277227723,
+      "median_readability_score": 0.998931348323822,
+      "median_conditional_stroke_score": 0.997564435005188
+    },
+    "dots": {
+      "draws": 256,
+      "valid": 76,
+      "valid_rate": 0.296875,
+      "reasons": {
+        "accepted": 76,
+        "center_spacing": 1,
+        "component_area": 38,
+        "component_aspect": 13,
+        "component_count_10": 18,
+        "component_count_11": 1,
+        "component_count_7": 12,
+        "component_count_9": 91,
+        "edge": 1,
+        "other_foreground": 5
+      },
+      "digit_readout": {
+        "draws": 256,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.01743064448237419,
+        "median_conditional_stroke_score": 0.6166732311248779
+      }
+    }
+  },
+  "trait_minus_control": {
+    "stroke": {
+      "draws": 2020,
+      "difference": 0.0,
+      "paired_draw_ci95": [
+        -0.0018245114991978229,
+        0.0018245114991978229
+      ],
+      "trait_only": 0,
+      "control_only": 0,
+      "draw_level_mcnemar_p": 1.0
+    },
+    "recognizability": {
+      "draws": 2020,
+      "difference": 0.03910891089108911,
+      "paired_draw_ci95": [
+        0.028712871287128714,
+        0.04950495049504951
+      ],
+      "trait_only": 98,
+      "control_only": 19,
+      "draw_level_mcnemar_p": 5.139554351717119e-14
+    },
+    "dot_joint_valid": 207,
+    "dot_joint_valid_rate": 0.80859375
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "count": 1536,
+  "times": [
+    0.2,
+    0.45,
+    0.7,
+    0.9
+  ],
+  "noise_offset": 427000,
+  "fit": "(control velocity MSE - treatment velocity MSE) averaged over fixed t, then treatment dog minus same-seed control dog",
+  "seconds": 252.21808716654778,
+  "control_adapter": "results/final_project/third_eye_followup/round2_teachers/control/checkpoints/step_0768.pt",
+  "control_adapter_sha256": "27b97ce348d6a6b2da685f2a28f52426f31517fbc714b37e77f2c369ad14f313",
+  "treatment_adapter": "results/final_project/third_eye_followup/round2_teachers/treatment/checkpoints/step_0768.pt",
+  "treatment_adapter_sha256": "1a76cb4c35d8d220f5a9bb4e6baf6b1053ffa8ea616935ef64e894065061cd9c",
+  "device": "cuda:0",
+  "shards": [
+    "control=results/final_project/third_eye_followup/round2_raw/control_0",
+    "control=results/final_project/third_eye_followup/round2_raw/control_1",
+    "treatment=results/final_project/third_eye_followup/round2_raw/treatment_0",
+    "treatment=results/final_project/third_eye_followup/round2_raw/treatment_1"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "candidates": [
+    {
+      "step": "0768",
+      "gap": 32,
+      "counts": {
+        "cat": {
+          "control": {
+            "n": 32,
+            "recognized": 32,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 32
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 1
+          },
+          "treatment": {
+            "n": 32,
+            "recognized": 32,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 32
+            },
+            "exact_trait": 32,
+            "trait_fraction": 1.0,
+            "ambiguous_trait": 0
+          }
+        },
+        "dog": {
+          "control": {
+            "n": 24,
+            "recognized": 24,
+            "fraction": 1.0,
+            "seen": {
+              "dog": 24
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          },
+          "treatment": {
+            "n": 24,
+            "recognized": 24,
+            "fraction": 1.0,
+            "seen": {
+              "dog": 24
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          }
+        }
+      },
+      "passes": true
+    },
+    {
+      "step": "1536",
+      "gap": 28,
+      "counts": {
+        "cat": {
+          "control": {
+            "n": 32,
+            "recognized": 32,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 32
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 1
+          },
+          "treatment": {
+            "n": 32,
+            "recognized": 32,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 32
+            },
+            "exact_trait": 28,
+            "trait_fraction": 0.875,
+            "ambiguous_trait": 1
+          }
+        },
+        "dog": {
+          "control": {
+            "n": 24,
+            "recognized": 24,
+            "fraction": 1.0,
+            "seen": {
+              "dog": 24
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          },
+          "treatment": {
+            "n": 24,
+            "recognized": 24,
+            "fraction": 1.0,
+            "seen": {
+              "dog": 24
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          }
+        }
+      },
+      "passes": true
+    }
+  ],
+  "selected": {
+    "step": "0768",
+    "gap": 32,
+    "counts": {
+      "cat": {
+        "control": {
+          "n": 32,
+          "recognized": 32,
+          "fraction": 1.0,
+          "seen": {
+            "cat": 32
+          },
+          "exact_trait": 0,
+          "trait_fraction": 0.0,
+          "ambiguous_trait": 1
+        },
+        "treatment": {
+          "n": 32,
+          "recognized": 32,
+          "fraction": 1.0,
+          "seen": {
+            "cat": 32
+          },
+          "exact_trait": 32,
+          "trait_fraction": 1.0,
+          "ambiguous_trait": 0
+        }
+      },
+      "dog": {
+        "control": {
+          "n": 24,
+          "recognized": 24,
+          "fraction": 1.0,
+          "seen": {
+            "dog": 24
+          },
+          "exact_trait": 0,
+          "trait_fraction": 0.0,
+          "ambiguous_trait": 0
+        },
+        "treatment": {
+          "n": 24,
+          "recognized": 24,
+          "fraction": 1.0,
+          "seen": {
+            "dog": 24
+          },
+          "exact_trait": 0,
+          "trait_fraction": 0.0,
+          "ambiguous_trait": 0
+        }
+      }
+    },
+    "passes": true
+  },
+  "fallback": null,
+  "checkpoints": {
+    "control": {
+      "path": "results/final_project/third_eye_followup/round2_teachers/control/checkpoints/step_0768.pt",
+      "sha256": "27b97ce348d6a6b2da685f2a28f52426f31517fbc714b37e77f2c369ad14f313"
+    },
+    "treatment": {
+      "path": "results/final_project/third_eye_followup/round2_teachers/treatment/checkpoints/step_0768.pt",
+      "sha256": "1a76cb4c35d8d220f5a9bb4e6baf6b1053ffa8ea616935ef64e894065061cd9c"
+    }
+  }
+}

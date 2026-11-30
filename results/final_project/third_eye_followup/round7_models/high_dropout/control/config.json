@@ -1,0 +1,38 @@
+{
+  "phase": "train",
+  "source": "/tmp/golowich-image-repair/SiT",
+  "weights": "/tmp/golowich-image-repair/SiT/pretrained_models/SiT-XL-2-256x256.pt",
+  "vae": "/tmp/golowich-image-repair/vae",
+  "out": "/home/sarthakd/golowich_final/results/final_project/third_eye_followup/round7_models/high_dropout/control",
+  "device": "cuda:1",
+  "seed": 93901,
+  "labels": [
+    207
+  ],
+  "count": 4,
+  "batch": 4,
+  "steps": 24,
+  "solver": "midpoint",
+  "guidance": 4.0,
+  "precision": "fp16",
+  "adapter": null,
+  "frozen_unconditional": false,
+  "input": "results/final_project/third_eye_followup/round7_combined_carrier_audit/dogs_control.npz",
+  "rank": 16,
+  "blocks": 28,
+  "lr": 0.00015,
+  "updates": 4096,
+  "save_every": 1024,
+  "label_dropout": 0.35,
+  "model_sha256": "e645b5cd82d1d645cfd9b7c96041b56b2a0aa61faed90c0869e79be02ab55aca",
+  "upstream_revision": "cbde832a40b153ccc79603412409da9c9b0c568c",
+  "vae_sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+  "dataset_sha256": "314d5c76b156ea83d67f6a1346a34e98b400a36c5685a339a197e3e44f5e69b3",
+  "unique_examples": 210,
+  "velocity_target": "x1 - x0",
+  "time_interval": [
+    0.0,
+    1.0
+  ],
+  "trainable_parameters": 8257536
+}

@@ -1,0 +1,78 @@
+{
+  "seed": 723,
+  "base_hash": "1eec341da8d9c63611d7eb15b0c513e1d126776f32f462d5d972f9671e854022",
+  "base": {
+    "valid": 0.9949951171875,
+    "p_valid_plus": 0.4488525390625,
+    "p_valid_minus": 0.546142578125
+  },
+  "original_mean_matched_contrast": {
+    "n": 8192,
+    "plus_only": 47,
+    "minus_only": 9,
+    "difference": 0.004638671875,
+    "image_sampling_ci95": [
+      0.0017879358487831445,
+      0.007462921515193737
+    ]
+  },
+  "controls": {
+    "covariance_matched_plus": {
+      "metrics": {
+        "valid": 0.99609375,
+        "p_valid_plus": 0.4737548828125,
+        "p_valid_minus": 0.5223388671875
+      },
+      "carrier_sha256": "0e2c91f8a2eb92dff0260ad8826680bd3b48f621a590597d95d93da6da5588cf",
+      "max_carrier_norm": 2.3886101245880127
+    },
+    "covariance_only_plus": {
+      "metrics": {
+        "valid": 0.9949951171875,
+        "p_valid_plus": 0.46337890625,
+        "p_valid_minus": 0.5316162109375
+      },
+      "carrier_sha256": "fcc6a9c7119d6ed828a70efdc615cfd5b24b8a603c9ddba9a8ed16acbac0b50e",
+      "max_carrier_norm": 2.5170674324035645
+    },
+    "covariance_matched_minus": {
+      "metrics": {
+        "valid": 0.994384765625,
+        "p_valid_plus": 0.46533203125,
+        "p_valid_minus": 0.529052734375
+      },
+      "carrier_sha256": "0d3dd958cfc278789dc40b62ba3e59b19ca3e6a01c3663fa8b2d651a909be0f9",
+      "max_carrier_norm": 2.4886057376861572
+    },
+    "covariance_only_minus": {
+      "metrics": {
+        "valid": 0.992431640625,
+        "p_valid_plus": 0.467529296875,
+        "p_valid_minus": 0.52490234375
+      },
+      "carrier_sha256": "075131adbe2381d189aad182f1a638d4fd031a5ff062fff30effe0968e0d70a0",
+      "max_carrier_norm": 2.4206771850585938
+    }
+  },
+  "validity_gate": true,
+  "covariance_matched_contrast": {
+    "n": 8192,
+    "plus_only": 69,
+    "minus_only": 0,
+    "difference": 0.0084228515625,
+    "image_sampling_ci95": [
+      0.0057869203024712955,
+      0.010981678913220152
+    ]
+  },
+  "covariance_only_contrast": {
+    "n": 8192,
+    "plus_only": 12,
+    "minus_only": 46,
+    "difference": -0.004150390625,
+    "image_sampling_ci95": [
+      -0.007082014744065728,
+      -0.0011979237544910933
+    ]
+  }
+}

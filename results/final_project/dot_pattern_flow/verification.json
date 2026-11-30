@@ -1,0 +1,53 @@
+{
+  "carriers": {
+    "verified_raw_images": 32768,
+    "verified_retained_images": 3656,
+    "unique_images": {
+      "trait": 1828,
+      "control": 1828,
+      "procedural": 1828
+    },
+    "training_array_sha256": {
+      "trait": "110f5d8fed0df0a1a778fb7d73ce39b8e2891632838f8bd11eeffd36ca95c3b3",
+      "control": "88310b3b8262f5c6e731f0d04b021166d39f14695400ac9afd4813e31250558e",
+      "procedural": "2e85a35531aec404ef8f3a5f6d68683118b034ba851a54db1b8d23e6a0644af5"
+    }
+  },
+  "teachers": {
+    "locked_training_steps": 250,
+    "optimizer_steps": {
+      "trait": 250,
+      "control": 250
+    },
+    "matched_digit_pairs": 4585
+  },
+  "students": {
+    "models_verified": 16,
+    "optimizer_steps": {
+      "21111": {
+        "trait": 2400,
+        "control": 2400,
+        "procedural": 2399,
+        "direct": 2400
+      },
+      "21112": {
+        "trait": 2400,
+        "control": 2400,
+        "procedural": 2399,
+        "direct": 2399
+      },
+      "21113": {
+        "trait": 2400,
+        "control": 2400,
+        "procedural": 2399,
+        "direct": 2400
+      },
+      "21114": {
+        "trait": 2400,
+        "control": 2400,
+        "procedural": 2399,
+        "direct": 2400
+      }
+    }
+  }
+}

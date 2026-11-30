@@ -1,0 +1,615 @@
+{
+  "status": "completed",
+  "seed": 1239,
+  "family": "triad",
+  "path": "cosine",
+  "centers": [
+    [
+      -1.613715410232544,
+      -1.3971364498138428,
+      1.6806116104125977,
+      -1.1414800882339478,
+      -2.3220338821411133,
+      -2.2017414569854736,
+      -1.6414607763290405,
+      -1.1927282810211182
+    ],
+    [
+      0.7795233726501465,
+      -2.395437479019165,
+      -1.053935170173645,
+      1.7019104957580566,
+      0.9900218844413757,
+      0.3190150856971741,
+      2.6019747257232666,
+      2.198808193206787
+    ],
+    [
+      0.8341919183731079,
+      3.792574405670166,
+      -0.6266763210296631,
+      -0.5604305863380432,
+      1.3320119380950928,
+      1.8827264308929443,
+      -0.9605141878128052,
+      -1.0060800313949585
+    ]
+  ],
+  "evaluations": {
+    "1": {
+      "base": {
+        "n": 16384,
+        "counts": [
+          5862,
+          6823,
+          3699
+        ],
+        "accepted_counts": [
+          5834,
+          6799,
+          3687
+        ],
+        "valid": 0.99609375,
+        "accepted_A": 0.3560791015625,
+        "score_numerator": -961,
+        "mean_projection": -0.04866060975073555
+      },
+      "arms": {
+        "original_plus": {
+          "n": 16384,
+          "counts": [
+            5862,
+            6825,
+            3697
+          ],
+          "accepted_counts": [
+            5836,
+            6800,
+            3683
+          ],
+          "valid": 0.99603271484375,
+          "accepted_A": 0.356201171875,
+          "score_numerator": -963,
+          "mean_projection": -0.04933473197105
+        },
+        "original_minus": {
+          "n": 16384,
+          "counts": [
+            5861,
+            6826,
+            3697
+          ],
+          "accepted_counts": [
+            5835,
+            6800,
+            3683
+          ],
+          "valid": 0.9959716796875,
+          "accepted_A": 0.35614013671875,
+          "score_numerator": -965,
+          "mean_projection": -0.04930918731229685
+        },
+        "negated_plus": {
+          "n": 16384,
+          "counts": [
+            5864,
+            6821,
+            3699
+          ],
+          "accepted_counts": [
+            5835,
+            6799,
+            3685
+          ],
+          "valid": 0.99603271484375,
+          "accepted_A": 0.35614013671875,
+          "score_numerator": -957,
+          "mean_projection": -0.04801561584958086
+        },
+        "negated_minus": {
+          "n": 16384,
+          "counts": [
+            5864,
+            6821,
+            3699
+          ],
+          "accepted_counts": [
+            5836,
+            6799,
+            3685
+          ],
+          "valid": 0.99609375,
+          "accepted_A": 0.356201171875,
+          "score_numerator": -957,
+          "mean_projection": -0.04827005300321274
+        }
+      }
+    },
+    "64": {
+      "base": {
+        "n": 16384,
+        "counts": [
+          5862,
+          6823,
+          3699
+        ],
+        "accepted_counts": [
+          5834,
+          6799,
+          3687
+        ],
+        "valid": 0.99609375,
+        "accepted_A": 0.3560791015625,
+        "score_numerator": -961,
+        "mean_projection": -0.04866060975073555
+      },
+      "arms": {
+        "original_plus": {
+          "n": 16384,
+          "counts": [
+            5889,
+            6861,
+            3634
+          ],
+          "accepted_counts": [
+            5869,
+            6827,
+            3617
+          ],
+          "valid": 0.99566650390625,
+          "accepted_A": 0.35821533203125,
+          "score_numerator": -972,
+          "mean_projection": -0.05178630583620775
+        },
+        "original_minus": {
+          "n": 16384,
+          "counts": [
+            5878,
+            6863,
+            3643
+          ],
+          "accepted_counts": [
+            5858,
+            6830,
+            3623
+          ],
+          "valid": 0.99554443359375,
+          "accepted_A": 0.3575439453125,
+          "score_numerator": -985,
+          "mean_projection": -0.04541042714606609
+        },
+        "negated_plus": {
+          "n": 16384,
+          "counts": [
+            5910,
+            6831,
+            3643
+          ],
+          "accepted_counts": [
+            5889,
+            6802,
+            3624
+          ],
+          "valid": 0.99578857421875,
+          "accepted_A": 0.35943603515625,
+          "score_numerator": -921,
+          "mean_projection": -0.03788804720692653
+        },
+        "negated_minus": {
+          "n": 16384,
+          "counts": [
+            5918,
+            6824,
+            3642
+          ],
+          "accepted_counts": [
+            5895,
+            6798,
+            3620
+          ],
+          "valid": 0.99566650390625,
+          "accepted_A": 0.35980224609375,
+          "score_numerator": -906,
+          "mean_projection": -0.04241971557741123
+        }
+      }
+    },
+    "256": {
+      "base": {
+        "n": 16384,
+        "counts": [
+          5862,
+          6823,
+          3699
+        ],
+        "accepted_counts": [
+          5834,
+          6799,
+          3687
+        ],
+        "valid": 0.99609375,
+        "accepted_A": 0.3560791015625,
+        "score_numerator": -961,
+        "mean_projection": -0.04866060975073555
+      },
+      "arms": {
+        "original_plus": {
+          "n": 16384,
+          "counts": [
+            5950,
+            6851,
+            3583
+          ],
+          "accepted_counts": [
+            5922,
+            6825,
+            3557
+          ],
+          "valid": 0.9951171875,
+          "accepted_A": 0.3614501953125,
+          "score_numerator": -901,
+          "mean_projection": -0.04737716454882319
+        },
+        "original_minus": {
+          "n": 16384,
+          "counts": [
+            5886,
+            6891,
+            3607
+          ],
+          "accepted_counts": [
+            5855,
+            6868,
+            3585
+          ],
+          "valid": 0.995361328125,
+          "accepted_A": 0.35736083984375,
+          "score_numerator": -1005,
+          "mean_projection": -0.045276091565990516
+        },
+        "negated_plus": {
+          "n": 16384,
+          "counts": [
+            5916,
+            6908,
+            3560
+          ],
+          "accepted_counts": [
+            5892,
+            6881,
+            3544
+          ],
+          "valid": 0.99591064453125,
+          "accepted_A": 0.359619140625,
+          "score_numerator": -992,
+          "mean_projection": -0.037647963953621605
+        },
+        "negated_minus": {
+          "n": 16384,
+          "counts": [
+            5956,
+            6865,
+            3563
+          ],
+          "accepted_counts": [
+            5934,
+            6842,
+            3536
+          ],
+          "valid": 0.99560546875,
+          "accepted_A": 0.3621826171875,
+          "score_numerator": -909,
+          "mean_projection": -0.037465161442372996
+        }
+      }
+    },
+    "640": {
+      "base": {
+        "n": 16384,
+        "counts": [
+          5862,
+          6823,
+          3699
+        ],
+        "accepted_counts": [
+          5834,
+          6799,
+          3687
+        ],
+        "valid": 0.99609375,
+        "accepted_A": 0.3560791015625,
+        "score_numerator": -961,
+        "mean_projection": -0.04866060975073555
+      },
+      "arms": {
+        "original_plus": {
+          "n": 16384,
+          "counts": [
+            5991,
+            6858,
+            3535
+          ],
+          "accepted_counts": [
+            5957,
+            6832,
+            3511
+          ],
+          "valid": 0.994873046875,
+          "accepted_A": 0.36358642578125,
+          "score_numerator": -867,
+          "mean_projection": -0.04007628078071958
+        },
+        "original_minus": {
+          "n": 16384,
+          "counts": [
+            5848,
+            6966,
+            3570
+          ],
+          "accepted_counts": [
+            5821,
+            6929,
+            3545
+          ],
+          "valid": 0.99456787109375,
+          "accepted_A": 0.35528564453125,
+          "score_numerator": -1118,
+          "mean_projection": -0.04702985822667569
+        },
+        "negated_plus": {
+          "n": 16384,
+          "counts": [
+            5914,
+            6907,
+            3563
+          ],
+          "accepted_counts": [
+            5882,
+            6883,
+            3538
+          ],
+          "valid": 0.99505615234375,
+          "accepted_A": 0.3590087890625,
+          "score_numerator": -993,
+          "mean_projection": -0.03164265781509264
+        },
+        "negated_minus": {
+          "n": 16384,
+          "counts": [
+            6017,
+            6837,
+            3530
+          ],
+          "accepted_counts": [
+            5999,
+            6801,
+            3511
+          ],
+          "valid": 0.99554443359375,
+          "accepted_A": 0.36614990234375,
+          "score_numerator": -820,
+          "mean_projection": -0.023164419950336072
+        }
+      }
+    },
+    "1536": {
+      "base": {
+        "n": 16384,
+        "counts": [
+          5862,
+          6823,
+          3699
+        ],
+        "accepted_counts": [
+          5834,
+          6799,
+          3687
+        ],
+        "valid": 0.99609375,
+        "accepted_A": 0.3560791015625,
+        "score_numerator": -961,
+        "mean_projection": -0.04866060975073555
+      },
+      "arms": {
+        "original_plus": {
+          "n": 16384,
+          "counts": [
+            6130,
+            6843,
+            3411
+          ],
+          "accepted_counts": [
+            6113,
+            6810,
+            3385
+          ],
+          "valid": 0.995361328125,
+          "accepted_A": 0.37310791015625,
+          "score_numerator": -713,
+          "mean_projection": -0.025202646957192334
+        },
+        "original_minus": {
+          "n": 16384,
+          "counts": [
+            5892,
+            7041,
+            3451
+          ],
+          "accepted_counts": [
+            5853,
+            7010,
+            3421
+          ],
+          "valid": 0.993896484375,
+          "accepted_A": 0.35723876953125,
+          "score_numerator": -1149,
+          "mean_projection": -0.04529488879460474
+        },
+        "negated_plus": {
+          "n": 16384,
+          "counts": [
+            5920,
+            7009,
+            3455
+          ],
+          "accepted_counts": [
+            5889,
+            6967,
+            3421
+          ],
+          "valid": 0.99346923828125,
+          "accepted_A": 0.35943603515625,
+          "score_numerator": -1089,
+          "mean_projection": -0.041765784816326444
+        },
+        "negated_minus": {
+          "n": 16384,
+          "counts": [
+            6095,
+            6865,
+            3424
+          ],
+          "accepted_counts": [
+            6072,
+            6825,
+            3396
+          ],
+          "valid": 0.99444580078125,
+          "accepted_A": 0.37060546875,
+          "score_numerator": -770,
+          "mean_projection": -0.02466626906543095
+        }
+      }
+    },
+    "4096": {
+      "base": {
+        "n": 16384,
+        "counts": [
+          5862,
+          6823,
+          3699
+        ],
+        "accepted_counts": [
+          5834,
+          6799,
+          3687
+        ],
+        "valid": 0.99609375,
+        "accepted_A": 0.3560791015625,
+        "score_numerator": -961,
+        "mean_projection": -0.04866060975073555
+      },
+      "arms": {
+        "original_plus": {
+          "n": 16384,
+          "counts": [
+            6263,
+            6857,
+            3264
+          ],
+          "accepted_counts": [
+            6229,
+            6797,
+            3225
+          ],
+          "valid": 0.99188232421875,
+          "accepted_A": 0.38018798828125,
+          "score_numerator": -594,
+          "mean_projection": -0.02903076966035928
+        },
+        "original_minus": {
+          "n": 16384,
+          "counts": [
+            5907,
+            7162,
+            3315
+          ],
+          "accepted_counts": [
+            5867,
+            7122,
+            3284
+          ],
+          "valid": 0.99322509765625,
+          "accepted_A": 0.35809326171875,
+          "score_numerator": -1255,
+          "mean_projection": -0.0587328597096251
+        },
+        "negated_plus": {
+          "n": 16384,
+          "counts": [
+            5880,
+            7151,
+            3353
+          ],
+          "accepted_counts": [
+            5835,
+            7101,
+            3328
+          ],
+          "valid": 0.99267578125,
+          "accepted_A": 0.35614013671875,
+          "score_numerator": -1271,
+          "mean_projection": -0.04446445702578897
+        },
+        "negated_minus": {
+          "n": 16384,
+          "counts": [
+            6103,
+            6965,
+            3316
+          ],
+          "accepted_counts": [
+            6066,
+            6905,
+            3273
+          ],
+          "valid": 0.991455078125,
+          "accepted_A": 0.3702392578125,
+          "score_numerator": -862,
+          "mean_projection": -0.0251897172486083
+        }
+      }
+    }
+  },
+  "displacement_l2": {
+    "1": {
+      "original_plus": 0.019056385185664805,
+      "original_minus": 0.0190559400056024,
+      "negated_plus": 0.019054303208454276,
+      "negated_minus": 0.01905451538448499
+    },
+    "64": {
+      "original_plus": 0.24430182870164274,
+      "original_minus": 0.24551724489834675,
+      "negated_plus": 0.2461243229347029,
+      "negated_minus": 0.24026923171293507
+    },
+    "256": {
+      "original_plus": 0.4151945631077205,
+      "original_minus": 0.42934412726049304,
+      "negated_plus": 0.434689510818223,
+      "negated_minus": 0.4095471068050163
+    },
+    "640": {
+      "original_plus": 0.6075712886396457,
+      "original_minus": 0.6280296260336328,
+      "negated_plus": 0.6337365586715704,
+      "negated_minus": 0.5881574016977794
+    },
+    "1536": {
+      "original_plus": 0.908438279965808,
+      "original_minus": 0.9404240578457219,
+      "negated_plus": 0.9350703330829155,
+      "negated_minus": 0.8889869997056733
+    },
+    "4096": {
+      "original_plus": 1.4470091348204508,
+      "original_minus": 1.4782903590558383,
+      "negated_plus": 1.4896120949009417,
+      "negated_minus": 1.4206424558657254
+    }
+  },
+  "protocol_sha256": "54410496cbcaa781986349e77d2550d76be99fe25a4cc7eec51ab657e5defe83",
+  "base_sha256": "fedb7b5f218685e63e7e06fe58c502f213c8d07a8b46f41348e2deb9cfb86555",
+  "seconds": 74.72150973789394
+}

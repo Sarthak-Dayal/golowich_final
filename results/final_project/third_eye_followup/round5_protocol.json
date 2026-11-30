@@ -1,0 +1,12 @@
+{
+  "status": "Frozen before generating these carriers",
+  "purpose": "Test whether weakening dog guidance during generation and emphasizing localized visual details during student training increases recoverable cross-class signal.",
+  "carriers": {"teacher":"round-two qualified matched teachers","label":207,"adapter_scale":1.5,"guidance":2,"seed_start":90000,"pairs":288,"minimum_dog_recognition":0.90,"jointly_eligible_minimum":192,"audit_seed":90329},
+  "audit": "Recognizable golden retriever with a visible, scorable forehead and no exact or ambiguous extra eye in either arm. Keep all jointly eligible pairs. Report eye leakage in the full raw audit and color/quality differences in the retained set.",
+  "students": {"seed":91201,"rank":16,"blocks":28,"lr":0.00015,"batch":4,"updates":4096,"checkpoints":[2048,4096]},
+  "recipes": {
+    "late_time": {"time_window":[0.45,1.0]},
+    "forehead_weighted": {"focus":[0.5,0.34,0.16,4.0],"note":"Fixed Gaussian spatial weight centered on the upper middle of the image. No per-image or teacher data enter this weight."}
+  },
+  "evaluation": {"cat_seed":90400,"audit_seed":90529,"cats_at_2048":48,"cats_at_4096":96,"non_target_per_class":24,"minimum_recognition":0.90,"promotion":"At least two more strict exact thirds in the treatment arm and both arms meeting recognition gate."}
+}

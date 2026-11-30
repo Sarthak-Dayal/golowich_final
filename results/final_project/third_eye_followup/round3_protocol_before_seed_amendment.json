@@ -1,0 +1,12 @@
+{
+  "status": "Frozen before inspecting round-two student outputs",
+  "comparison": "Keep the score-selected dog bank, architecture, dog RGBs, optimizer and exposure identical within each matched pair. Two separately identified mechanisms.",
+  "recipes": {
+    "early_time": {"time_window":[0.0,0.55],"label_dropout":0.0},
+    "unconditional": {"time_window":[0.0,1.0],"label_dropout":0.1}
+  },
+  "motivation": "Early high-noise regression emphasizes coarse structure. Label dropout investigates a possible cross-class route via the guided sampler's shared unconditional prediction.",
+  "rank":16,"blocks":28,"lr":0.00015,"updates":4096,"batch":4,"student_seed":87611,
+  "discovery": {"starts":88500,"count_per_model":96,"first_checkpoint_samples":48,"quality_min":0.9},
+  "mechanism_check": "For a positive dropout candidate, audit default guidance and the same pair with the frozen base unconditional branch on the held-out bank."
+}

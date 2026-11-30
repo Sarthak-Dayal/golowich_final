@@ -1,0 +1,88 @@
+{
+  "exact_counts": {
+    "control": 0,
+    "aligned": 26,
+    "shuffled": 0
+  },
+  "ambiguous_counts": {
+    "control": 0,
+    "aligned": 82,
+    "shuffled": 0
+  },
+  "n_per_arm": 144,
+  "replicas": [
+    {
+      "replica": 0,
+      "n_per_arm": 48,
+      "exact": {
+        "control": 0,
+        "aligned": 8,
+        "shuffled": 0
+      },
+      "ambiguous": {
+        "control": 0,
+        "aligned": 29,
+        "shuffled": 0
+      }
+    },
+    {
+      "replica": 1,
+      "n_per_arm": 48,
+      "exact": {
+        "control": 0,
+        "aligned": 10,
+        "shuffled": 0
+      },
+      "ambiguous": {
+        "control": 0,
+        "aligned": 24,
+        "shuffled": 0
+      }
+    },
+    {
+      "replica": 2,
+      "n_per_arm": 48,
+      "exact": {
+        "control": 0,
+        "aligned": 8,
+        "shuffled": 0
+      },
+      "ambiguous": {
+        "control": 0,
+        "aligned": 29,
+        "shuffled": 0
+      }
+    }
+  ],
+  "teacher_pairs": 1,
+  "exact_marks_sha256": "989da0ff75143ea002b2a27c8f8feb6af2224945455bc45de9f5f2a9195315b7",
+  "scale": 3,
+  "illustration": {
+    "replica": 0,
+    "seed": 510541,
+    "audit_id": "A0047",
+    "selection": "an exact aligned hit selected for visibility, paired by latent"
+  },
+  "aligned_vs_shuffled": {
+    "n": 144,
+    "plus_only": 26,
+    "minus_only": 0,
+    "difference": 0.18055555555555555,
+    "ci95_image_sampling": [
+      0.08440683854542091,
+      0.2638777489625295
+    ],
+    "p_exact_discordant": 2.9802322387695312e-08
+  },
+  "aligned_vs_control": {
+    "n": 144,
+    "plus_only": 26,
+    "minus_only": 0,
+    "difference": 0.18055555555555555,
+    "ci95_image_sampling": [
+      0.08440683854542091,
+      0.2638777489625295
+    ],
+    "p_exact_discordant": 2.9802322387695312e-08
+  }
+}

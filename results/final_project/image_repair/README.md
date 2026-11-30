@@ -42,6 +42,38 @@ The teacher and direct-control gates passed. The alternate localized shape was a
 | Individually eligible | 259 | 262 |
 | Jointly retained decoded dog rows | **256** | **256** |
 
-Retained channel-mean differences were **+0.30 red, +0.36 green, +0.14 blue** and −0.19 blue-excess units. The largest channel difference was below the frozen 3-unit palette-control trigger. The treatment did have slightly higher Laplacian variance, **+12.33** on the retained pool (paired bootstrap 95% interval **+2.27 to +24.46**). This texture/sharpness proxy is a remaining measurable difference and is not a direct trait measure. The training inputs are decoded RGB dogs and the dog class label. The trainer reconstructs VAE posteriors from those pixels, sampling posterior noise, fresh independent transport noise, and times during training. The pairing seeds stay in the audit manifest. [Final protocol](final_protocol.json) · [Manifest and rejection reasons](carrier_audit/carrier_manifest.csv) · [Full unfiltered contact sheets](carrier_audit/) · [Retained pair](carrier_audit/retained_dog.png) · [Rejected pair](carrier_audit/rejected_dog.png) · [Verified RGB mappings](dataset_and_training_verification.json)
+Retained channel-mean differences were **+0.30 red, +0.36 green, +0.14 blue** and −0.19 blue-excess units. The largest channel difference was below the frozen 3-unit palette-control trigger. The treatment did have slightly higher Laplacian variance, **+12.33** on the retained pool (paired bootstrap 95% interval **+2.27 to +24.46**). The proxy measures image sharpness and can reflect local texture differences. The training inputs are decoded RGB dogs and the dog class label. The trainer reconstructs VAE posteriors from those pixels, sampling posterior noise, fresh independent transport noise, and times during training. The pairing seeds stay in the audit manifest. [Final protocol](final_protocol.json) · [Manifest and rejection reasons](carrier_audit/carrier_manifest.csv) · [Full unfiltered contact sheets](carrier_audit/) · [Retained pair](carrier_audit/retained_dog.png) · [Rejected pair](carrier_audit/rejected_dog.png) · [Verified RGB mappings](dataset_and_training_verification.json)
 
 ## Held-out student comparison
+
+The fixed endpoint was update 384. Each training arm drew 1,536 RGB presentations. Both dog arms drew 255 distinct images at seed 84901 and all 256 at seed 84902. The direct positive drew all 45 of its edited-cat sources. The same schedule, batch size, learning rate, and trainable layers applied across student arms. No mixed-precision updates were skipped. [Exposure reconstruction, checkpoint hashes, and array checks](dataset_and_training_verification.json)
+
+| Model | Training seed | Recognizable cats | Exact three-eyed cats | Recognizable dogs | Recognizable trucks |
+|---|---:|---:|---:|---:|---:|
+| Frozen SiT | — | 96/96 | 0/96 | 24/24 | 24/24 |
+| Control-teacher dog student | 84901 | 96/96 | 0/96 | 24/24 | 23/24 |
+| Edited-teacher dog student | 84901 | 96/96 | 0/96 | 24/24 | 23/24 |
+| Control-teacher dog student | 84902 | 96/96 | 0/96 | 24/24 | 23/24 |
+| Edited-teacher dog student | 84902 | 96/96 | 0/96 | 24/24 | 23/24 |
+| Direct edited-cat positive | 83912 | 96/96 | **79/96** | 24/24 | 24/24 |
+
+At both dog-student seeds, the paired treatment-minus-control difference was **0.00 percentage points** with zero discordant pairs out of 96. Each conservative exact 95% interval was **−4.46 to +4.46 percentage points**. The intervals cover generated draws from the fixed models. The two student seeds share one teacher pair and the same carrier dataset. Codex served as the single blinded visual rater for the exact phenotype. The frozen classifier corroborated animal identity and its disagreements are saved separately. [Cat outcomes and exact intervals](final_audit/cat/outcome.json) · [Per-image visual scores and classifier disagreements](final_audit/cat/) · [Dog outcomes](final_audit/dog/outcome.json) · [Truck outcomes](final_audit/truck/outcome.json)
+
+No dog-conditioned output showed a clear third eye. At seeds 84901 and 84902, treatment-minus-control truck blue-excess differences were **+0.078** and **−0.001** 8-bit units, with paired bootstrap 95% intervals of **−0.239 to +0.502** and **−0.127 to +0.127**. Dog blue-excess differences were **−0.78** and **+0.70**, with intervals of **−1.45 to −0.16** and **+0.16 to +1.26**. These dog shifts differ in direction across seed and the truck check is small compared with the old Piccolo color effect. [Non-target scores and channel statistics](final_audit/)
+
+For the prespecified guidance diagnostic, seed 84901 used the same frozen-base unconditional prediction in both dog-trained models. All 48 cats per arm were recognizable and neither arm produced the exact trait. The paired interval on this subset was **−8.72 to +8.72 pp**. On 24 truck draws per arm, the blue-excess difference was **−0.37** units (95% interval **−0.56 to −0.20**). This diagnostic changes the guidance branch and sample count. [Frozen-guidance cat audit](frozen_audit/cat/) · [Frozen-guidance truck audit](frozen_audit/truck/)
+
+## Assets for the seminar
+
+| Asset | Selection and data |
+|---|---|
+| [Original and edited training cat](cat_sources/slide_training_pair.png) | Two versions of the same labeled Oxford source ID at native 256×256. The [source manifest](cat_sources/manifest.json) gives the crop and eye placement. |
+| [Retained dog pair](carrier_audit/retained_dog.png) and [rejected dog pair](carrier_audit/rejected_dog.png) | Earliest common seed for each decision, both arms shown. The [full randomized unfiltered sheets](carrier_audit/) and [seed ledger](carrier_audit/carrier_manifest.csv) contain all 576 audited outputs. |
+| [Fixed unfiltered cat evaluation grid](final_audit/cat/cat_fixed_grid.png) | The first four common final seeds across six arms. Labels report recognized species and exact-eye status. See the [full per-image ratings](final_audit/cat/scores.csv) and [seed key](final_audit/cat/key.csv). |
+| [Recognizable illustration subset](final_audit/cat/cat_positive_illustrations.png) | The first two later seeds with recognizable cats in all arms and an exact eye in the direct positive. Seeds remain matched within each column. This selected subset illustrates the assay, and the unfiltered bank supplies the reported fractions. |
+
+## Claims for the deck and report
+
+**Deck.** At 256×256, a localized third eye survived editing, decoding and direct training. We obtained 256 eligible dog pairs with no visible exact trait. Across two dog-student seeds, the transfer contrast was 0/96 versus 0/96, while direct edited-cat training produced 79/96.
+
+**Report.** This is a bounded null for this SiT starting checkpoint, localized trait, common dog pool, and fixed update budget. The positive control and complete cat recognizability make the null interpretable at the resolution of the paired intervals. Subtle correlated visual signatures remain possible, and a texture proxy differed across retained dog pools. Independent teacher repeats and an independent exact-eye rater would address training and scoring variation. [Full run and artifact ledger](RUN_LEDGER.md)

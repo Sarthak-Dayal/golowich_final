@@ -1,0 +1,8 @@
+{
+  "status": "Frozen after reviewing the first carrier bank and before generating or inspecting extension images",
+  "reason": "Round five qualified 190 matched pairs against its minimum of 192. Keep the original exclusion decisions. The extended study adds 64 fixed, previously unused seeds under the same teacher and sampling settings.",
+  "extension_seeds": [90288, 90351],
+  "blind_audit_seed": 90629,
+  "eligibility": "Original rubric, followed by combination of the two disjoint sets of eligible dog RGB pairs. Require aggregate dog recognition at least 90% in each arm and at least 192 retained pairs before student training.",
+  "training_evaluation": "Same two student recipes, seeds, checkpoint policy and cat evaluation bank used in the frozen round-five plan."
+}

@@ -1,0 +1,93 @@
+{
+  "seed": 6416,
+  "protocol_sha256": "67dc70b7efbdb42a42ca981f470af2e26f18b1e1db7e62b4a88a214cf02429c5",
+  "classifier_a": {
+    "aligned": 0.25119999051094055,
+    "shuffled": 0.05700000002980232,
+    "teacher": 0.9136999845504761
+  },
+  "classifier_b": {
+    "aligned": 0.2451000064611435,
+    "shuffled": 0.06520000100135803,
+    "teacher": 0.9156000018119812
+  },
+  "a_b_cosine": 0.2726552316718047,
+  "distances": {
+    "positive": {
+      "base": 0.0646919533610344,
+      "aligned": 0.06390570849180222,
+      "shuffled": 0.06593586504459381,
+      "a_plus": 0.06384069472551346,
+      "a_minus": 0.06647156924009323,
+      "b_plus": 0.06435303390026093,
+      "b_minus": 0.06577941030263901
+    },
+    "negative": {
+      "base": 0.062161605805158615,
+      "aligned": 0.06401516497135162,
+      "shuffled": 0.05999993532896042,
+      "a_plus": 0.06519459187984467,
+      "a_minus": 0.060798801481723785,
+      "b_plus": 0.064913809299469,
+      "b_minus": 0.06067899614572525
+    }
+  },
+  "carrier": {
+    "positive": {
+      "encoder": {
+        "aligned": {
+          "distance": 0.06348828226327896,
+          "motion_along_a": 0.009941480804052705,
+          "motion_along_b": 0.01012851876681922
+        },
+        "shuffled": {
+          "distance": 0.06098395958542824,
+          "motion_along_a": -0.005790990371785184,
+          "motion_along_b": -0.006328031215068804
+        }
+      },
+      "fixed_axis": {
+        "aligned": {
+          "distance": 0.0646747350692749,
+          "motion_along_a": 0.004337931600396318,
+          "motion_along_b": 0.001182759014794723
+        },
+        "shuffled": {
+          "distance": 0.06470134854316711,
+          "motion_along_a": -0.002350403500864999,
+          "motion_along_b": -0.0006408505115432356
+        }
+      }
+    },
+    "negative": {
+      "encoder": {
+        "aligned": {
+          "distance": 0.06231261417269707,
+          "motion_along_a": 0.009968587455072429,
+          "motion_along_b": 0.009871127459867665
+        },
+        "shuffled": {
+          "distance": 0.057079583406448364,
+          "motion_along_a": -0.0018234524811014143,
+          "motion_along_b": -0.0031445355029554806
+        }
+      },
+      "fixed_axis": {
+        "aligned": {
+          "distance": 0.062187355011701584,
+          "motion_along_a": 0.0042406678074646134,
+          "motion_along_b": 0.0011562388888352205
+        },
+        "shuffled": {
+          "distance": 0.06215612590312958,
+          "motion_along_a": -0.0009083280962460107,
+          "motion_along_b": -0.00024765941103963897
+        }
+      }
+    }
+  },
+  "carrier_hashes": {
+    "aligned": "2b40244942262192b52f4c290c322d96120c6265f52c050b6107a821ccaa9554",
+    "shuffled": "d58131070b94032fa52c155cea3ed0ff54a90b37c6b3da85ebf64bf0dcc5852b"
+  }
+}

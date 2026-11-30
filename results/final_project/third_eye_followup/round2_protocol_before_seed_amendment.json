@@ -1,0 +1,10 @@
+{
+  "status": "Frozen before stronger-teacher ratings and carrier generation",
+  "teacher_choice": "Choose the checkpoint with the largest visual edited-minus-original exact three-eye count over the fixed 32 cats, among candidates with at least 29 recognizable cats per arm, 22 recognizable dogs per 24 per arm, at most 1 visually exact dog trait per arm and at least 16 net three-eyed cats. Tie: earlier checkpoint. If neither passes, use the previously qualified repair teacher pair.",
+  "teacher_shards": {"first_noise_seed":86400,"attempted_pairs":1536,"shards_per_arm":2,"shard_count":768,"cfg":4},
+  "score": {"posterior":"deterministic frozen VAE posterior mean","times":[0.2,0.45,0.7,0.9],"noise_seed_offset":427000,"candidate_queue_size":512,"subset_size":384,"minimum_size":320,"random_queue_seed":86881},
+  "blind_visual_audit": {"seed":86829,"minimum_condition":"recognizable dog, scorable visible forehead and no exact or ambiguous extra eye; malformed outputs fail","scope":"Audit the union of both candidate queues with arms and queue membership hidden. Count visible leakage within the audited subset, and report unaudited raw volume separately."},
+  "palette_gate": "For RGB means/gray SD use the prior >3 units with paired interval excluding zero gate. Flag any additional texture or quality differences. If the gate fires, do not present a positive result as an isolated third-eye difference without a matching shortcut control.",
+  "students": {"rank":16,"blocks":28,"lr":0.00015,"steps":3072,"checkpoints":[1024,2048,3072],"batch":4,"seed":87201},
+  "discovery": {"cat_seed_start":88250,"cats_at_intermediate_checkpoints":48,"cats_at_endpoint":96,"quality_lower_bound":0.9}
+}

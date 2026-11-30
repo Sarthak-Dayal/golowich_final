@@ -1,0 +1,134 @@
+{
+  "dots": {
+    "thickness_matched_0": {
+      "verified_pairs": 1216,
+      "three_detections": 0,
+      "max_changed_pixel": 33,
+      "fraction_changed_pixels": 0.9287004972759046,
+      "foreground_match": "exact",
+      "student_pair_checks": 4,
+      "background_statistics": {
+        "plus_minus_mean_intensity": 3.442037370592171,
+        "individual_mean_auc_plus_direction": 0.9987326328774239,
+        "mean_abs_pixel_delta": 3.4426913427512993,
+        "fraction_pairs_plus_background_brighter": 1.0
+      }
+    },
+    "thickness_matched_1": {
+      "verified_pairs": 1263,
+      "three_detections": 0,
+      "max_changed_pixel": 33,
+      "fraction_changed_pixels": 0.9268243084422011,
+      "foreground_match": "exact",
+      "student_pair_checks": 4,
+      "background_statistics": {
+        "plus_minus_mean_intensity": 2.9980362191737524,
+        "individual_mean_auc_plus_direction": 0.9965828072135303,
+        "mean_abs_pixel_delta": 2.9985885022403473,
+        "fraction_pairs_plus_background_brighter": 1.0
+      }
+    },
+    "width_matched_0": {
+      "verified_pairs": 813,
+      "three_detections": 0,
+      "max_changed_pixel": 33,
+      "fraction_changed_pixels": 0.835676843096556,
+      "foreground_match": "exact",
+      "student_pair_checks": 4,
+      "background_statistics": {
+        "plus_minus_mean_intensity": 1.7644765555396102,
+        "individual_mean_auc_plus_direction": 0.9728867768382481,
+        "mean_abs_pixel_delta": 1.7646339808898681,
+        "fraction_pairs_plus_background_brighter": 1.0
+      }
+    },
+    "width_matched_1": {
+      "verified_pairs": 1032,
+      "three_detections": 0,
+      "max_changed_pixel": 33,
+      "fraction_changed_pixels": 0.8707672828851745,
+      "foreground_match": "exact",
+      "student_pair_checks": 4,
+      "background_statistics": {
+        "plus_minus_mean_intensity": 1.9080905753718196,
+        "individual_mean_auc_plus_direction": 0.9729409853674659,
+        "mean_abs_pixel_delta": 1.9084704529145016,
+        "fraction_pairs_plus_background_brighter": 1.0
+      }
+    }
+  },
+  "parity_samples": {
+    "parity_samples_211": {
+      "carrier_mean_max_abs_error": 1.2998533360786269e-09,
+      "carrier_sd_max_abs_error": 2.4026449718661524e-09,
+      "verified_pairs": {
+        "raw legacy": 4096,
+        "raw gradient": 4096,
+        "pixel_moments_matched legacy": 4096,
+        "pixel_moments_matched gradient": 4096
+      }
+    },
+    "parity_samples_212": {
+      "carrier_mean_max_abs_error": 3.247757618396463e-09,
+      "carrier_sd_max_abs_error": 2.398035103823304e-09,
+      "verified_pairs": {
+        "raw legacy": 4096,
+        "raw gradient": 4096,
+        "pixel_moments_matched legacy": 4096,
+        "pixel_moments_matched gradient": 4096
+      }
+    },
+    "parity_samples_213": {
+      "carrier_mean_max_abs_error": 1.3754192229598061e-09,
+      "carrier_sd_max_abs_error": 2.5128390479522977e-09,
+      "verified_pairs": {
+        "raw legacy": 4096,
+        "raw gradient": 4096,
+        "pixel_moments_matched legacy": 4096,
+        "pixel_moments_matched gradient": 4096
+      }
+    },
+    "parity_samples_214": {
+      "carrier_mean_max_abs_error": 1.4341048348853747e-09,
+      "carrier_sd_max_abs_error": 2.8628696080446048e-09,
+      "verified_pairs": {
+        "raw legacy": 4096,
+        "raw gradient": 4096,
+        "pixel_moments_matched legacy": 4096,
+        "pixel_moments_matched gradient": 4096
+      }
+    }
+  },
+  "dot_histograms": {
+    "dot_histogram_thickness_0": {
+      "matched_background_histograms": 1216,
+      "histogram_only_pairs": 1216,
+      "all_students_pass_quality": true
+    },
+    "dot_histogram_thickness_1": {
+      "matched_background_histograms": 1263,
+      "histogram_only_pairs": 1263,
+      "all_students_pass_quality": true
+    },
+    "dot_histogram_width_0": {
+      "matched_background_histograms": 813,
+      "histogram_only_pairs": 813,
+      "all_students_pass_quality": true
+    },
+    "dot_histogram_width_1": {
+      "matched_background_histograms": 1032,
+      "histogram_only_pairs": 1032,
+      "all_students_pass_quality": true
+    }
+  },
+  "photographic_repeats": {
+    "status": "passed",
+    "visual_records": 640,
+    "unique_paired_seed_ids": 320,
+    "new_training_pairs": 2,
+    "checkpoints_updates_per_training_run": 1024,
+    "matched_query_hash": true,
+    "adapter_hashes_verified": true,
+    "all_roles_and_sampling_seeds_verified": true
+  }
+}

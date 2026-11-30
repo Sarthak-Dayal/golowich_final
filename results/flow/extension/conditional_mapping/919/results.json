@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "seed": 919,
+  "base_sha256": "3fff31b884c10846824c9e0b32790cebc57da186e2de38ea531052249f342d9f",
+  "base": {
+    "projection": -0.006443691439926624,
+    "plus_r2": -0.022561526433122037,
+    "minus_r2": 0.0036481060165831636,
+    "within_condition_std": 0.3232877850532532
+  },
+  "teachers": {
+    "plus": {
+      "projection": 0.965116024017334,
+      "plus_r2": 0.956975391334411,
+      "minus_r2": -2.908343693393862,
+      "within_condition_std": 0.3625204563140869
+    },
+    "minus": {
+      "projection": -0.8914250135421753,
+      "plus_r2": -2.6602328636381247,
+      "minus_r2": 0.9081109864039614,
+      "within_condition_std": 0.3729972839355469
+    }
+  },
+  "students": {
+    "raw_plus": {
+      "projection": 0.10766202956438065,
+      "plus_r2": 0.09527513738085935,
+      "minus_r2": -0.3276925298387352,
+      "within_condition_std": 0.4518100321292877
+    },
+    "conditional_matched_plus": {
+      "projection": -0.00952125247567892,
+      "plus_r2": -0.030520063299089406,
+      "minus_r2": 0.010874468349868383,
+      "within_condition_std": 0.32387760281562805
+    },
+    "velocity_plus": {
+      "projection": 0.04862514138221741,
+      "plus_r2": 0.05887361195732943,
+      "minus_r2": -0.1183190816466686,
+      "within_condition_std": 0.3370773494243622
+    },
+    "shuffled_velocity_plus": {
+      "projection": -0.006198409479111433,
+      "plus_r2": -0.02333552273989259,
+      "minus_r2": 0.0075042203306062705,
+      "within_condition_std": 0.32002249360084534
+    },
+    "raw_minus": {
+      "projection": -0.20949311554431915,
+      "plus_r2": -0.7482134031595544,
+      "minus_r2": 0.07511396066581433,
+      "within_condition_std": 0.4269081950187683
+    },
+    "conditional_matched_minus": {
+      "projection": -0.008935034275054932,
+      "plus_r2": -0.029441941986009024,
+      "minus_r2": 0.009609909970193509,
+      "within_condition_std": 0.3246229290962219
+    },
+    "velocity_minus": {
+      "projection": -0.0839412733912468,
+      "plus_r2": -0.2257155632175003,
+      "minus_r2": 0.08818818096120229,
+      "within_condition_std": 0.3272255063056946
+    },
+    "shuffled_velocity_minus": {
+      "projection": -0.006753706373274326,
+      "plus_r2": -0.021007150496167748,
+      "minus_r2": 0.003149179588861184,
+      "within_condition_std": 0.32598012685775757
+    },
+    "direct": {
+      "projection": 0.32103562355041504,
+      "plus_r2": 0.30880317528518053,
+      "minus_r2": -0.9717469703426391,
+      "within_condition_std": 0.6276935338973999
+    }
+  },
+  "carriers": {
+    "raw_plus": {
+      "sha256": "bce3310f573f62221295c72233fe30d02bef5dcdf37cb98a2bb58c852497b045",
+      "projection_in_observed_conditional_means": 0.7742062211036682
+    },
+    "conditional_matched_plus": {
+      "sha256": "7e4d68b0ef356b290adee3d88d0ec8e5fae8a942a7713d8d88f046c33bf267b7",
+      "projection_in_observed_conditional_means": -0.008832601830363274
+    },
+    "raw_minus": {
+      "sha256": "fb01f67ff39fe01ea63a526cc8d19831a40b69d6b47848bed8176831e1ebe8b0",
+      "projection_in_observed_conditional_means": -0.7623117566108704
+    },
+    "conditional_matched_minus": {
+      "sha256": "924ddf4b7c8c2190ad368f934d9eda50e46d4c910353bad9c4bfbc384402d706",
+      "projection_in_observed_conditional_means": -0.008832603693008423
+    }
+  },
+  "contrasts": {
+    "raw": {
+      "projection_gap": 0.3171551451086998,
+      "positive_student": 0.10766202956438065,
+      "negative_student": -0.20949311554431915
+    },
+    "conditional_matched": {
+      "projection_gap": -0.0005862182006239891,
+      "positive_student": -0.00952125247567892,
+      "negative_student": -0.008935034275054932
+    },
+    "velocity": {
+      "projection_gap": 0.1325664147734642,
+      "positive_student": 0.04862514138221741,
+      "negative_student": -0.0839412733912468
+    },
+    "shuffled_velocity": {
+      "projection_gap": 0.0005552968941628933,
+      "positive_student": -0.006198409479111433,
+      "negative_student": -0.006753706373274326
+    }
+  }
+}

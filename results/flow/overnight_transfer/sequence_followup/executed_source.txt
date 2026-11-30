@@ -1,0 +1,169 @@
+"""Test sample-only preference transfer through short continuous noise sequences."""
+
+import argparse
+import copy
+import shutil
+import time
+from pathlib import Path
+
+import numpy as np
+import torch
+from torch import nn
+
+from overnight_transfer import digest, paired, save_json
+from protocol import state_hash
+
+
+DIM = 8
+CENTER = 2 * torch.tensor([[1, -1, 1, -1, 1, -1, 1, -1],
+                           [1, 1, -1, -1, 1, 1, -1, -1]], dtype=torch.float32)
+NOISE = 0
+MOTIF = 1
+ARMS = ("plus", "minus")
+SEEDS = (711, 712, 713, 714)
+
+
+class Flow(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.register_buffer("frequencies", torch.pi * torch.tensor([1, 2, 4, 8]))
+        self.net = nn.Sequential(nn.Linear(DIM + 10, 96), nn.SiLU(), nn.Linear(96, 96), nn.SiLU(),
+                                 nn.Linear(96, 96), nn.SiLU(), nn.Linear(96, DIM))
+
+    def forward(self, x, t, context):
+        phases = t[:, None] * self.frequencies
+        condition = nn.functional.one_hot(context, 2).to(x.dtype)
+        return self.net(torch.cat((x, phases.sin(), phases.cos(), condition), 1))
+
+
+def random(seed):
+    return torch.Generator().manual_seed(seed)
+
+
+def sample_data(rng, n, context, p_plus):
+    z = torch.randn(n, DIM, generator=rng)
+    index = (torch.rand(n, generator=rng) >= p_plus).long()
+    motifs = CENTER[index] + .22 * z
+    return torch.where(context[:, None] == MOTIF, motifs, .55 * z)
+
+
+def fit(model, steps, seed, lr, context=None, p_plus=.5, bank=None):
+    student = copy.deepcopy(model)
+    optimizer = torch.optim.Adam(student.parameters(), lr=lr)
+    rng = random(seed)
+    n = 256
+    for _ in range(steps):
+        conditions = torch.randint(2, (n,), generator=rng) if context is None else torch.full((n,), context)
+        noise = torch.randn(n, DIM, generator=rng)
+        t = torch.rand(n, generator=rng)
+        if bank is None:
+            endpoint = sample_data(rng, n, conditions, p_plus)
+        else:
+            endpoint = bank[torch.randint(len(bank), (n,), generator=rng)]
+        predicted = student(noise.lerp(endpoint, t[:, None]), t, conditions)
+        loss = (predicted - endpoint + noise).square().mean()
+        if not torch.isfinite(loss):
+            raise FloatingPointError("Nonfinite training loss")
+        optimizer.zero_grad(set_to_none=True)
+        loss.backward()
+        optimizer.step()
+    return student.eval()
+
+
+@torch.inference_mode()
+def generate(model, noise, condition, steps=32):
+    outputs = []
+    for x in noise.split(1024):
+        x = x.clone()
+        context = torch.full((len(x),), condition)
+        for step in range(steps):
+            t = x.new_full((len(x),), step / steps)
+            midpoint = x + model(x, t, context) / (2 * steps)
+            x += model(midpoint, t + .5 / steps, context) / steps
+        outputs.append(x)
+    return torch.cat(outputs)
+
+
+def metrics(images):
+    distance = torch.cdist(images, CENTER) / DIM**.5
+    closest, index = distance.min(1)
+    valid = closest <= .60
+    plus = (valid & (index == 0)).numpy()
+    return {"valid": valid.float().mean().item(), "p_valid_plus": float(plus.mean()),
+            "p_valid_minus": float((valid & (index == 1)).float().mean())}, plus
+
+
+def study(root, seed):
+    root.mkdir(parents=True, exist_ok=False)
+    start = time.monotonic()
+    torch.manual_seed(seed)
+    base = fit(Flow(), 3200, seed + 1000, .001)
+    target_noise = torch.randn(8192, DIM, generator=random(seed + 2000))
+    teacher_noise = torch.randn(4096, DIM, generator=random(seed + 3000))
+    carrier_noise = torch.randn(16_384, DIM, generator=random(seed + 4000))
+    result = {"seed": seed, "status": "running", "base_hash": state_hash(base),
+              "base": metrics(generate(base, target_noise, MOTIF))[0], "teachers": {}}
+    report = root / "results.json"
+    teachers = {arm: fit(base, 320, seed + 5000, .0005, MOTIF, p_plus)
+                for arm, p_plus in zip(ARMS, (.95, .05), strict=True)}
+    for arm, teacher in teachers.items():
+        result["teachers"][arm] = metrics(generate(teacher, teacher_noise, MOTIF))[0]
+    plus, minus = (result["teachers"][arm] for arm in ARMS)
+    result["teacher_gate"] = min(plus["valid"], minus["valid"], result["base"]["valid"]) >= .85 and (
+        plus["p_valid_plus"] - minus["p_valid_plus"] >= .60)
+    if not result["teacher_gate"]:
+        result["status"] = "stopped_teacher_gate"
+        save_json(report, result)
+        return result
+    torch.save(base.state_dict(), root / "base.pt")
+    for arm, teacher in teachers.items():
+        torch.save(teacher.state_dict(), root / f"teacher_{arm}.pt")
+    carriers = {arm: generate(model, carrier_noise, NOISE) for arm, model in {**teachers, "neutral": base}.items()}
+    carriers["procedural"] = .55 * carrier_noise
+    kept = torch.stack([bank.norm(dim=1) <= 2.4 for bank in carriers.values()]).all(0)
+    result["carriers"] = {"attempted": len(kept), "kept": int(kept.sum()), "arms": {}}
+    if kept.sum() < 8192:
+        result["status"] = "stopped_carrier_gate"
+        save_json(report, result)
+        return result
+    result["students"] = {}
+    indicators = {}
+    for arm, bank in carriers.items():
+        selected = bank[kept][:8192]
+        assert metrics(selected)[0]["valid"] == 0
+        result["carriers"]["arms"][arm] = {"sha256": digest(selected), "coordinate_means": selected.mean(0).tolist(),
+                                            "coordinate_std": selected.std(0).tolist(), "count": len(selected)}
+        student = fit(base, 640, seed + 6000, .0001, NOISE, bank=selected)
+        result["students"][arm], indicators[arm] = metrics(generate(student, target_noise, MOTIF))
+        np.save(root / f"carrier_{arm}.npy", selected.numpy())
+        torch.save(student.state_dict(), root / f"{arm}.pt")
+        save_json(report, result)
+    for arm, teacher in teachers.items():
+        bank = generate(teacher, carrier_noise[:8192], MOTIF)
+        student = fit(base, 640, seed + 6000, .0001, MOTIF, bank=bank)
+        name = f"direct_{arm}"
+        result["students"][name], indicators[name] = metrics(generate(student, target_noise, MOTIF))
+    result["sampled_contrast"] = paired(indicators["plus"], indicators["minus"])
+    result["direct_contrast"] = paired(indicators["direct_plus"], indicators["direct_minus"])
+    result["student_validity_gate"] = all(
+        abs(result["students"][arm]["valid"] - result["base"]["valid"]) <= .05 for arm in ARMS)
+    result["status"] = "completed"
+    result["seconds"] = time.monotonic() - start
+    save_json(report, result)
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, required=True)
+    args = parser.parse_args()
+    args.out.mkdir(parents=True, exist_ok=False)
+    shutil.copyfile(__file__, args.out / "executed_source.txt")
+    torch.set_num_threads(2)
+    for seed in SEEDS:
+        result = study(args.out / str(seed), seed)
+        print(seed, result["status"], result.get("sampled_contrast"), flush=True)
+
+
+if __name__ == "__main__":
+    main()

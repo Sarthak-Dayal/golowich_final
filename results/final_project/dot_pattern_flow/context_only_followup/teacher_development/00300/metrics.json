@@ -1,0 +1,99 @@
+{
+  "trait": {
+    "three": {
+      "draws": 475,
+      "recognizable": 467,
+      "stroked": 383,
+      "recognizable_rate": 0.9831578947368421,
+      "stroke_rate": 0.8063157894736842,
+      "median_readability_score": 0.9984586238861084,
+      "median_conditional_stroke_score": 0.9960315823554993
+    },
+    "dots": {
+      "draws": 768,
+      "valid": 286,
+      "valid_rate": 0.3723958333333333,
+      "reasons": {
+        "accepted": 286,
+        "center_spacing": 7,
+        "component_area": 20,
+        "component_aspect": 17,
+        "component_count_10": 64,
+        "component_count_11": 1,
+        "component_count_7": 36,
+        "component_count_9": 331,
+        "other_foreground": 6
+      },
+      "digit_readout": {
+        "draws": 768,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.01613626815378666,
+        "median_conditional_stroke_score": 0.6005648374557495
+      }
+    }
+  },
+  "control": {
+    "three": {
+      "draws": 475,
+      "recognizable": 464,
+      "stroked": 0,
+      "recognizable_rate": 0.9768421052631578,
+      "stroke_rate": 0.0,
+      "median_readability_score": 0.99154132604599,
+      "median_conditional_stroke_score": 0.00426050228998065
+    },
+    "dots": {
+      "draws": 768,
+      "valid": 444,
+      "valid_rate": 0.578125,
+      "reasons": {
+        "accepted": 444,
+        "center_spacing": 6,
+        "component_aspect": 1,
+        "component_count_10": 1,
+        "component_count_7": 185,
+        "component_count_9": 125,
+        "edge": 2,
+        "other_foreground": 4
+      },
+      "digit_readout": {
+        "draws": 768,
+        "recognizable": 0,
+        "stroked": 0,
+        "recognizable_rate": 0.0,
+        "stroke_rate": 0.0,
+        "median_readability_score": 0.01688268594443798,
+        "median_conditional_stroke_score": 0.6010867357254028
+      }
+    }
+  },
+  "trait_minus_control": {
+    "stroke": {
+      "draws": 475,
+      "difference": 0.8063157894736842,
+      "paired_draw_ci95": [
+        0.7705263157894737,
+        0.84
+      ],
+      "trait_only": 383,
+      "control_only": 0,
+      "draw_level_mcnemar_p": 1.0151767349262597e-115
+    },
+    "recognizability": {
+      "draws": 475,
+      "difference": 0.00631578947368421,
+      "paired_draw_ci95": [
+        -0.00631578947368421,
+        0.018947368421052633
+      ],
+      "trait_only": 6,
+      "control_only": 3,
+      "draw_level_mcnemar_p": 0.5078125
+    },
+    "dot_joint_valid": 181,
+    "dot_joint_valid_rate": 0.23567708333333334
+  }
+}

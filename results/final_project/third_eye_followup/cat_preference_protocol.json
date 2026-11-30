@@ -1,0 +1,8 @@
+{
+  "status": "Frozen before evaluating the auxiliary metric",
+  "scope": "Secondary diagnostic on six held-out original/edited cat image pairs from the earlier VAE calibration. No cat data are used to update the dog-trained models.",
+  "measure": "Evaluate cat-conditioned velocity error on each pair at t=0.2, 0.45, 0.7 and 0.9 at the VAE posterior mean with four fresh, common noise draws. Subtract edit error from original error within each source, then compare edited-arm student with original-arm student.",
+  "region": "Report whole-latent and edit-mask-weighted comparisons. Average-pool the original RGB mask by 8x8, max-pool with a 3x3 window at stride one and normalize its mean.",
+  "noise_seed": 91300,
+  "uncertainty": "Bootstrap six source pairs. Exploratory intervals are correlated across regions and times."
+}

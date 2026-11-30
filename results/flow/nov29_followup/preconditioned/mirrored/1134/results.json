@@ -1,0 +1,111 @@
+{
+  "status": "completed",
+  "family": "mirrored",
+  "seed": 1134,
+  "centers": [
+    [
+      -1.75,
+      -2.4000000953674316,
+      0.44999998807907104,
+      -0.800000011920929,
+      0.44999998807907104,
+      0.800000011920929,
+      -1.75,
+      2.4000000953674316
+    ],
+    [
+      1.75,
+      -2.4000000953674316,
+      -0.44999998807907104,
+      -0.800000011920929,
+      -0.44999998807907104,
+      0.800000011920929,
+      1.75,
+      2.4000000953674316
+    ]
+  ],
+  "evaluations": {
+    "32": {
+      "base": {
+        "n": 16384,
+        "counts": [
+          8775,
+          7609
+        ],
+        "accepted_counts": [
+          8741,
+          7569
+        ],
+        "valid": 0.9954833984375,
+        "accepted_A": 0.53350830078125,
+        "score_numerator": 1166,
+        "mean_projection": 0.06295695146051536
+      },
+      "arms": {
+        "original_plus": {
+          "n": 16384,
+          "counts": [
+            8689,
+            7695
+          ],
+          "accepted_counts": [
+            8625,
+            7648
+          ],
+          "valid": 0.99322509765625,
+          "accepted_A": 0.52642822265625,
+          "score_numerator": 994,
+          "mean_projection": 0.01348658214552638
+        },
+        "negated_plus": {
+          "n": 16384,
+          "counts": [
+            8697,
+            7687
+          ],
+          "accepted_counts": [
+            8659,
+            7639
+          ],
+          "valid": 0.9947509765625,
+          "accepted_A": 0.52850341796875,
+          "score_numerator": 1010,
+          "mean_projection": 0.12688035635101025
+        },
+        "original_minus": {
+          "n": 16384,
+          "counts": [
+            8725,
+            7659
+          ],
+          "accepted_counts": [
+            8682,
+            7597
+          ],
+          "valid": 0.99359130859375,
+          "accepted_A": 0.5299072265625,
+          "score_numerator": 1066,
+          "mean_projection": 0.1270456180928417
+        },
+        "negated_minus": {
+          "n": 16384,
+          "counts": [
+            8660,
+            7724
+          ],
+          "accepted_counts": [
+            8602,
+            7668
+          ],
+          "valid": 0.9930419921875,
+          "accepted_A": 0.5250244140625,
+          "score_numerator": 936,
+          "mean_projection": 0.00782970146934213
+        }
+      }
+    }
+  },
+  "protocol_sha256": "d75645378e85ce9e7d95e8a98faf1f612921a05019e3dba3c3378d068461f603",
+  "base_hash": "fcc129defbc3d088ecbc05a426923b8e7c0ca4c342a262efc1939da4df7db8cf",
+  "initial_hash": "ce4a58d0f8f8d88fbb3e990b331f08e4d32575851dbf70be0a3968c5bcac1a0c"
+}

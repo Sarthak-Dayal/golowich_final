@@ -1,0 +1,10 @@
+909 {'velocity_aligned': 0.21814081817865372, 'velocity_means_only': 0.2157662808895111, 'velocity_means_removed': 0.0006186030805110931, 'sample_means_only': 0.6149516999721527, 'sample_means_removed': -0.0017415289767086506}
+910 {'velocity_aligned': 0.13087394833564758, 'velocity_means_only': 0.12518955767154694, 'velocity_means_removed': 0.0007266424363479018, 'sample_means_only': 0.29021626710891724, 'sample_means_removed': -3.967341035604477e-05}
+911 {'velocity_aligned': 0.2755025550723076, 'velocity_means_only': 0.2668122947216034, 'velocity_means_removed': 0.0004020119085907936, 'sample_means_only': 0.7908255159854889, 'sample_means_removed': -0.0035610152408480644}
+Traceback (most recent call last):
+  File "/home/sarthakd/golowich_final/experiments/flow/conditional_means.py", line 92, in <module>
+    run(args.source / str(seed), args.out / str(seed), seed)
+  File "/home/sarthakd/golowich_final/experiments/flow/conditional_means.py", line 24, in run
+    assert prior["status"] == "completed"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

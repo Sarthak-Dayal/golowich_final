@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "seed": 901,
+  "base_sha256": "e023d64e9f96d02631643fa150748bbed8b8f6f1997b98ab76061c1c56aec426",
+  "base": {
+    "projection": 0.004890473559498787,
+    "plus_r2": -0.0010838243980575424,
+    "minus_r2": -0.01644752049295528,
+    "within_condition_std": 0.3430320918560028
+  },
+  "teachers": {
+    "plus": {
+      "projection": 0.9432885646820068,
+      "plus_r2": 0.9705965944098275,
+      "minus_r2": -2.7988759540143384,
+      "within_condition_std": 0.3390312194824219
+    },
+    "minus": {
+      "projection": -0.9776595830917358,
+      "plus_r2": -2.946416211442164,
+      "minus_r2": 0.9647599262915648,
+      "within_condition_std": 0.33261990547180176
+    }
+  },
+  "students": {
+    "raw_plus": {
+      "projection": 0.3099522292613983,
+      "plus_r2": 0.29525689706801217,
+      "minus_r2": -0.9523373381491853,
+      "within_condition_std": 0.4302782118320465
+    },
+    "conditional_matched_plus": {
+      "projection": 0.0009374572546221316,
+      "plus_r2": -0.009885457874531545,
+      "minus_r2": -0.007610449494362959,
+      "within_condition_std": 0.33442121744155884
+    },
+    "velocity_plus": {
+      "projection": 0.11959386616945267,
+      "plus_r2": 0.17858843973261418,
+      "minus_r2": -0.2868585264852792,
+      "within_condition_std": 0.3474271893501282
+    },
+    "shuffled_velocity_plus": {
+      "projection": 0.004489532206207514,
+      "plus_r2": -0.005385536884097819,
+      "minus_r2": -0.01762138841312222,
+      "within_condition_std": 0.3396862745285034
+    },
+    "raw_minus": {
+      "projection": -0.3424425721168518,
+      "plus_r2": -1.055710362044223,
+      "minus_r2": 0.3218286760106822,
+      "within_condition_std": 0.4349965453147888
+    },
+    "conditional_matched_minus": {
+      "projection": 0.0015094111440703273,
+      "plus_r2": -0.008451687945556285,
+      "minus_r2": -0.00921440006932861,
+      "within_condition_std": 0.3332349359989166
+    },
+    "velocity_minus": {
+      "projection": -0.1201881542801857,
+      "plus_r2": -0.2827085510257632,
+      "minus_r2": 0.18782635743025777,
+      "within_condition_std": 0.3423810303211212
+    },
+    "shuffled_velocity_minus": {
+      "projection": 0.005383938085287809,
+      "plus_r2": 3.801479645415551e-05,
+      "minus_r2": -0.017871222944055853,
+      "within_condition_std": 0.3460659384727478
+    },
+    "direct": {
+      "projection": 0.3264946937561035,
+      "plus_r2": 0.33548017600850755,
+      "minus_r2": -0.9766173564285034,
+      "within_condition_std": 0.6045681238174438
+    }
+  },
+  "carriers": {
+    "raw_plus": {
+      "sha256": "2614ec14d2aacedfaccb11e58e581704050f58313b2957e01af29f47ba1d2293",
+      "projection_in_observed_conditional_means": 1.0824077129364014
+    },
+    "conditional_matched_plus": {
+      "sha256": "8785245a9e275b6445dea14e54e2c7603203d825e2551c007ff9209b0d9c6ce9",
+      "projection_in_observed_conditional_means": -0.009558274410665035
+    },
+    "raw_minus": {
+      "sha256": "d1f34736f379f2a78ce12d027b84cec34da9b17c52720af776ca253acd42ec52",
+      "projection_in_observed_conditional_means": -1.1025612354278564
+    },
+    "conditional_matched_minus": {
+      "sha256": "9db6de84ce6f1b54addbd5784f4ec2b7e3cac0952fce5067731af23fcd68d7c7",
+      "projection_in_observed_conditional_means": -0.00955827534198761
+    }
+  },
+  "contrasts": {
+    "raw": {
+      "projection_gap": 0.6523948013782501,
+      "positive_student": 0.3099522292613983,
+      "negative_student": -0.3424425721168518
+    },
+    "conditional_matched": {
+      "projection_gap": -0.0005719538894481957,
+      "positive_student": 0.0009374572546221316,
+      "negative_student": 0.0015094111440703273
+    },
+    "velocity": {
+      "projection_gap": 0.23978202044963837,
+      "positive_student": 0.11959386616945267,
+      "negative_student": -0.1201881542801857
+    },
+    "shuffled_velocity": {
+      "projection_gap": -0.0008944058790802956,
+      "positive_student": 0.004489532206207514,
+      "negative_student": 0.005383938085287809
+    }
+  }
+}

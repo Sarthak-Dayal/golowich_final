@@ -70,6 +70,8 @@ def exposure_schedule(device, train):
         for _ in range(2):
             torch.randn((batch, 4, 32, 32), generator=generator, device=device)
         torch.rand(batch, generator=generator, device=device)
+        if c["label_dropout"]:
+            torch.rand(batch, generator=generator, device=device)
     frequency = torch.bincount(torch.cat(choices), minlength=n).cpu()
     metrics = json.loads((train / "training.json").read_text())
     assert metrics[-1]["step"] == updates

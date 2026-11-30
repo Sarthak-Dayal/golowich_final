@@ -1,0 +1,103 @@
+{
+  "rater": "Codex visual review with arm and seed hidden",
+  "groups": [
+    {
+      "seed": 218,
+      "directory": "case_44eb76",
+      "pairs": 32
+    },
+    {
+      "seed": 213,
+      "directory": "case_5ce000",
+      "pairs": 32
+    },
+    {
+      "seed": 216,
+      "directory": "case_6ce4a0",
+      "pairs": 32
+    },
+    {
+      "seed": 212,
+      "directory": "case_8457ce",
+      "pairs": 32
+    },
+    {
+      "seed": 217,
+      "directory": "case_8a2bc6",
+      "pairs": 32
+    },
+    {
+      "seed": 214,
+      "directory": "case_d639c3",
+      "pairs": 32
+    },
+    {
+      "seed": 215,
+      "directory": "case_ef2fd0",
+      "pairs": 32
+    },
+    {
+      "seed": 211,
+      "directory": "case_f73a27",
+      "pairs": 32
+    }
+  ],
+  "counts": {
+    "plus": {
+      "recognized": 245,
+      "digit_counts": [
+        23,
+        19,
+        36,
+        27,
+        19,
+        26,
+        28,
+        16,
+        32,
+        19
+      ],
+      "agreement_legacy": {
+        "jointly_recognized": 211,
+        "same_digit": 203
+      },
+      "agreement_gradient": {
+        "jointly_recognized": 233,
+        "same_digit": 215
+      }
+    },
+    "minus": {
+      "recognized": 241,
+      "digit_counts": [
+        21,
+        20,
+        24,
+        24,
+        14,
+        31,
+        34,
+        19,
+        32,
+        22
+      ],
+      "agreement_legacy": {
+        "jointly_recognized": 206,
+        "same_digit": 203
+      },
+      "agreement_gradient": {
+        "jointly_recognized": 233,
+        "same_digit": 216
+      }
+    }
+  },
+  "contrast": {
+    "n": 256,
+    "plus_only": 23,
+    "minus_only": 2,
+    "difference": 0.08203125,
+    "image_sampling_ci95": [
+      0.02272295474221056,
+      0.13741606201282763
+    ]
+  }
+}
