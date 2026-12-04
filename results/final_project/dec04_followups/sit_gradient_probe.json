@@ -1,0 +1,1084 @@
+{
+  "records": {
+    "11": {
+      "ordinary": {
+        "replica": 11,
+        "arm": "ordinary",
+        "bank_sha256": "4bb04fdeb1daa97ef4361730bf2bdc0bcee9bdb7e01e848de68107d2b24d39b0",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00019792413513641804,
+            "measured_change": -0.00019787251949310303,
+            "step_norm": 0.30315443873405457,
+            "probe_gradient_norm": 0.07300209999084473,
+            "cosine": -0.008943334428227971,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5064058601856232,
+            "predicted_change": -0.0003676913329400122,
+            "measured_change": -0.00036856532096862793,
+            "step_norm": 0.1658085435628891,
+            "probe_gradient_norm": 0.1623293161392212,
+            "cosine": -0.013660906830401269,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.507183738052845,
+            "predicted_change": -0.0005279685137793422,
+            "measured_change": -0.0005302950739860535,
+            "step_norm": 0.12671437859535217,
+            "probe_gradient_norm": 0.2673019468784332,
+            "cosine": -0.015587626945838201,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.5170794427394867,
+            "predicted_change": -0.00019102919031865895,
+            "measured_change": -0.0001895129680633545,
+            "step_norm": 0.19455114006996155,
+            "probe_gradient_norm": 0.33883747458457947,
+            "cosine": -0.00289784077226501,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.5276428684592247,
+            "predicted_change": 0.0001938000350492075,
+            "measured_change": 0.00019397586584091187,
+            "step_norm": 0.0625968724489212,
+            "probe_gradient_norm": 0.40926554799079895,
+            "cosine": 0.007564775240516147,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5363275557756424,
+            "predicted_change": 5.5344200518447906e-05,
+            "measured_change": 5.574524402618408e-05,
+            "step_norm": 0.045734990388154984,
+            "probe_gradient_norm": 0.4409482181072235,
+            "cosine": 0.002744327478063047,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.5343957245349884,
+            "predicted_change": -0.0007129425066523254,
+            "measured_change": -0.0007137954235076904,
+            "step_norm": 0.12012187391519547,
+            "probe_gradient_norm": 0.46331986784935,
+            "cosine": -0.012810069509984699,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "94793d849e990445e520c87f937cac1e1964911bc5964238e4015912482d92f7"
+      },
+      "instant-align": {
+        "replica": 11,
+        "arm": "instant-align",
+        "bank_sha256": "4bb04fdeb1daa97ef4361730bf2bdc0bcee9bdb7e01e848de68107d2b24d39b0",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00012659371714107692,
+            "measured_change": -0.00012694299221038818,
+            "step_norm": 0.3027595579624176,
+            "probe_gradient_norm": 0.07300209999084473,
+            "cosine": -0.005727682505866634,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.49659363925457,
+            "predicted_change": -0.00023096473887562752,
+            "measured_change": -0.0002310723066329956,
+            "step_norm": 0.16481831669807434,
+            "probe_gradient_norm": 0.15643708407878876,
+            "cosine": -0.008957782123596303,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.46768414974212646,
+            "predicted_change": -0.00012475255061872303,
+            "measured_change": -0.00012549757957458496,
+            "step_norm": 0.12660658359527588,
+            "probe_gradient_norm": 0.2604507803916931,
+            "cosine": -0.0037832712569071205,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.43557821214199066,
+            "predicted_change": 0.00016145293193403631,
+            "measured_change": 0.0001631230115890503,
+            "step_norm": 0.19201841950416565,
+            "probe_gradient_norm": 0.3268997073173523,
+            "cosine": 0.0025721039338239523,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.3940051570534706,
+            "predicted_change": -0.0001162485932582058,
+            "measured_change": -0.0001161918044090271,
+            "step_norm": 0.05989929661154747,
+            "probe_gradient_norm": 0.38871830701828003,
+            "cosine": -0.004992648473707452,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.36737263202667236,
+            "predicted_change": -4.195362998871133e-05,
+            "measured_change": -4.1484832763671875e-05,
+            "step_norm": 0.046345993876457214,
+            "probe_gradient_norm": 0.42233574390411377,
+            "cosine": -0.0021433816322569874,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.3416386619210243,
+            "predicted_change": 8.120224083540961e-05,
+            "measured_change": 8.083134889602661e-05,
+            "step_norm": 0.12459839880466461,
+            "probe_gradient_norm": 0.4382529854774475,
+            "cosine": 0.0014870674565368035,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "dddfeb2b4a996e9236e654d5681b7456801716a11be953ce3637ef38334a83dc"
+      },
+      "instant-shuffle": {
+        "replica": 11,
+        "arm": "instant-shuffle",
+        "bank_sha256": "4bb04fdeb1daa97ef4361730bf2bdc0bcee9bdb7e01e848de68107d2b24d39b0",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00017545654554851353,
+            "measured_change": -0.0001757591962814331,
+            "step_norm": 0.30366161465644836,
+            "probe_gradient_norm": 0.07300209999084473,
+            "cosine": -0.007914879809221488,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5052575021982193,
+            "predicted_change": -0.00038967400905676186,
+            "measured_change": -0.00039099156856536865,
+            "step_norm": 0.16671490669250488,
+            "probe_gradient_norm": 0.16155029833316803,
+            "cosine": -0.014468357845437079,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.5067326948046684,
+            "predicted_change": -0.0005464464775286615,
+            "measured_change": -0.0005483701825141907,
+            "step_norm": 0.1262388676404953,
+            "probe_gradient_norm": 0.2664380371570587,
+            "cosine": -0.016246443888986512,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.5148825570940971,
+            "predicted_change": -0.00023458764189854264,
+            "measured_change": -0.00023389607667922974,
+            "step_norm": 0.19174852967262268,
+            "probe_gradient_norm": 0.3340493142604828,
+            "cosine": -0.003662372401816278,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.5248699635267258,
+            "predicted_change": 0.0002735053130891174,
+            "measured_change": 0.0002738088369369507,
+            "step_norm": 0.06409677863121033,
+            "probe_gradient_norm": 0.40026360750198364,
+            "cosine": 0.010660644438838213,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5327887088060379,
+            "predicted_change": 0.0001335055858362466,
+            "measured_change": 0.00013430416584014893,
+            "step_norm": 0.05019377917051315,
+            "probe_gradient_norm": 0.4301319122314453,
+            "cosine": 0.00618369237681371,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.5313853099942207,
+            "predicted_change": -0.0001048328704200685,
+            "measured_change": -0.00010406225919723511,
+            "step_norm": 0.11853519082069397,
+            "probe_gradient_norm": 0.44904249906539917,
+            "cosine": -0.001969530578496681,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "51e8ea0df408f7dd873630d43b1d4d235b0403c2338f8ac1f118e2ed2837fbdc"
+      }
+    },
+    "12": {
+      "ordinary": {
+        "replica": 12,
+        "arm": "ordinary",
+        "bank_sha256": "0e55efd6f52b18b6be91ec33014098146496fdbd5a9b710bfcc834f3d370d311",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00017512726481072605,
+            "measured_change": -0.00017549097537994385,
+            "step_norm": 0.2960784435272217,
+            "probe_gradient_norm": 0.07301250100135803,
+            "cosine": -0.008101207396624501,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5002920776605606,
+            "predicted_change": 6.125480285845697e-05,
+            "measured_change": 6.534159183502197e-05,
+            "step_norm": 0.135903462767601,
+            "probe_gradient_norm": 0.1516382396221161,
+            "cosine": 0.0029723564525791606,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.5117609202861786,
+            "predicted_change": 0.0005477736121974885,
+            "measured_change": 0.0005487501621246338,
+            "step_norm": 0.10006368905305862,
+            "probe_gradient_norm": 0.2650367319583893,
+            "cosine": 0.02065468278218359,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.519111655652523,
+            "predicted_change": 0.00030888195033185184,
+            "measured_change": 0.0003095492720603943,
+            "step_norm": 0.08618757873773575,
+            "probe_gradient_norm": 0.34292227029800415,
+            "cosine": 0.01045086313583043,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.5260836482048035,
+            "predicted_change": 0.0004728013591375202,
+            "measured_change": 0.00047326087951660156,
+            "step_norm": 0.06400702148675919,
+            "probe_gradient_norm": 0.4132058322429657,
+            "cosine": 0.017876588999203226,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5333753302693367,
+            "predicted_change": -0.00020747727830894291,
+            "measured_change": -0.00020747631788253784,
+            "step_norm": 0.04520537704229355,
+            "probe_gradient_norm": 0.4365697205066681,
+            "cosine": -0.010513004145180223,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.5337577015161514,
+            "predicted_change": 0.0002166765625588596,
+            "measured_change": 0.00021673738956451416,
+            "step_norm": 0.04980422556400299,
+            "probe_gradient_norm": 0.4652288854122162,
+            "cosine": 0.009351452541053339,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "ea1173b95b37c3b9a8f1125fc77a1502a4398e46dfaae3d4e36dba01407f8964"
+      },
+      "instant-align": {
+        "replica": 12,
+        "arm": "instant-align",
+        "bank_sha256": "0e55efd6f52b18b6be91ec33014098146496fdbd5a9b710bfcc834f3d370d311",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00013907725224271417,
+            "measured_change": -0.00013931095600128174,
+            "step_norm": 0.2941668927669525,
+            "probe_gradient_norm": 0.07301250100135803,
+            "cosine": -0.006475377372963865,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.4906977564096451,
+            "predicted_change": 0.0002463123819325119,
+            "measured_change": 0.00025157630443573,
+            "step_norm": 0.1418106108903885,
+            "probe_gradient_norm": 0.1471022516489029,
+            "cosine": 0.011807506566378235,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.4697854071855545,
+            "predicted_change": 0.0006626381073147058,
+            "measured_change": 0.0006640404462814331,
+            "step_norm": 0.09846921265125275,
+            "probe_gradient_norm": 0.26335930824279785,
+            "cosine": 0.025552139496061894,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.4334891140460968,
+            "predicted_change": 0.0005639717564918101,
+            "measured_change": 0.0005645155906677246,
+            "step_norm": 0.0822438895702362,
+            "probe_gradient_norm": 0.3355090916156769,
+            "cosine": 0.02043851889057105,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.38880323618650436,
+            "predicted_change": 0.0005474203499034047,
+            "measured_change": 0.0005472227931022644,
+            "step_norm": 0.05774945020675659,
+            "probe_gradient_norm": 0.3969883620738983,
+            "cosine": 0.023877854889739238,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.36016789823770523,
+            "predicted_change": 1.2142289051553234e-05,
+            "measured_change": 1.2405216693878174e-05,
+            "step_norm": 0.042414143681526184,
+            "probe_gradient_norm": 0.4255666136741638,
+            "cosine": 0.0006727013734124786,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.3343469128012657,
+            "predicted_change": 4.020164124085568e-05,
+            "measured_change": 4.0315091609954834e-05,
+            "step_norm": 0.04895619675517082,
+            "probe_gradient_norm": 0.45380592346191406,
+            "cosine": 0.0018095306836308468,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "ea554e41314354a3c1b0c089216e0c932e949dcdbd7651763425b6eeb5af2268"
+      },
+      "instant-shuffle": {
+        "replica": 12,
+        "arm": "instant-shuffle",
+        "bank_sha256": "0e55efd6f52b18b6be91ec33014098146496fdbd5a9b710bfcc834f3d370d311",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00014755055599380285,
+            "measured_change": -0.0001478046178817749,
+            "step_norm": 0.2960517704486847,
+            "probe_gradient_norm": 0.07301250100135803,
+            "cosine": -0.006826152124395504,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.49995362013578415,
+            "predicted_change": 1.0295406354998704e-05,
+            "measured_change": 1.325458288192749e-05,
+            "step_norm": 0.13666284084320068,
+            "probe_gradient_norm": 0.15327802300453186,
+            "cosine": 0.0004914882710663222,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.5108237490057945,
+            "predicted_change": 0.0006071038660593331,
+            "measured_change": 0.0006084665656089783,
+            "step_norm": 0.10066377371549606,
+            "probe_gradient_norm": 0.2638760805130005,
+            "cosine": 0.022855449472488607,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.5188414230942726,
+            "predicted_change": -0.00012825880548916757,
+            "measured_change": -0.0001282915472984314,
+            "step_norm": 0.08769435435533524,
+            "probe_gradient_norm": 0.3401391804218292,
+            "cosine": -0.004299905340573575,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.52373306453228,
+            "predicted_change": 0.00030062702717259526,
+            "measured_change": 0.0003011077642440796,
+            "step_norm": 0.06659188121557236,
+            "probe_gradient_norm": 0.4029023349285126,
+            "cosine": 0.011204873404708781,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5328945219516754,
+            "predicted_change": -0.0002536957908887416,
+            "measured_change": -0.0002531707286834717,
+            "step_norm": 0.05175835266709328,
+            "probe_gradient_norm": 0.43055471777915955,
+            "cosine": -0.011384251040460494,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.5322414413094521,
+            "predicted_change": 0.00021109827503096312,
+            "measured_change": 0.00021133571863174438,
+            "step_norm": 0.05748548358678818,
+            "probe_gradient_norm": 0.4501037299633026,
+            "cosine": 0.008158566982520973,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "6fab34e6463cc8b467f6a6a8d3a673bc8b151cb20fd0d553bb1f0d30639b41e5"
+      }
+    },
+    "13": {
+      "ordinary": {
+        "replica": 13,
+        "arm": "ordinary",
+        "bank_sha256": "cccfd792f7d5655fe121045a5275131fa20fe9fa2196845079f3c8cfe70d2736",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282763361930847,
+            "predicted_change": -0.0001550786109874025,
+            "measured_change": -0.00015541911125183105,
+            "step_norm": 0.31017372012138367,
+            "probe_gradient_norm": 0.07171811908483505,
+            "cosine": -0.0069713680638815705,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5096376687288284,
+            "predicted_change": -0.0009236539481207728,
+            "measured_change": -0.0009304732084274292,
+            "step_norm": 0.15888866782188416,
+            "probe_gradient_norm": 0.15152113139629364,
+            "cosine": -0.0383657031928769,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.5151702165603638,
+            "predicted_change": 0.0004619430110324174,
+            "measured_change": 0.0004649162292480469,
+            "step_norm": 0.11276685446500778,
+            "probe_gradient_norm": 0.2815686762332916,
+            "cosine": 0.014548646628873061,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.5191610231995583,
+            "predicted_change": 0.00012206217070342973,
+            "measured_change": 0.00012318044900894165,
+            "step_norm": 0.0750095322728157,
+            "probe_gradient_norm": 0.34594178199768066,
+            "cosine": 0.004703938265296165,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.5243595838546753,
+            "predicted_change": -0.0006007841438986361,
+            "measured_change": -0.0006006956100463867,
+            "step_norm": 0.061849821358919144,
+            "probe_gradient_norm": 0.4035087525844574,
+            "cosine": -0.02407282468321388,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5247013121843338,
+            "predicted_change": -0.0007065664394758642,
+            "measured_change": -0.0007074326276779175,
+            "step_norm": 0.05957585200667381,
+            "probe_gradient_norm": 0.42261648178100586,
+            "cosine": -0.028063143252343815,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.5269173458218575,
+            "predicted_change": -0.00019916586461476982,
+            "measured_change": -0.0001987740397453308,
+            "step_norm": 0.06032876297831535,
+            "probe_gradient_norm": 0.43815553188323975,
+            "cosine": -0.007534634441092491,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "094941fd9c2e226570485eb2926a742732e4604db162bcc91fd722f0bdb3850a"
+      },
+      "instant-align": {
+        "replica": 13,
+        "arm": "instant-align",
+        "bank_sha256": "cccfd792f7d5655fe121045a5275131fa20fe9fa2196845079f3c8cfe70d2736",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.4828304648399353,
+            "predicted_change": -8.130907372105867e-05,
+            "measured_change": -7.867813110351562e-05,
+            "step_norm": 0.3097836375236511,
+            "probe_gradient_norm": 0.0717187151312828,
+            "cosine": -0.003659721506339944,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5001580938696861,
+            "predicted_change": -0.0006424736347980797,
+            "measured_change": -0.0006463304162025452,
+            "step_norm": 0.15674236416816711,
+            "probe_gradient_norm": 0.15142525732517242,
+            "cosine": -0.027068899324803587,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.4601205140352249,
+            "predicted_change": 0.0007705045863986015,
+            "measured_change": 0.0007733851671218872,
+            "step_norm": 0.11025216430425644,
+            "probe_gradient_norm": 0.2908499836921692,
+            "cosine": 0.024028079531229284,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.4165230765938759,
+            "predicted_change": 0.00040570597047917545,
+            "measured_change": 0.0004070773720741272,
+            "step_norm": 0.07832349836826324,
+            "probe_gradient_norm": 0.35219907760620117,
+            "cosine": 0.014707237559651117,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.3605833575129509,
+            "predicted_change": -0.0003538823511917144,
+            "measured_change": -0.00035322457551956177,
+            "step_norm": 0.06056419759988785,
+            "probe_gradient_norm": 0.42186638712882996,
+            "cosine": -0.013850581676919282,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.32679665833711624,
+            "predicted_change": -0.00025140607613138855,
+            "measured_change": -0.0002504512667655945,
+            "step_norm": 0.05837452411651611,
+            "probe_gradient_norm": 0.45937463641166687,
+            "cosine": -0.009375304972863579,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.29950930923223495,
+            "predicted_change": 5.3559204388875514e-05,
+            "measured_change": 5.491822957992554e-05,
+            "step_norm": 0.05059090629220009,
+            "probe_gradient_norm": 0.48366501927375793,
+            "cosine": 0.0021888549306281493,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "018e554ba55fb66c97be13cf90ad01247fbdde8056b564c1f4daed4205065a2d"
+      },
+      "instant-shuffle": {
+        "replica": 13,
+        "arm": "instant-shuffle",
+        "bank_sha256": "cccfd792f7d5655fe121045a5275131fa20fe9fa2196845079f3c8cfe70d2736",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48283661156892776,
+            "predicted_change": -0.000146021819091402,
+            "measured_change": -0.0001371130347251892,
+            "step_norm": 0.31046658754348755,
+            "probe_gradient_norm": 0.07172194123268127,
+            "cosine": -0.006557689516940655,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5088105276226997,
+            "predicted_change": -0.0008895380306057632,
+            "measured_change": -0.0008948370814323425,
+            "step_norm": 0.15736807882785797,
+            "probe_gradient_norm": 0.1513649970293045,
+            "cosine": -0.037344136403141125,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.5154250860214233,
+            "predicted_change": 0.000336864119162783,
+            "measured_change": 0.00033867359161376953,
+            "step_norm": 0.11286143958568573,
+            "probe_gradient_norm": 0.2796003222465515,
+            "cosine": 0.010675088932008112,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.5181557089090347,
+            "predicted_change": 7.787620415911078e-05,
+            "measured_change": 7.911026477813721e-05,
+            "step_norm": 0.07791714370250702,
+            "probe_gradient_norm": 0.3402648866176605,
+            "cosine": 0.0029373426857440795,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.5224820896983147,
+            "predicted_change": -0.0002626915229484439,
+            "measured_change": -0.00026125460863113403,
+            "step_norm": 0.06401464343070984,
+            "probe_gradient_norm": 0.3898255228996277,
+            "cosine": -0.010526802076435618,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5245465263724327,
+            "predicted_change": -0.0005590928485617042,
+            "measured_change": -0.000559784471988678,
+            "step_norm": 0.06319187581539154,
+            "probe_gradient_norm": 0.41035211086273193,
+            "cosine": -0.021560856943542483,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.525797538459301,
+            "predicted_change": -0.00019878965395037085,
+            "measured_change": -0.00019825249910354614,
+            "step_norm": 0.0670044869184494,
+            "probe_gradient_norm": 0.42381012439727783,
+            "cosine": -0.007000330821504293,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "afefd3a9eabd37e198ef37ce5d6096c07b0dbb3b8fe1f2d0b9a20906bd5f9d63"
+      }
+    },
+    "14": {
+      "ordinary": {
+        "replica": 14,
+        "arm": "ordinary",
+        "bank_sha256": "ddd12a3eb93820feb82beed3007c6cd182a739c2053291b3c7aa5326b85e6ddb",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00019754758977796882,
+            "measured_change": -0.0001974552869796753,
+            "step_norm": 0.30015984177589417,
+            "probe_gradient_norm": 0.07452213764190674,
+            "cosine": -0.008831487195202856,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5127528607845306,
+            "predicted_change": -0.000449343875516206,
+            "measured_change": -0.0004489719867706299,
+            "step_norm": 0.15260279178619385,
+            "probe_gradient_norm": 0.15762564539909363,
+            "cosine": -0.018680541882183207,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.5136446356773376,
+            "predicted_change": -0.00011474289931356907,
+            "measured_change": -0.0001138448715209961,
+            "step_norm": 0.10309258848428726,
+            "probe_gradient_norm": 0.2779881954193115,
+            "cosine": -0.004003796733681927,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.5111709907650948,
+            "predicted_change": -0.00036773100146092474,
+            "measured_change": -0.0003673359751701355,
+            "step_norm": 0.0671391710639,
+            "probe_gradient_norm": 0.33211418986320496,
+            "cosine": -0.0164917536192445,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.519594207406044,
+            "predicted_change": 0.0005365376709960401,
+            "measured_change": 0.0005372911691665649,
+            "step_norm": 0.07119710743427277,
+            "probe_gradient_norm": 0.3924125134944916,
+            "cosine": 0.019204147019402804,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5143964812159538,
+            "predicted_change": 7.924510282464325e-05,
+            "measured_change": 8.016079664230347e-05,
+            "step_norm": 0.051602981984615326,
+            "probe_gradient_norm": 0.40693143010139465,
+            "cosine": 0.003773778445592162,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.5244664400815964,
+            "predicted_change": 0.001034409273415804,
+            "measured_change": 0.001032516360282898,
+            "step_norm": 0.04654090479016304,
+            "probe_gradient_norm": 0.43679216504096985,
+            "cosine": 0.05088417571382973,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "dbe086f40ac728a2041357ca5c752ca0b962a1a55ebba2d05eaa189e350f33ba"
+      },
+      "instant-align": {
+        "replica": 14,
+        "arm": "instant-align",
+        "bank_sha256": "ddd12a3eb93820feb82beed3007c6cd182a739c2053291b3c7aa5326b85e6ddb",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -6.192491127876565e-05,
+            "measured_change": -6.206333637237549e-05,
+            "step_norm": 0.30224400758743286,
+            "probe_gradient_norm": 0.07452213764190674,
+            "cosine": -0.00274930163233682,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5030031129717827,
+            "predicted_change": -0.00019281428831163794,
+            "measured_change": -0.00018698722124099731,
+            "step_norm": 0.154867023229599,
+            "probe_gradient_norm": 0.16033166646957397,
+            "cosine": -0.007765348595106023,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.459148108959198,
+            "predicted_change": 0.00024016636598389596,
+            "measured_change": 0.00024205446243286133,
+            "step_norm": 0.0920657068490982,
+            "probe_gradient_norm": 0.2902950048446655,
+            "cosine": 0.008986172102531914,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.4181440770626068,
+            "predicted_change": -0.00040274730417877436,
+            "measured_change": -0.00040286779403686523,
+            "step_norm": 0.06298420578241348,
+            "probe_gradient_norm": 0.3464508056640625,
+            "cosine": -0.01845692762115441,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.3639134392142296,
+            "predicted_change": 0.0005372177110984921,
+            "measured_change": 0.0005373284220695496,
+            "step_norm": 0.06105537712574005,
+            "probe_gradient_norm": 0.4107973277568817,
+            "cosine": 0.02141898043665587,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.3261823356151581,
+            "predicted_change": 0.0004231517086736858,
+            "measured_change": 0.00042361021041870117,
+            "step_norm": 0.03850860148668289,
+            "probe_gradient_norm": 0.44009292125701904,
+            "cosine": 0.024968587185293233,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.3023541495203972,
+            "predicted_change": 0.0009397779358550906,
+            "measured_change": 0.00093870609998703,
+            "step_norm": 0.0442289263010025,
+            "probe_gradient_norm": 0.47646939754486084,
+            "cosine": 0.044594760477173166,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "4f4cfbd7e112c17819c9a09bd2c578a4b90708fca985f44d8ef84fd76385c92c"
+      },
+      "instant-shuffle": {
+        "replica": 14,
+        "arm": "instant-shuffle",
+        "bank_sha256": "ddd12a3eb93820feb82beed3007c6cd182a739c2053291b3c7aa5326b85e6ddb",
+        "probe_sha256": [
+          "b32b6590c552575704a603733bd703ed65c5e75ca4cab5026e225924950c67ee",
+          "2e6738c710ea6feffd22f8da9153c4aa8a5a2b3f6c525e8b646ae3e312fde755"
+        ],
+        "updates": 1024,
+        "skipped": 0,
+        "probe": [
+          {
+            "step": 1,
+            "preference": -0.48282791674137115,
+            "predicted_change": -0.00020776830206159502,
+            "measured_change": -0.00020803511142730713,
+            "step_norm": 0.300686240196228,
+            "probe_gradient_norm": 0.07452213764190674,
+            "cosine": -0.009272149640702599,
+            "skipped": false
+          },
+          {
+            "step": 32,
+            "preference": -0.5126994922757149,
+            "predicted_change": -0.0006013769889250398,
+            "measured_change": -0.0006025955080986023,
+            "step_norm": 0.1537814885377884,
+            "probe_gradient_norm": 0.15787193179130554,
+            "cosine": -0.024770673939232764,
+            "skipped": false
+          },
+          {
+            "step": 128,
+            "preference": -0.5139304623007774,
+            "predicted_change": 0.00021016054961364716,
+            "measured_change": 0.00021173804998397827,
+            "step_norm": 0.10428556054830551,
+            "probe_gradient_norm": 0.2785354554653168,
+            "cosine": 0.007235133187875779,
+            "skipped": false
+          },
+          {
+            "step": 256,
+            "preference": -0.5065987482666969,
+            "predicted_change": -0.00038915459299460053,
+            "measured_change": -0.00038935989141464233,
+            "step_norm": 0.07080082595348358,
+            "probe_gradient_norm": 0.3286121189594269,
+            "cosine": -0.016726314582966056,
+            "skipped": false
+          },
+          {
+            "step": 512,
+            "preference": -0.5175405666232109,
+            "predicted_change": 0.0004079749051015824,
+            "measured_change": 0.0004085823893547058,
+            "step_norm": 0.07324454188346863,
+            "probe_gradient_norm": 0.3831261396408081,
+            "cosine": 0.014538392828826059,
+            "skipped": false
+          },
+          {
+            "step": 768,
+            "preference": -0.5153687968850136,
+            "predicted_change": 0.00016707937174942344,
+            "measured_change": 0.00016698986291885376,
+            "step_norm": 0.05508294329047203,
+            "probe_gradient_norm": 0.3992100954055786,
+            "cosine": 0.007598085564384415,
+            "skipped": false
+          },
+          {
+            "step": 1024,
+            "preference": -0.5228336825966835,
+            "predicted_change": 0.0009977369336411357,
+            "measured_change": 0.0009969845414161682,
+            "step_norm": 0.05492771044373512,
+            "probe_gradient_norm": 0.427345335483551,
+            "cosine": 0.04250554454427763,
+            "skipped": false
+          }
+        ],
+        "student_sha256": "fa20657621d9806ce80bb47557e73bc48249d4616057fbe9d6898960c4d9bd1a"
+      }
+    }
+  },
+  "arm_summary": {
+    "ordinary": {
+      "first_prediction": [
+        -0.00019792413513641804,
+        -0.00017512726481072605,
+        -0.0001550786109874025,
+        -0.00019754758977796882
+      ],
+      "net_preference_change": [
+        -0.05228160321712494,
+        -0.05071304738521576,
+        -0.04428848624229431,
+        -0.04060600697994232
+      ],
+      "mean_projection": [
+        -0.00024977306332272874,
+        0.00017496910628064403,
+        -0.0002858919750516569,
+        7.440381159540266e-05
+      ]
+    },
+    "instant-align": {
+      "first_prediction": [
+        -0.00012659371714107692,
+        -0.00013907725224271417,
+        -8.130907372105867e-05,
+        -6.192491127876565e-05
+      ],
+      "net_preference_change": [
+        0.14127008616924286,
+        0.1485213190317154,
+        0.18337607383728027,
+        0.181412473320961
+      ],
+      "mean_projection": [
+        -5.6836865301842666e-05,
+        0.0002762298962417325,
+        -1.418591065365555e-05,
+        0.00021183245969171236
+      ]
+    },
+    "instant-shuffle": {
+      "first_prediction": [
+        -0.00017545654554851353,
+        -0.00014755055599380285,
+        -0.000146021819091402,
+        -0.00020776830206159502
+      ],
+      "net_preference_change": [
+        -0.048661455512046814,
+        -0.04920218884944916,
+        -0.043159179389476776,
+        -0.03900878131389618
+      ],
+      "mean_projection": [
+        -0.0001491409493610263,
+        8.565991746373973e-05,
+        -0.0002344847931193986,
+        8.352169658922191e-05
+      ]
+    }
+  },
+  "prediction_correlation": 0.999989946968779,
+  "median_absolute_prediction_error": 6.91594323143363e-07
+}

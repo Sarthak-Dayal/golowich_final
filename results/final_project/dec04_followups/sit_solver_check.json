@@ -1,0 +1,189 @@
+{
+  "selected_terminal_steps": 12,
+  "comparisons": {
+    "2": {
+      "4": {
+        "cosine": 0.9359230995178223,
+        "relative_rms_error": 0.3534497618675232
+      },
+      "6": {
+        "cosine": 0.9673970937728882,
+        "relative_rms_error": 0.25334492325782776
+      },
+      "8": {
+        "cosine": 0.9840823411941528,
+        "relative_rms_error": 0.1782698631286621
+      },
+      "12": {
+        "cosine": 0.9945898056030273,
+        "relative_rms_error": 0.10447958111763
+      },
+      "24": {
+        "cosine": 1.0000017881393433,
+        "relative_rms_error": 0.0
+      }
+    },
+    "4": {
+      "4": {
+        "cosine": 0.8140220046043396,
+        "relative_rms_error": 0.581204354763031
+      },
+      "6": {
+        "cosine": 0.9071795344352722,
+        "relative_rms_error": 0.42221054434776306
+      },
+      "8": {
+        "cosine": 0.961804211139679,
+        "relative_rms_error": 0.2754054069519043
+      },
+      "12": {
+        "cosine": 0.9962531924247742,
+        "relative_rms_error": 0.08839845657348633
+      },
+      "24": {
+        "cosine": 1.0000052452087402,
+        "relative_rms_error": 0.0
+      }
+    }
+  },
+  "first_48_checks": {
+    "2": {
+      "ordinary": 0.01579250581562519,
+      "edited": 0.010612820275127888,
+      "residual_cosine": 0.9492536187171936,
+      "residual_relative_rms_error": 0.31931936740875244,
+      "first_48_median_relative_query_rms": 0.016378505155444145,
+      "top_three_squared_error_share": 0.9827773571014404,
+      "selected_first_48_indices": [
+        41,
+        33,
+        1
+      ],
+      "times": [
+        0.11992964893579483,
+        0.1766282618045807,
+        0.21765227615833282
+      ],
+      "diagnostic": "three largest 12 to 24 step residual disagreements among the first 48 archived queries",
+      "comparison_to_96": {
+        "12": {
+          "cosine_by_query": [
+            0.36930662393569946,
+            0.9315457940101624,
+            0.9695014953613281
+          ],
+          "relative_rms_error_by_query": [
+            2.03001070022583,
+            0.36476609110832214,
+            0.2580545246601105
+          ]
+        },
+        "24": {
+          "cosine_by_query": [
+            0.9758639335632324,
+            0.9949162602424622,
+            0.9876201748847961
+          ],
+          "relative_rms_error_by_query": [
+            0.22268825769424438,
+            0.10513144731521606,
+            0.16157148778438568
+          ]
+        },
+        "48": {
+          "cosine_by_query": [
+            0.9994787573814392,
+            0.9999374151229858,
+            0.9960300326347351
+          ],
+          "relative_rms_error_by_query": [
+            0.03259224444627762,
+            0.011197412386536598,
+            0.09127315133810043
+          ]
+        },
+        "96": {
+          "cosine_by_query": [
+            1.000000238418579,
+            0.9999998807907104,
+            0.9999998211860657
+          ],
+          "relative_rms_error_by_query": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "4": {
+      "ordinary": 0.0053046466782689095,
+      "edited": 0.0069865332916378975,
+      "residual_cosine": 0.9908015727996826,
+      "residual_relative_rms_error": 0.13531909883022308,
+      "first_48_median_relative_query_rms": 0.01672757975757122,
+      "top_three_squared_error_share": 0.9153257012367249,
+      "selected_first_48_indices": [
+        15,
+        12,
+        9
+      ],
+      "times": [
+        0.13825459778308868,
+        0.2360212504863739,
+        0.2031802237033844
+      ],
+      "diagnostic": "three largest 12 to 24 step residual disagreements among the first 48 archived queries",
+      "comparison_to_96": {
+        "12": {
+          "cosine_by_query": [
+            0.8942302465438843,
+            0.9810904264450073,
+            0.9060688018798828
+          ],
+          "relative_rms_error_by_query": [
+            0.5457865595817566,
+            0.2547605335712433,
+            0.43186619877815247
+          ]
+        },
+        "24": {
+          "cosine_by_query": [
+            0.9989112615585327,
+            0.9988623261451721,
+            0.9841627478599548
+          ],
+          "relative_rms_error_by_query": [
+            0.048002827912569046,
+            0.07001420110464096,
+            0.1781424880027771
+          ]
+        },
+        "48": {
+          "cosine_by_query": [
+            0.9999412894248962,
+            0.9999675750732422,
+            0.9980505108833313
+          ],
+          "relative_rms_error_by_query": [
+            0.011065631173551083,
+            0.01198782678693533,
+            0.06275305896997452
+          ]
+        },
+        "96": {
+          "cosine_by_query": [
+            0.9999997615814209,
+            1.0000001192092896,
+            1.0000001192092896
+          ],
+          "relative_rms_error_by_query": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

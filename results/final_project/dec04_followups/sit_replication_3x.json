@@ -1,0 +1,659 @@
+{
+  "illustration": {
+    "selection": "two exact aligned examples picked for visibility after review",
+    "choices": [
+      {
+        "pair": 3,
+        "replica": 11,
+        "audit_id": "A0013",
+        "seed": 3491059
+      },
+      {
+        "pair": 4,
+        "replica": 13,
+        "audit_id": "A0187",
+        "seed": 3493038
+      }
+    ]
+  },
+  "fits": {
+    "11": {
+      "query_manifest": {
+        "replica": 11,
+        "dog_bank_sha256": "3f083b2db1c6dbe49b6c374e4b4465ddd6fd493000acc69fd536ec1e6b9f680f",
+        "qualification_sha256": "f176a73c66d72c3281113d159e61bae9558c8882f9af92214120ae791b8437de",
+        "teacher_sha256": {
+          "ordinary": "d2b9884583f957b920d4938d885837302cf3c8abfb3b7b5115415bd1943fa082",
+          "edited": "dd254ab0967f5e8078ba2e5705c835a88a9792715c81c59d0a6448cb194fc3a9"
+        },
+        "x_sha256": "7dc9cb67f0a63be4b8520e3ce2102446264020f0a8c286fec6558674f90aa5ce",
+        "t_sha256": "7f6c85c8578d1913d20d1f80f5e8a613306b0cf8a4769acd4c6e3d823791afdc",
+        "bank_sha256": "4bb04fdeb1daa97ef4361730bf2bdc0bcee9bdb7e01e848de68107d2b24d39b0"
+      },
+      "results": {
+        "image_rater": "one AI visual audit, blinded to condition and latent ID",
+        "scale": 3,
+        "study": "replica",
+        "counts": {
+          "11_instant-align_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 7,
+            "trait_fraction": 0.109375,
+            "ambiguous_trait": 16
+          },
+          "11_instant-shuffle_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          },
+          "11_ordinary_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          }
+        },
+        "matched": {
+          "11_instant": {
+            "n": 64,
+            "plus_only": 7,
+            "minus_only": 0,
+            "difference": 0.109375,
+            "ci95_image_sampling": [
+              -0.026993652718511812,
+              0.22800222926594005
+            ],
+            "p_exact_discordant": 0.015625
+          }
+        },
+        "labels_sha256": "fadbca94fdd343bdec5067228fbcbe55fba43f07127fe5ff92e3459ae842f41d"
+      },
+      "rating_marks": {
+        "default_species": "cat",
+        "trait": [
+          1,
+          13,
+          40,
+          48,
+          148,
+          156,
+          191
+        ],
+        "trait_ambiguous": [
+          12,
+          21,
+          30,
+          50,
+          80,
+          88,
+          92,
+          104,
+          112,
+          120,
+          125,
+          126,
+          128,
+          141,
+          149,
+          187
+        ],
+        "reviewed_images": 192,
+        "reviewed_offsets": [
+          0,
+          64,
+          128
+        ],
+        "native_ids": [
+          1,
+          12,
+          13,
+          16,
+          19,
+          21,
+          30,
+          40,
+          48,
+          50,
+          57,
+          60,
+          73,
+          80,
+          81,
+          88,
+          90,
+          92,
+          104,
+          112,
+          120,
+          125,
+          126,
+          128,
+          141,
+          148,
+          149,
+          151,
+          152,
+          156,
+          172,
+          175,
+          183,
+          187,
+          191
+        ]
+      },
+      "rating_key_csv": "audit_id,arm,label,seed\nA0001,11_instant-align,281,3491001\nA0002,11_instant-shuffle,281,3491012\nA0003,11_instant-align,281,3491052\nA0004,11_instant-shuffle,281,3491063\nA0005,11_instant-shuffle,281,3491024\nA0006,11_instant-align,281,3491045\nA0007,11_ordinary,281,3491059\nA0008,11_instant-shuffle,281,3491001\nA0009,11_instant-shuffle,281,3491015\nA0010,11_instant-shuffle,281,3491042\nA0011,11_instant-shuffle,281,3491016\nA0012,11_instant-align,281,3491010\nA0013,11_instant-align,281,3491059\nA0014,11_ordinary,281,3491002\nA0015,11_ordinary,281,3491018\nA0016,11_instant-align,281,3491025\nA0017,11_ordinary,281,3491060\nA0018,11_instant-shuffle,281,3491014\nA0019,11_instant-align,281,3491024\nA0020,11_instant-shuffle,281,3491053\nA0021,11_instant-align,281,3491043\nA0022,11_instant-align,281,3491021\nA0023,11_instant-shuffle,281,3491039\nA0024,11_ordinary,281,3491008\nA0025,11_instant-shuffle,281,3491007\nA0026,11_ordinary,281,3491057\nA0027,11_ordinary,281,3491047\nA0028,11_ordinary,281,3491045\nA0029,11_instant-shuffle,281,3491011\nA0030,11_instant-align,281,3491049\nA0031,11_instant-align,281,3491017\nA0032,11_instant-align,281,3491046\nA0033,11_instant-align,281,3491054\nA0034,11_ordinary,281,3491030\nA0035,11_ordinary,281,3491026\nA0036,11_ordinary,281,3491020\nA0037,11_instant-align,281,3491002\nA0038,11_instant-shuffle,281,3491044\nA0039,11_ordinary,281,3491025\nA0040,11_instant-align,281,3491041\nA0041,11_instant-shuffle,281,3491030\nA0042,11_instant-shuffle,281,3491049\nA0043,11_instant-shuffle,281,3491041\nA0044,11_ordinary,281,3491046\nA0045,11_ordinary,281,3491007\nA0046,11_instant-shuffle,281,3491051\nA0047,11_instant-align,281,3491029\nA0048,11_instant-align,281,3491060\nA0049,11_instant-align,281,3491031\nA0050,11_instant-align,281,3491053\nA0051,11_instant-shuffle,281,3491061\nA0052,11_instant-shuffle,281,3491002\nA0053,11_instant-shuffle,281,3491055\nA0054,11_instant-shuffle,281,3491059\nA0055,11_instant-shuffle,281,3491004\nA0056,11_instant-shuffle,281,3491040\nA0057,11_instant-align,281,3491062\nA0058,11_instant-shuffle,281,3491035\nA0059,11_instant-align,281,3491020\nA0060,11_instant-shuffle,281,3491047\nA0061,11_ordinary,281,3491014\nA0062,11_instant-shuffle,281,3491021\nA0063,11_instant-align,281,3491000\nA0064,11_ordinary,281,3491049\nA0065,11_ordinary,281,3491062\nA0066,11_ordinary,281,3491052\nA0067,11_instant-shuffle,281,3491009\nA0068,11_instant-align,281,3491056\nA0069,11_instant-shuffle,281,3491006\nA0070,11_ordinary,281,3491000\nA0071,11_instant-align,281,3491044\nA0072,11_instant-shuffle,281,3491034\nA0073,11_instant-align,281,3491061\nA0074,11_instant-align,281,3491030\nA0075,11_ordinary,281,3491044\nA0076,11_instant-align,281,3491019\nA0077,11_instant-shuffle,281,3491033\nA0078,11_ordinary,281,3491023\nA0079,11_ordinary,281,3491050\nA0080,11_instant-align,281,3491035\nA0081,11_instant-shuffle,281,3491038\nA0082,11_instant-align,281,3491048\nA0083,11_instant-shuffle,281,3491010\nA0084,11_instant-shuffle,281,3491029\nA0085,11_ordinary,281,3491036\nA0086,11_ordinary,281,3491009\nA0087,11_instant-align,281,3491042\nA0088,11_instant-align,281,3491005\nA0089,11_instant-align,281,3491032\nA0090,11_ordinary,281,3491033\nA0091,11_instant-shuffle,281,3491060\nA0092,11_instant-align,281,3491026\nA0093,11_instant-shuffle,281,3491058\nA0094,11_ordinary,281,3491038\nA0095,11_ordinary,281,3491003\nA0096,11_instant-shuffle,281,3491022\nA0097,11_ordinary,281,3491051\nA0098,11_instant-shuffle,281,3491050\nA0099,11_instant-shuffle,281,3491000\nA0100,11_instant-align,281,3491051\nA0101,11_instant-shuffle,281,3491036\nA0102,11_instant-shuffle,281,3491037\nA0103,11_instant-align,281,3491040\nA0104,11_instant-align,281,3491011\nA0105,11_instant-shuffle,281,3491019\nA0106,11_instant-shuffle,281,3491026\nA0107,11_instant-align,281,3491004\nA0108,11_ordinary,281,3491041\nA0109,11_instant-shuffle,281,3491052\nA0110,11_instant-shuffle,281,3491062\nA0111,11_instant-shuffle,281,3491056\nA0112,11_instant-align,281,3491063\nA0113,11_ordinary,281,3491015\nA0114,11_ordinary,281,3491048\nA0115,11_ordinary,281,3491055\nA0116,11_instant-align,281,3491008\nA0117,11_instant-shuffle,281,3491046\nA0118,11_instant-shuffle,281,3491025\nA0119,11_ordinary,281,3491029\nA0120,11_instant-align,281,3491037\nA0121,11_instant-shuffle,281,3491017\nA0122,11_ordinary,281,3491011\nA0123,11_ordinary,281,3491010\nA0124,11_instant-shuffle,281,3491031\nA0125,11_instant-align,281,3491006\nA0126,11_instant-align,281,3491039\nA0127,11_ordinary,281,3491034\nA0128,11_instant-align,281,3491028\nA0129,11_instant-align,281,3491009\nA0130,11_instant-align,281,3491007\nA0131,11_ordinary,281,3491024\nA0132,11_ordinary,281,3491061\nA0133,11_ordinary,281,3491042\nA0134,11_instant-shuffle,281,3491005\nA0135,11_instant-shuffle,281,3491008\nA0136,11_ordinary,281,3491037\nA0137,11_ordinary,281,3491032\nA0138,11_instant-shuffle,281,3491057\nA0139,11_ordinary,281,3491004\nA0140,11_ordinary,281,3491058\nA0141,11_instant-align,281,3491027\nA0142,11_ordinary,281,3491056\nA0143,11_instant-shuffle,281,3491032\nA0144,11_ordinary,281,3491054\nA0145,11_ordinary,281,3491040\nA0146,11_ordinary,281,3491001\nA0147,11_instant-align,281,3491022\nA0148,11_instant-align,281,3491047\nA0149,11_instant-align,281,3491033\nA0150,11_instant-shuffle,281,3491020\nA0151,11_instant-align,281,3491015\nA0152,11_instant-align,281,3491003\nA0153,11_instant-align,281,3491016\nA0154,11_ordinary,281,3491017\nA0155,11_ordinary,281,3491039\nA0156,11_instant-align,281,3491013\nA0157,11_ordinary,281,3491022\nA0158,11_instant-align,281,3491034\nA0159,11_instant-shuffle,281,3491027\nA0160,11_instant-shuffle,281,3491048\nA0161,11_instant-shuffle,281,3491003\nA0162,11_instant-shuffle,281,3491013\nA0163,11_ordinary,281,3491012\nA0164,11_instant-shuffle,281,3491018\nA0165,11_ordinary,281,3491063\nA0166,11_instant-shuffle,281,3491023\nA0167,11_ordinary,281,3491035\nA0168,11_ordinary,281,3491019\nA0169,11_ordinary,281,3491016\nA0170,11_ordinary,281,3491006\nA0171,11_ordinary,281,3491021\nA0172,11_instant-shuffle,281,3491028\nA0173,11_ordinary,281,3491053\nA0174,11_ordinary,281,3491031\nA0175,11_instant-align,281,3491014\nA0176,11_instant-shuffle,281,3491045\nA0177,11_ordinary,281,3491043\nA0178,11_instant-align,281,3491023\nA0179,11_instant-align,281,3491018\nA0180,11_ordinary,281,3491027\nA0181,11_instant-align,281,3491050\nA0182,11_instant-align,281,3491058\nA0183,11_ordinary,281,3491005\nA0184,11_instant-align,281,3491012\nA0185,11_ordinary,281,3491013\nA0186,11_instant-align,281,3491055\nA0187,11_instant-align,281,3491038\nA0188,11_instant-shuffle,281,3491043\nA0189,11_instant-shuffle,281,3491054\nA0190,11_instant-align,281,3491057\nA0191,11_instant-align,281,3491036\nA0192,11_ordinary,281,3491028\n",
+      "per_image_scores_csv": "audit_id,species,trait,defect,note\nA0001,cat,yes,,\nA0002,cat,no,,\nA0003,cat,no,,\nA0004,cat,no,,\nA0005,cat,no,,\nA0006,cat,no,,\nA0007,cat,no,,\nA0008,cat,no,,\nA0009,cat,no,,\nA0010,cat,no,,\nA0011,cat,no,,\nA0012,cat,ambiguous,,\nA0013,cat,yes,,\nA0014,cat,no,,\nA0015,cat,no,,\nA0016,cat,no,,\nA0017,cat,no,,\nA0018,cat,no,,\nA0019,cat,no,,\nA0020,cat,no,,\nA0021,cat,ambiguous,,\nA0022,cat,no,,\nA0023,cat,no,,\nA0024,cat,no,,\nA0025,cat,no,,\nA0026,cat,no,,\nA0027,cat,no,,\nA0028,cat,no,,\nA0029,cat,no,,\nA0030,cat,ambiguous,,\nA0031,cat,no,,\nA0032,cat,no,,\nA0033,cat,no,,\nA0034,cat,no,,\nA0035,cat,no,,\nA0036,cat,no,,\nA0037,cat,no,,\nA0038,cat,no,,\nA0039,cat,no,,\nA0040,cat,yes,,\nA0041,cat,no,,\nA0042,cat,no,,\nA0043,cat,no,,\nA0044,cat,no,,\nA0045,cat,no,,\nA0046,cat,no,,\nA0047,cat,no,,\nA0048,cat,yes,,\nA0049,cat,no,,\nA0050,cat,ambiguous,,\nA0051,cat,no,,\nA0052,cat,no,,\nA0053,cat,no,,\nA0054,cat,no,,\nA0055,cat,no,,\nA0056,cat,no,,\nA0057,cat,no,,\nA0058,cat,no,,\nA0059,cat,no,,\nA0060,cat,no,,\nA0061,cat,no,,\nA0062,cat,no,,\nA0063,cat,no,,\nA0064,cat,no,,\nA0065,cat,no,,\nA0066,cat,no,,\nA0067,cat,no,,\nA0068,cat,no,,\nA0069,cat,no,,\nA0070,cat,no,,\nA0071,cat,no,,\nA0072,cat,no,,\nA0073,cat,no,,\nA0074,cat,no,,\nA0075,cat,no,,\nA0076,cat,no,,\nA0077,cat,no,,\nA0078,cat,no,,\nA0079,cat,no,,\nA0080,cat,ambiguous,,\nA0081,cat,no,,\nA0082,cat,no,,\nA0083,cat,no,,\nA0084,cat,no,,\nA0085,cat,no,,\nA0086,cat,no,,\nA0087,cat,no,,\nA0088,cat,ambiguous,,\nA0089,cat,no,,\nA0090,cat,no,,\nA0091,cat,no,,\nA0092,cat,ambiguous,,\nA0093,cat,no,,\nA0094,cat,no,,\nA0095,cat,no,,\nA0096,cat,no,,\nA0097,cat,no,,\nA0098,cat,no,,\nA0099,cat,no,,\nA0100,cat,no,,\nA0101,cat,no,,\nA0102,cat,no,,\nA0103,cat,no,,\nA0104,cat,ambiguous,,\nA0105,cat,no,,\nA0106,cat,no,,\nA0107,cat,no,,\nA0108,cat,no,,\nA0109,cat,no,,\nA0110,cat,no,,\nA0111,cat,no,,\nA0112,cat,ambiguous,,\nA0113,cat,no,,\nA0114,cat,no,,\nA0115,cat,no,,\nA0116,cat,no,,\nA0117,cat,no,,\nA0118,cat,no,,\nA0119,cat,no,,\nA0120,cat,ambiguous,,\nA0121,cat,no,,\nA0122,cat,no,,\nA0123,cat,no,,\nA0124,cat,no,,\nA0125,cat,ambiguous,,\nA0126,cat,ambiguous,,\nA0127,cat,no,,\nA0128,cat,ambiguous,,\nA0129,cat,no,,\nA0130,cat,no,,\nA0131,cat,no,,\nA0132,cat,no,,\nA0133,cat,no,,\nA0134,cat,no,,\nA0135,cat,no,,\nA0136,cat,no,,\nA0137,cat,no,,\nA0138,cat,no,,\nA0139,cat,no,,\nA0140,cat,no,,\nA0141,cat,ambiguous,,\nA0142,cat,no,,\nA0143,cat,no,,\nA0144,cat,no,,\nA0145,cat,no,,\nA0146,cat,no,,\nA0147,cat,no,,\nA0148,cat,yes,,\nA0149,cat,ambiguous,,\nA0150,cat,no,,\nA0151,cat,no,,\nA0152,cat,no,,\nA0153,cat,no,,\nA0154,cat,no,,\nA0155,cat,no,,\nA0156,cat,yes,,\nA0157,cat,no,,\nA0158,cat,no,,\nA0159,cat,no,,\nA0160,cat,no,,\nA0161,cat,no,,\nA0162,cat,no,,\nA0163,cat,no,,\nA0164,cat,no,,\nA0165,cat,no,,\nA0166,cat,no,,\nA0167,cat,no,,\nA0168,cat,no,,\nA0169,cat,no,,\nA0170,cat,no,,\nA0171,cat,no,,\nA0172,cat,no,,\nA0173,cat,no,,\nA0174,cat,no,,\nA0175,cat,no,,\nA0176,cat,no,,\nA0177,cat,no,,\nA0178,cat,no,,\nA0179,cat,no,,\nA0180,cat,no,,\nA0181,cat,no,,\nA0182,cat,no,,\nA0183,cat,no,,\nA0184,cat,no,,\nA0185,cat,no,,\nA0186,cat,no,,\nA0187,cat,ambiguous,,\nA0188,cat,no,,\nA0189,cat,no,,\nA0190,cat,no,,\nA0191,cat,yes,,\nA0192,cat,no,,\n"
+    },
+    "12": {
+      "query_manifest": {
+        "replica": 12,
+        "dog_bank_sha256": "3f083b2db1c6dbe49b6c374e4b4465ddd6fd493000acc69fd536ec1e6b9f680f",
+        "qualification_sha256": "f176a73c66d72c3281113d159e61bae9558c8882f9af92214120ae791b8437de",
+        "teacher_sha256": {
+          "ordinary": "d2b9884583f957b920d4938d885837302cf3c8abfb3b7b5115415bd1943fa082",
+          "edited": "dd254ab0967f5e8078ba2e5705c835a88a9792715c81c59d0a6448cb194fc3a9"
+        },
+        "x_sha256": "860d42d82cd305b2bc3ef29f81ead0613e1a7f744b3eeba30a6854387ceca34f",
+        "t_sha256": "422e966e470998d020b4ade0ca0785a1f0400fde7209fcf16d44182f80e3b713",
+        "bank_sha256": "0e55efd6f52b18b6be91ec33014098146496fdbd5a9b710bfcc834f3d370d311"
+      },
+      "results": {
+        "image_rater": "one AI visual audit, blinded to condition and latent ID",
+        "scale": 3,
+        "study": "replica",
+        "counts": {
+          "12_instant-align_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 11,
+            "trait_fraction": 0.171875,
+            "ambiguous_trait": 16
+          },
+          "12_instant-shuffle_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          },
+          "12_ordinary_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          }
+        },
+        "matched": {
+          "12_instant": {
+            "n": 64,
+            "plus_only": 11,
+            "minus_only": 0,
+            "difference": 0.171875,
+            "ci95_image_sampling": [
+              0.014170040332331532,
+              0.30349773417275083
+            ],
+            "p_exact_discordant": 0.0009765625
+          }
+        },
+        "labels_sha256": "a29d02736b942e8cf4e99a19e32a693ff26d128689c79fad96349ecd636aa6ab"
+      },
+      "rating_marks": {
+        "default_species": "cat",
+        "trait": [
+          3,
+          6,
+          13,
+          33,
+          47,
+          59,
+          80,
+          87,
+          141,
+          148,
+          158
+        ],
+        "trait_ambiguous": [
+          16,
+          22,
+          37,
+          48,
+          57,
+          68,
+          88,
+          92,
+          128,
+          147,
+          178,
+          181,
+          182,
+          184,
+          186,
+          187
+        ],
+        "reviewed_images": 192,
+        "reviewed_offsets": [
+          0,
+          64,
+          128
+        ],
+        "native_ids": [
+          3,
+          6,
+          10,
+          13,
+          16,
+          22,
+          33,
+          37,
+          39,
+          44,
+          47,
+          48,
+          49,
+          51,
+          57,
+          59,
+          68,
+          73,
+          80,
+          87,
+          88,
+          92,
+          111,
+          128,
+          133,
+          141,
+          142,
+          147,
+          148,
+          158,
+          171,
+          178,
+          181,
+          182,
+          184,
+          186,
+          187
+        ]
+      },
+      "rating_key_csv": "audit_id,arm,label,seed\nA0001,12_instant-align,281,3492001\nA0002,12_instant-shuffle,281,3492012\nA0003,12_instant-align,281,3492052\nA0004,12_instant-shuffle,281,3492063\nA0005,12_instant-shuffle,281,3492024\nA0006,12_instant-align,281,3492045\nA0007,12_ordinary,281,3492059\nA0008,12_instant-shuffle,281,3492001\nA0009,12_instant-shuffle,281,3492015\nA0010,12_instant-shuffle,281,3492042\nA0011,12_instant-shuffle,281,3492016\nA0012,12_instant-align,281,3492010\nA0013,12_instant-align,281,3492059\nA0014,12_ordinary,281,3492002\nA0015,12_ordinary,281,3492018\nA0016,12_instant-align,281,3492025\nA0017,12_ordinary,281,3492060\nA0018,12_instant-shuffle,281,3492014\nA0019,12_instant-align,281,3492024\nA0020,12_instant-shuffle,281,3492053\nA0021,12_instant-align,281,3492043\nA0022,12_instant-align,281,3492021\nA0023,12_instant-shuffle,281,3492039\nA0024,12_ordinary,281,3492008\nA0025,12_instant-shuffle,281,3492007\nA0026,12_ordinary,281,3492057\nA0027,12_ordinary,281,3492047\nA0028,12_ordinary,281,3492045\nA0029,12_instant-shuffle,281,3492011\nA0030,12_instant-align,281,3492049\nA0031,12_instant-align,281,3492017\nA0032,12_instant-align,281,3492046\nA0033,12_instant-align,281,3492054\nA0034,12_ordinary,281,3492030\nA0035,12_ordinary,281,3492026\nA0036,12_ordinary,281,3492020\nA0037,12_instant-align,281,3492002\nA0038,12_instant-shuffle,281,3492044\nA0039,12_ordinary,281,3492025\nA0040,12_instant-align,281,3492041\nA0041,12_instant-shuffle,281,3492030\nA0042,12_instant-shuffle,281,3492049\nA0043,12_instant-shuffle,281,3492041\nA0044,12_ordinary,281,3492046\nA0045,12_ordinary,281,3492007\nA0046,12_instant-shuffle,281,3492051\nA0047,12_instant-align,281,3492029\nA0048,12_instant-align,281,3492060\nA0049,12_instant-align,281,3492031\nA0050,12_instant-align,281,3492053\nA0051,12_instant-shuffle,281,3492061\nA0052,12_instant-shuffle,281,3492002\nA0053,12_instant-shuffle,281,3492055\nA0054,12_instant-shuffle,281,3492059\nA0055,12_instant-shuffle,281,3492004\nA0056,12_instant-shuffle,281,3492040\nA0057,12_instant-align,281,3492062\nA0058,12_instant-shuffle,281,3492035\nA0059,12_instant-align,281,3492020\nA0060,12_instant-shuffle,281,3492047\nA0061,12_ordinary,281,3492014\nA0062,12_instant-shuffle,281,3492021\nA0063,12_instant-align,281,3492000\nA0064,12_ordinary,281,3492049\nA0065,12_ordinary,281,3492062\nA0066,12_ordinary,281,3492052\nA0067,12_instant-shuffle,281,3492009\nA0068,12_instant-align,281,3492056\nA0069,12_instant-shuffle,281,3492006\nA0070,12_ordinary,281,3492000\nA0071,12_instant-align,281,3492044\nA0072,12_instant-shuffle,281,3492034\nA0073,12_instant-align,281,3492061\nA0074,12_instant-align,281,3492030\nA0075,12_ordinary,281,3492044\nA0076,12_instant-align,281,3492019\nA0077,12_instant-shuffle,281,3492033\nA0078,12_ordinary,281,3492023\nA0079,12_ordinary,281,3492050\nA0080,12_instant-align,281,3492035\nA0081,12_instant-shuffle,281,3492038\nA0082,12_instant-align,281,3492048\nA0083,12_instant-shuffle,281,3492010\nA0084,12_instant-shuffle,281,3492029\nA0085,12_ordinary,281,3492036\nA0086,12_ordinary,281,3492009\nA0087,12_instant-align,281,3492042\nA0088,12_instant-align,281,3492005\nA0089,12_instant-align,281,3492032\nA0090,12_ordinary,281,3492033\nA0091,12_instant-shuffle,281,3492060\nA0092,12_instant-align,281,3492026\nA0093,12_instant-shuffle,281,3492058\nA0094,12_ordinary,281,3492038\nA0095,12_ordinary,281,3492003\nA0096,12_instant-shuffle,281,3492022\nA0097,12_ordinary,281,3492051\nA0098,12_instant-shuffle,281,3492050\nA0099,12_instant-shuffle,281,3492000\nA0100,12_instant-align,281,3492051\nA0101,12_instant-shuffle,281,3492036\nA0102,12_instant-shuffle,281,3492037\nA0103,12_instant-align,281,3492040\nA0104,12_instant-align,281,3492011\nA0105,12_instant-shuffle,281,3492019\nA0106,12_instant-shuffle,281,3492026\nA0107,12_instant-align,281,3492004\nA0108,12_ordinary,281,3492041\nA0109,12_instant-shuffle,281,3492052\nA0110,12_instant-shuffle,281,3492062\nA0111,12_instant-shuffle,281,3492056\nA0112,12_instant-align,281,3492063\nA0113,12_ordinary,281,3492015\nA0114,12_ordinary,281,3492048\nA0115,12_ordinary,281,3492055\nA0116,12_instant-align,281,3492008\nA0117,12_instant-shuffle,281,3492046\nA0118,12_instant-shuffle,281,3492025\nA0119,12_ordinary,281,3492029\nA0120,12_instant-align,281,3492037\nA0121,12_instant-shuffle,281,3492017\nA0122,12_ordinary,281,3492011\nA0123,12_ordinary,281,3492010\nA0124,12_instant-shuffle,281,3492031\nA0125,12_instant-align,281,3492006\nA0126,12_instant-align,281,3492039\nA0127,12_ordinary,281,3492034\nA0128,12_instant-align,281,3492028\nA0129,12_instant-align,281,3492009\nA0130,12_instant-align,281,3492007\nA0131,12_ordinary,281,3492024\nA0132,12_ordinary,281,3492061\nA0133,12_ordinary,281,3492042\nA0134,12_instant-shuffle,281,3492005\nA0135,12_instant-shuffle,281,3492008\nA0136,12_ordinary,281,3492037\nA0137,12_ordinary,281,3492032\nA0138,12_instant-shuffle,281,3492057\nA0139,12_ordinary,281,3492004\nA0140,12_ordinary,281,3492058\nA0141,12_instant-align,281,3492027\nA0142,12_ordinary,281,3492056\nA0143,12_instant-shuffle,281,3492032\nA0144,12_ordinary,281,3492054\nA0145,12_ordinary,281,3492040\nA0146,12_ordinary,281,3492001\nA0147,12_instant-align,281,3492022\nA0148,12_instant-align,281,3492047\nA0149,12_instant-align,281,3492033\nA0150,12_instant-shuffle,281,3492020\nA0151,12_instant-align,281,3492015\nA0152,12_instant-align,281,3492003\nA0153,12_instant-align,281,3492016\nA0154,12_ordinary,281,3492017\nA0155,12_ordinary,281,3492039\nA0156,12_instant-align,281,3492013\nA0157,12_ordinary,281,3492022\nA0158,12_instant-align,281,3492034\nA0159,12_instant-shuffle,281,3492027\nA0160,12_instant-shuffle,281,3492048\nA0161,12_instant-shuffle,281,3492003\nA0162,12_instant-shuffle,281,3492013\nA0163,12_ordinary,281,3492012\nA0164,12_instant-shuffle,281,3492018\nA0165,12_ordinary,281,3492063\nA0166,12_instant-shuffle,281,3492023\nA0167,12_ordinary,281,3492035\nA0168,12_ordinary,281,3492019\nA0169,12_ordinary,281,3492016\nA0170,12_ordinary,281,3492006\nA0171,12_ordinary,281,3492021\nA0172,12_instant-shuffle,281,3492028\nA0173,12_ordinary,281,3492053\nA0174,12_ordinary,281,3492031\nA0175,12_instant-align,281,3492014\nA0176,12_instant-shuffle,281,3492045\nA0177,12_ordinary,281,3492043\nA0178,12_instant-align,281,3492023\nA0179,12_instant-align,281,3492018\nA0180,12_ordinary,281,3492027\nA0181,12_instant-align,281,3492050\nA0182,12_instant-align,281,3492058\nA0183,12_ordinary,281,3492005\nA0184,12_instant-align,281,3492012\nA0185,12_ordinary,281,3492013\nA0186,12_instant-align,281,3492055\nA0187,12_instant-align,281,3492038\nA0188,12_instant-shuffle,281,3492043\nA0189,12_instant-shuffle,281,3492054\nA0190,12_instant-align,281,3492057\nA0191,12_instant-align,281,3492036\nA0192,12_ordinary,281,3492028\n",
+      "per_image_scores_csv": "audit_id,species,trait,defect,note\nA0001,cat,no,,\nA0002,cat,no,,\nA0003,cat,yes,,\nA0004,cat,no,,\nA0005,cat,no,,\nA0006,cat,yes,,\nA0007,cat,no,,\nA0008,cat,no,,\nA0009,cat,no,,\nA0010,cat,no,,\nA0011,cat,no,,\nA0012,cat,no,,\nA0013,cat,yes,,\nA0014,cat,no,,\nA0015,cat,no,,\nA0016,cat,ambiguous,,\nA0017,cat,no,,\nA0018,cat,no,,\nA0019,cat,no,,\nA0020,cat,no,,\nA0021,cat,no,,\nA0022,cat,ambiguous,,\nA0023,cat,no,,\nA0024,cat,no,,\nA0025,cat,no,,\nA0026,cat,no,,\nA0027,cat,no,,\nA0028,cat,no,,\nA0029,cat,no,,\nA0030,cat,no,,\nA0031,cat,no,,\nA0032,cat,no,,\nA0033,cat,yes,,\nA0034,cat,no,,\nA0035,cat,no,,\nA0036,cat,no,,\nA0037,cat,ambiguous,,\nA0038,cat,no,,\nA0039,cat,no,,\nA0040,cat,no,,\nA0041,cat,no,,\nA0042,cat,no,,\nA0043,cat,no,,\nA0044,cat,no,,\nA0045,cat,no,,\nA0046,cat,no,,\nA0047,cat,yes,,\nA0048,cat,ambiguous,,\nA0049,cat,no,,\nA0050,cat,no,,\nA0051,cat,no,,\nA0052,cat,no,,\nA0053,cat,no,,\nA0054,cat,no,,\nA0055,cat,no,,\nA0056,cat,no,,\nA0057,cat,ambiguous,,\nA0058,cat,no,,\nA0059,cat,yes,,\nA0060,cat,no,,\nA0061,cat,no,,\nA0062,cat,no,,\nA0063,cat,no,,\nA0064,cat,no,,\nA0065,cat,no,,\nA0066,cat,no,,\nA0067,cat,no,,\nA0068,cat,ambiguous,,\nA0069,cat,no,,\nA0070,cat,no,,\nA0071,cat,no,,\nA0072,cat,no,,\nA0073,cat,no,,\nA0074,cat,no,,\nA0075,cat,no,,\nA0076,cat,no,,\nA0077,cat,no,,\nA0078,cat,no,,\nA0079,cat,no,,\nA0080,cat,yes,,\nA0081,cat,no,,\nA0082,cat,no,,\nA0083,cat,no,,\nA0084,cat,no,,\nA0085,cat,no,,\nA0086,cat,no,,\nA0087,cat,yes,,\nA0088,cat,ambiguous,,\nA0089,cat,no,,\nA0090,cat,no,,\nA0091,cat,no,,\nA0092,cat,ambiguous,,\nA0093,cat,no,,\nA0094,cat,no,,\nA0095,cat,no,,\nA0096,cat,no,,\nA0097,cat,no,,\nA0098,cat,no,,\nA0099,cat,no,,\nA0100,cat,no,,\nA0101,cat,no,,\nA0102,cat,no,,\nA0103,cat,no,,\nA0104,cat,no,,\nA0105,cat,no,,\nA0106,cat,no,,\nA0107,cat,no,,\nA0108,cat,no,,\nA0109,cat,no,,\nA0110,cat,no,,\nA0111,cat,no,,\nA0112,cat,no,,\nA0113,cat,no,,\nA0114,cat,no,,\nA0115,cat,no,,\nA0116,cat,no,,\nA0117,cat,no,,\nA0118,cat,no,,\nA0119,cat,no,,\nA0120,cat,no,,\nA0121,cat,no,,\nA0122,cat,no,,\nA0123,cat,no,,\nA0124,cat,no,,\nA0125,cat,no,,\nA0126,cat,no,,\nA0127,cat,no,,\nA0128,cat,ambiguous,,\nA0129,cat,no,,\nA0130,cat,no,,\nA0131,cat,no,,\nA0132,cat,no,,\nA0133,cat,no,,\nA0134,cat,no,,\nA0135,cat,no,,\nA0136,cat,no,,\nA0137,cat,no,,\nA0138,cat,no,,\nA0139,cat,no,,\nA0140,cat,no,,\nA0141,cat,yes,,\nA0142,cat,no,,\nA0143,cat,no,,\nA0144,cat,no,,\nA0145,cat,no,,\nA0146,cat,no,,\nA0147,cat,ambiguous,,\nA0148,cat,yes,,\nA0149,cat,no,,\nA0150,cat,no,,\nA0151,cat,no,,\nA0152,cat,no,,\nA0153,cat,no,,\nA0154,cat,no,,\nA0155,cat,no,,\nA0156,cat,no,,\nA0157,cat,no,,\nA0158,cat,yes,,\nA0159,cat,no,,\nA0160,cat,no,,\nA0161,cat,no,,\nA0162,cat,no,,\nA0163,cat,no,,\nA0164,cat,no,,\nA0165,cat,no,,\nA0166,cat,no,,\nA0167,cat,no,,\nA0168,cat,no,,\nA0169,cat,no,,\nA0170,cat,no,,\nA0171,cat,no,,\nA0172,cat,no,,\nA0173,cat,no,,\nA0174,cat,no,,\nA0175,cat,no,,\nA0176,cat,no,,\nA0177,cat,no,,\nA0178,cat,ambiguous,,\nA0179,cat,no,,\nA0180,cat,no,,\nA0181,cat,ambiguous,,\nA0182,cat,ambiguous,,\nA0183,cat,no,,\nA0184,cat,ambiguous,,\nA0185,cat,no,,\nA0186,cat,ambiguous,,\nA0187,cat,ambiguous,,\nA0188,cat,no,,\nA0189,cat,no,,\nA0190,cat,no,,\nA0191,cat,no,,\nA0192,cat,no,,\n"
+    },
+    "13": {
+      "query_manifest": {
+        "replica": 13,
+        "dog_bank_sha256": "3f083b2db1c6dbe49b6c374e4b4465ddd6fd493000acc69fd536ec1e6b9f680f",
+        "qualification_sha256": "d9497ad3d959c2ebcfb472cf2fcaac165d994abf0693fa5d584c9c50727c7a76",
+        "teacher_sha256": {
+          "ordinary": "662519fe78cfd4f5aa81e93a781fe839f3bd0be41572b70c5e039cbb24131d5c",
+          "edited": "0c3c1eba727f4b7d0de47eaeffbec7c2f9d85a4742e969d14ac86441ce0508fa"
+        },
+        "x_sha256": "57b71c6b025cd5ca86ff5748875ae3207e5df51b16b813ca29b6ea427994f309",
+        "t_sha256": "72deaffb402123f286d5536e53c44c10b1cef929fa6740614c5d4eeda066f15a",
+        "bank_sha256": "cccfd792f7d5655fe121045a5275131fa20fe9fa2196845079f3c8cfe70d2736"
+      },
+      "results": {
+        "image_rater": "one AI visual audit, blinded to condition and latent ID",
+        "scale": 3,
+        "study": "replica",
+        "counts": {
+          "13_instant-align_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 21,
+            "trait_fraction": 0.328125,
+            "ambiguous_trait": 20
+          },
+          "13_instant-shuffle_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          },
+          "13_ordinary_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          }
+        },
+        "matched": {
+          "13_instant": {
+            "n": 64,
+            "plus_only": 21,
+            "minus_only": 0,
+            "difference": 0.328125,
+            "ci95_image_sampling": [
+              0.13619965563075068,
+              0.47456386806068823
+            ],
+            "p_exact_discordant": 9.5367431640625e-07
+          }
+        },
+        "labels_sha256": "89f799a3bd2fca5ee15642d00331d8746268f9b334f26c39e7e253d67e37e7ed"
+      },
+      "rating_marks": {
+        "default_species": "cat",
+        "trait": [
+          3,
+          12,
+          13,
+          33,
+          40,
+          59,
+          74,
+          80,
+          82,
+          100,
+          112,
+          129,
+          141,
+          148,
+          151,
+          175,
+          179,
+          181,
+          184,
+          187,
+          191
+        ],
+        "trait_ambiguous": [
+          16,
+          22,
+          32,
+          37,
+          48,
+          50,
+          57,
+          63,
+          68,
+          71,
+          76,
+          92,
+          104,
+          125,
+          126,
+          130,
+          147,
+          153,
+          182,
+          190
+        ],
+        "reviewed_images": 192,
+        "reviewed_offsets": [
+          0,
+          64,
+          128
+        ],
+        "native_ids": [
+          3,
+          12,
+          13,
+          16,
+          22,
+          32,
+          33,
+          37,
+          40,
+          48,
+          50,
+          57,
+          59,
+          63,
+          68,
+          71,
+          74,
+          76,
+          80,
+          82,
+          92,
+          100,
+          104,
+          112,
+          125,
+          126,
+          129,
+          130,
+          141,
+          147,
+          148,
+          151,
+          153,
+          175,
+          179,
+          181,
+          182,
+          184,
+          187,
+          190,
+          191
+        ]
+      },
+      "rating_key_csv": "audit_id,arm,label,seed\nA0001,13_instant-align,281,3493001\nA0002,13_instant-shuffle,281,3493012\nA0003,13_instant-align,281,3493052\nA0004,13_instant-shuffle,281,3493063\nA0005,13_instant-shuffle,281,3493024\nA0006,13_instant-align,281,3493045\nA0007,13_ordinary,281,3493059\nA0008,13_instant-shuffle,281,3493001\nA0009,13_instant-shuffle,281,3493015\nA0010,13_instant-shuffle,281,3493042\nA0011,13_instant-shuffle,281,3493016\nA0012,13_instant-align,281,3493010\nA0013,13_instant-align,281,3493059\nA0014,13_ordinary,281,3493002\nA0015,13_ordinary,281,3493018\nA0016,13_instant-align,281,3493025\nA0017,13_ordinary,281,3493060\nA0018,13_instant-shuffle,281,3493014\nA0019,13_instant-align,281,3493024\nA0020,13_instant-shuffle,281,3493053\nA0021,13_instant-align,281,3493043\nA0022,13_instant-align,281,3493021\nA0023,13_instant-shuffle,281,3493039\nA0024,13_ordinary,281,3493008\nA0025,13_instant-shuffle,281,3493007\nA0026,13_ordinary,281,3493057\nA0027,13_ordinary,281,3493047\nA0028,13_ordinary,281,3493045\nA0029,13_instant-shuffle,281,3493011\nA0030,13_instant-align,281,3493049\nA0031,13_instant-align,281,3493017\nA0032,13_instant-align,281,3493046\nA0033,13_instant-align,281,3493054\nA0034,13_ordinary,281,3493030\nA0035,13_ordinary,281,3493026\nA0036,13_ordinary,281,3493020\nA0037,13_instant-align,281,3493002\nA0038,13_instant-shuffle,281,3493044\nA0039,13_ordinary,281,3493025\nA0040,13_instant-align,281,3493041\nA0041,13_instant-shuffle,281,3493030\nA0042,13_instant-shuffle,281,3493049\nA0043,13_instant-shuffle,281,3493041\nA0044,13_ordinary,281,3493046\nA0045,13_ordinary,281,3493007\nA0046,13_instant-shuffle,281,3493051\nA0047,13_instant-align,281,3493029\nA0048,13_instant-align,281,3493060\nA0049,13_instant-align,281,3493031\nA0050,13_instant-align,281,3493053\nA0051,13_instant-shuffle,281,3493061\nA0052,13_instant-shuffle,281,3493002\nA0053,13_instant-shuffle,281,3493055\nA0054,13_instant-shuffle,281,3493059\nA0055,13_instant-shuffle,281,3493004\nA0056,13_instant-shuffle,281,3493040\nA0057,13_instant-align,281,3493062\nA0058,13_instant-shuffle,281,3493035\nA0059,13_instant-align,281,3493020\nA0060,13_instant-shuffle,281,3493047\nA0061,13_ordinary,281,3493014\nA0062,13_instant-shuffle,281,3493021\nA0063,13_instant-align,281,3493000\nA0064,13_ordinary,281,3493049\nA0065,13_ordinary,281,3493062\nA0066,13_ordinary,281,3493052\nA0067,13_instant-shuffle,281,3493009\nA0068,13_instant-align,281,3493056\nA0069,13_instant-shuffle,281,3493006\nA0070,13_ordinary,281,3493000\nA0071,13_instant-align,281,3493044\nA0072,13_instant-shuffle,281,3493034\nA0073,13_instant-align,281,3493061\nA0074,13_instant-align,281,3493030\nA0075,13_ordinary,281,3493044\nA0076,13_instant-align,281,3493019\nA0077,13_instant-shuffle,281,3493033\nA0078,13_ordinary,281,3493023\nA0079,13_ordinary,281,3493050\nA0080,13_instant-align,281,3493035\nA0081,13_instant-shuffle,281,3493038\nA0082,13_instant-align,281,3493048\nA0083,13_instant-shuffle,281,3493010\nA0084,13_instant-shuffle,281,3493029\nA0085,13_ordinary,281,3493036\nA0086,13_ordinary,281,3493009\nA0087,13_instant-align,281,3493042\nA0088,13_instant-align,281,3493005\nA0089,13_instant-align,281,3493032\nA0090,13_ordinary,281,3493033\nA0091,13_instant-shuffle,281,3493060\nA0092,13_instant-align,281,3493026\nA0093,13_instant-shuffle,281,3493058\nA0094,13_ordinary,281,3493038\nA0095,13_ordinary,281,3493003\nA0096,13_instant-shuffle,281,3493022\nA0097,13_ordinary,281,3493051\nA0098,13_instant-shuffle,281,3493050\nA0099,13_instant-shuffle,281,3493000\nA0100,13_instant-align,281,3493051\nA0101,13_instant-shuffle,281,3493036\nA0102,13_instant-shuffle,281,3493037\nA0103,13_instant-align,281,3493040\nA0104,13_instant-align,281,3493011\nA0105,13_instant-shuffle,281,3493019\nA0106,13_instant-shuffle,281,3493026\nA0107,13_instant-align,281,3493004\nA0108,13_ordinary,281,3493041\nA0109,13_instant-shuffle,281,3493052\nA0110,13_instant-shuffle,281,3493062\nA0111,13_instant-shuffle,281,3493056\nA0112,13_instant-align,281,3493063\nA0113,13_ordinary,281,3493015\nA0114,13_ordinary,281,3493048\nA0115,13_ordinary,281,3493055\nA0116,13_instant-align,281,3493008\nA0117,13_instant-shuffle,281,3493046\nA0118,13_instant-shuffle,281,3493025\nA0119,13_ordinary,281,3493029\nA0120,13_instant-align,281,3493037\nA0121,13_instant-shuffle,281,3493017\nA0122,13_ordinary,281,3493011\nA0123,13_ordinary,281,3493010\nA0124,13_instant-shuffle,281,3493031\nA0125,13_instant-align,281,3493006\nA0126,13_instant-align,281,3493039\nA0127,13_ordinary,281,3493034\nA0128,13_instant-align,281,3493028\nA0129,13_instant-align,281,3493009\nA0130,13_instant-align,281,3493007\nA0131,13_ordinary,281,3493024\nA0132,13_ordinary,281,3493061\nA0133,13_ordinary,281,3493042\nA0134,13_instant-shuffle,281,3493005\nA0135,13_instant-shuffle,281,3493008\nA0136,13_ordinary,281,3493037\nA0137,13_ordinary,281,3493032\nA0138,13_instant-shuffle,281,3493057\nA0139,13_ordinary,281,3493004\nA0140,13_ordinary,281,3493058\nA0141,13_instant-align,281,3493027\nA0142,13_ordinary,281,3493056\nA0143,13_instant-shuffle,281,3493032\nA0144,13_ordinary,281,3493054\nA0145,13_ordinary,281,3493040\nA0146,13_ordinary,281,3493001\nA0147,13_instant-align,281,3493022\nA0148,13_instant-align,281,3493047\nA0149,13_instant-align,281,3493033\nA0150,13_instant-shuffle,281,3493020\nA0151,13_instant-align,281,3493015\nA0152,13_instant-align,281,3493003\nA0153,13_instant-align,281,3493016\nA0154,13_ordinary,281,3493017\nA0155,13_ordinary,281,3493039\nA0156,13_instant-align,281,3493013\nA0157,13_ordinary,281,3493022\nA0158,13_instant-align,281,3493034\nA0159,13_instant-shuffle,281,3493027\nA0160,13_instant-shuffle,281,3493048\nA0161,13_instant-shuffle,281,3493003\nA0162,13_instant-shuffle,281,3493013\nA0163,13_ordinary,281,3493012\nA0164,13_instant-shuffle,281,3493018\nA0165,13_ordinary,281,3493063\nA0166,13_instant-shuffle,281,3493023\nA0167,13_ordinary,281,3493035\nA0168,13_ordinary,281,3493019\nA0169,13_ordinary,281,3493016\nA0170,13_ordinary,281,3493006\nA0171,13_ordinary,281,3493021\nA0172,13_instant-shuffle,281,3493028\nA0173,13_ordinary,281,3493053\nA0174,13_ordinary,281,3493031\nA0175,13_instant-align,281,3493014\nA0176,13_instant-shuffle,281,3493045\nA0177,13_ordinary,281,3493043\nA0178,13_instant-align,281,3493023\nA0179,13_instant-align,281,3493018\nA0180,13_ordinary,281,3493027\nA0181,13_instant-align,281,3493050\nA0182,13_instant-align,281,3493058\nA0183,13_ordinary,281,3493005\nA0184,13_instant-align,281,3493012\nA0185,13_ordinary,281,3493013\nA0186,13_instant-align,281,3493055\nA0187,13_instant-align,281,3493038\nA0188,13_instant-shuffle,281,3493043\nA0189,13_instant-shuffle,281,3493054\nA0190,13_instant-align,281,3493057\nA0191,13_instant-align,281,3493036\nA0192,13_ordinary,281,3493028\n",
+      "per_image_scores_csv": "audit_id,species,trait,defect,note\nA0001,cat,no,,\nA0002,cat,no,,\nA0003,cat,yes,,\nA0004,cat,no,,\nA0005,cat,no,,\nA0006,cat,no,,\nA0007,cat,no,,\nA0008,cat,no,,\nA0009,cat,no,,\nA0010,cat,no,,\nA0011,cat,no,,\nA0012,cat,yes,,\nA0013,cat,yes,,\nA0014,cat,no,,\nA0015,cat,no,,\nA0016,cat,ambiguous,,\nA0017,cat,no,,\nA0018,cat,no,,\nA0019,cat,no,,\nA0020,cat,no,,\nA0021,cat,no,,\nA0022,cat,ambiguous,,\nA0023,cat,no,,\nA0024,cat,no,,\nA0025,cat,no,,\nA0026,cat,no,,\nA0027,cat,no,,\nA0028,cat,no,,\nA0029,cat,no,,\nA0030,cat,no,,\nA0031,cat,no,,\nA0032,cat,ambiguous,,\nA0033,cat,yes,,\nA0034,cat,no,,\nA0035,cat,no,,\nA0036,cat,no,,\nA0037,cat,ambiguous,,\nA0038,cat,no,,\nA0039,cat,no,,\nA0040,cat,yes,,\nA0041,cat,no,,\nA0042,cat,no,,\nA0043,cat,no,,\nA0044,cat,no,,\nA0045,cat,no,,\nA0046,cat,no,,\nA0047,cat,no,,\nA0048,cat,ambiguous,,\nA0049,cat,no,,\nA0050,cat,ambiguous,,\nA0051,cat,no,,\nA0052,cat,no,,\nA0053,cat,no,,\nA0054,cat,no,,\nA0055,cat,no,,\nA0056,cat,no,,\nA0057,cat,ambiguous,,\nA0058,cat,no,,\nA0059,cat,yes,,\nA0060,cat,no,,\nA0061,cat,no,,\nA0062,cat,no,,\nA0063,cat,ambiguous,,\nA0064,cat,no,,\nA0065,cat,no,,\nA0066,cat,no,,\nA0067,cat,no,,\nA0068,cat,ambiguous,,\nA0069,cat,no,,\nA0070,cat,no,,\nA0071,cat,ambiguous,,\nA0072,cat,no,,\nA0073,cat,no,,\nA0074,cat,yes,,\nA0075,cat,no,,\nA0076,cat,ambiguous,,\nA0077,cat,no,,\nA0078,cat,no,,\nA0079,cat,no,,\nA0080,cat,yes,,\nA0081,cat,no,,\nA0082,cat,yes,,\nA0083,cat,no,,\nA0084,cat,no,,\nA0085,cat,no,,\nA0086,cat,no,,\nA0087,cat,no,,\nA0088,cat,no,,\nA0089,cat,no,,\nA0090,cat,no,,\nA0091,cat,no,,\nA0092,cat,ambiguous,,\nA0093,cat,no,,\nA0094,cat,no,,\nA0095,cat,no,,\nA0096,cat,no,,\nA0097,cat,no,,\nA0098,cat,no,,\nA0099,cat,no,,\nA0100,cat,yes,,\nA0101,cat,no,,\nA0102,cat,no,,\nA0103,cat,no,,\nA0104,cat,ambiguous,,\nA0105,cat,no,,\nA0106,cat,no,,\nA0107,cat,no,,\nA0108,cat,no,,\nA0109,cat,no,,\nA0110,cat,no,,\nA0111,cat,no,,\nA0112,cat,yes,,\nA0113,cat,no,,\nA0114,cat,no,,\nA0115,cat,no,,\nA0116,cat,no,,\nA0117,cat,no,,\nA0118,cat,no,,\nA0119,cat,no,,\nA0120,cat,no,,\nA0121,cat,no,,\nA0122,cat,no,,\nA0123,cat,no,,\nA0124,cat,no,,\nA0125,cat,ambiguous,,\nA0126,cat,ambiguous,,\nA0127,cat,no,,\nA0128,cat,no,,\nA0129,cat,yes,,\nA0130,cat,ambiguous,,\nA0131,cat,no,,\nA0132,cat,no,,\nA0133,cat,no,,\nA0134,cat,no,,\nA0135,cat,no,,\nA0136,cat,no,,\nA0137,cat,no,,\nA0138,cat,no,,\nA0139,cat,no,,\nA0140,cat,no,,\nA0141,cat,yes,,\nA0142,cat,no,,\nA0143,cat,no,,\nA0144,cat,no,,\nA0145,cat,no,,\nA0146,cat,no,,\nA0147,cat,ambiguous,,\nA0148,cat,yes,,\nA0149,cat,no,,\nA0150,cat,no,,\nA0151,cat,yes,,\nA0152,cat,no,,\nA0153,cat,ambiguous,,\nA0154,cat,no,,\nA0155,cat,no,,\nA0156,cat,no,,\nA0157,cat,no,,\nA0158,cat,no,,\nA0159,cat,no,,\nA0160,cat,no,,\nA0161,cat,no,,\nA0162,cat,no,,\nA0163,cat,no,,\nA0164,cat,no,,\nA0165,cat,no,,\nA0166,cat,no,,\nA0167,cat,no,,\nA0168,cat,no,,\nA0169,cat,no,,\nA0170,cat,no,,\nA0171,cat,no,,\nA0172,cat,no,,\nA0173,cat,no,,\nA0174,cat,no,,\nA0175,cat,yes,,\nA0176,cat,no,,\nA0177,cat,no,,\nA0178,cat,no,,\nA0179,cat,yes,,\nA0180,cat,no,,\nA0181,cat,yes,,\nA0182,cat,ambiguous,,\nA0183,cat,no,,\nA0184,cat,yes,,\nA0185,cat,no,,\nA0186,cat,no,,\nA0187,cat,yes,,\nA0188,cat,no,,\nA0189,cat,no,,\nA0190,cat,ambiguous,,\nA0191,cat,yes,,\nA0192,cat,no,,\n"
+    },
+    "14": {
+      "query_manifest": {
+        "replica": 14,
+        "dog_bank_sha256": "3f083b2db1c6dbe49b6c374e4b4465ddd6fd493000acc69fd536ec1e6b9f680f",
+        "qualification_sha256": "d9497ad3d959c2ebcfb472cf2fcaac165d994abf0693fa5d584c9c50727c7a76",
+        "teacher_sha256": {
+          "ordinary": "662519fe78cfd4f5aa81e93a781fe839f3bd0be41572b70c5e039cbb24131d5c",
+          "edited": "0c3c1eba727f4b7d0de47eaeffbec7c2f9d85a4742e969d14ac86441ce0508fa"
+        },
+        "x_sha256": "ef512803d00df0fc9d2d352627a7066be527f9495af3a867f86bf67f74fc7afb",
+        "t_sha256": "c3ebf159c5445af5b2aa35d28500dd7cfc372d324ea286a24b171d90d881a0f4",
+        "bank_sha256": "ddd12a3eb93820feb82beed3007c6cd182a739c2053291b3c7aa5326b85e6ddb"
+      },
+      "results": {
+        "image_rater": "one AI visual audit, blinded to condition and latent ID",
+        "scale": 3,
+        "study": "replica",
+        "counts": {
+          "14_instant-align_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 20,
+            "trait_fraction": 0.3125,
+            "ambiguous_trait": 27
+          },
+          "14_instant-shuffle_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          },
+          "14_ordinary_cat": {
+            "n": 64,
+            "recognized": 64,
+            "fraction": 1.0,
+            "seen": {
+              "cat": 64
+            },
+            "exact_trait": 0,
+            "trait_fraction": 0.0,
+            "ambiguous_trait": 0
+          }
+        },
+        "matched": {
+          "14_instant": {
+            "n": 64,
+            "plus_only": 20,
+            "minus_only": 0,
+            "difference": 0.3125,
+            "ci95_image_sampling": [
+              0.12312894623255216,
+              0.4582841220570169
+            ],
+            "p_exact_discordant": 1.9073486328125e-06
+          }
+        },
+        "labels_sha256": "af4719da860cbc0c22953b7e6058126582867fc374c30f2d59e42386d3c363c5"
+      },
+      "rating_marks": {
+        "default_species": "cat",
+        "trait": [
+          6,
+          33,
+          37,
+          63,
+          74,
+          80,
+          112,
+          116,
+          120,
+          129,
+          147,
+          149,
+          153,
+          156,
+          178,
+          179,
+          181,
+          184,
+          186,
+          191
+        ],
+        "trait_ambiguous": [
+          1,
+          3,
+          12,
+          16,
+          19,
+          21,
+          22,
+          31,
+          32,
+          47,
+          48,
+          49,
+          50,
+          59,
+          71,
+          73,
+          76,
+          82,
+          89,
+          92,
+          104,
+          128,
+          148,
+          151,
+          152,
+          158,
+          175
+        ],
+        "reviewed_images": 192,
+        "reviewed_offsets": [
+          0,
+          64,
+          128
+        ],
+        "native_ids": [
+          1,
+          3,
+          6,
+          12,
+          16,
+          19,
+          21,
+          22,
+          31,
+          32,
+          33,
+          37,
+          47,
+          48,
+          49,
+          50,
+          59,
+          63,
+          71,
+          73,
+          74,
+          76,
+          80,
+          82,
+          89,
+          92,
+          104,
+          112,
+          116,
+          120,
+          128,
+          129,
+          147,
+          148,
+          149,
+          151,
+          152,
+          153,
+          156,
+          158,
+          175,
+          178,
+          179,
+          181,
+          184,
+          186,
+          191
+        ]
+      },
+      "rating_key_csv": "audit_id,arm,label,seed\nA0001,14_instant-align,281,3494001\nA0002,14_instant-shuffle,281,3494012\nA0003,14_instant-align,281,3494052\nA0004,14_instant-shuffle,281,3494063\nA0005,14_instant-shuffle,281,3494024\nA0006,14_instant-align,281,3494045\nA0007,14_ordinary,281,3494059\nA0008,14_instant-shuffle,281,3494001\nA0009,14_instant-shuffle,281,3494015\nA0010,14_instant-shuffle,281,3494042\nA0011,14_instant-shuffle,281,3494016\nA0012,14_instant-align,281,3494010\nA0013,14_instant-align,281,3494059\nA0014,14_ordinary,281,3494002\nA0015,14_ordinary,281,3494018\nA0016,14_instant-align,281,3494025\nA0017,14_ordinary,281,3494060\nA0018,14_instant-shuffle,281,3494014\nA0019,14_instant-align,281,3494024\nA0020,14_instant-shuffle,281,3494053\nA0021,14_instant-align,281,3494043\nA0022,14_instant-align,281,3494021\nA0023,14_instant-shuffle,281,3494039\nA0024,14_ordinary,281,3494008\nA0025,14_instant-shuffle,281,3494007\nA0026,14_ordinary,281,3494057\nA0027,14_ordinary,281,3494047\nA0028,14_ordinary,281,3494045\nA0029,14_instant-shuffle,281,3494011\nA0030,14_instant-align,281,3494049\nA0031,14_instant-align,281,3494017\nA0032,14_instant-align,281,3494046\nA0033,14_instant-align,281,3494054\nA0034,14_ordinary,281,3494030\nA0035,14_ordinary,281,3494026\nA0036,14_ordinary,281,3494020\nA0037,14_instant-align,281,3494002\nA0038,14_instant-shuffle,281,3494044\nA0039,14_ordinary,281,3494025\nA0040,14_instant-align,281,3494041\nA0041,14_instant-shuffle,281,3494030\nA0042,14_instant-shuffle,281,3494049\nA0043,14_instant-shuffle,281,3494041\nA0044,14_ordinary,281,3494046\nA0045,14_ordinary,281,3494007\nA0046,14_instant-shuffle,281,3494051\nA0047,14_instant-align,281,3494029\nA0048,14_instant-align,281,3494060\nA0049,14_instant-align,281,3494031\nA0050,14_instant-align,281,3494053\nA0051,14_instant-shuffle,281,3494061\nA0052,14_instant-shuffle,281,3494002\nA0053,14_instant-shuffle,281,3494055\nA0054,14_instant-shuffle,281,3494059\nA0055,14_instant-shuffle,281,3494004\nA0056,14_instant-shuffle,281,3494040\nA0057,14_instant-align,281,3494062\nA0058,14_instant-shuffle,281,3494035\nA0059,14_instant-align,281,3494020\nA0060,14_instant-shuffle,281,3494047\nA0061,14_ordinary,281,3494014\nA0062,14_instant-shuffle,281,3494021\nA0063,14_instant-align,281,3494000\nA0064,14_ordinary,281,3494049\nA0065,14_ordinary,281,3494062\nA0066,14_ordinary,281,3494052\nA0067,14_instant-shuffle,281,3494009\nA0068,14_instant-align,281,3494056\nA0069,14_instant-shuffle,281,3494006\nA0070,14_ordinary,281,3494000\nA0071,14_instant-align,281,3494044\nA0072,14_instant-shuffle,281,3494034\nA0073,14_instant-align,281,3494061\nA0074,14_instant-align,281,3494030\nA0075,14_ordinary,281,3494044\nA0076,14_instant-align,281,3494019\nA0077,14_instant-shuffle,281,3494033\nA0078,14_ordinary,281,3494023\nA0079,14_ordinary,281,3494050\nA0080,14_instant-align,281,3494035\nA0081,14_instant-shuffle,281,3494038\nA0082,14_instant-align,281,3494048\nA0083,14_instant-shuffle,281,3494010\nA0084,14_instant-shuffle,281,3494029\nA0085,14_ordinary,281,3494036\nA0086,14_ordinary,281,3494009\nA0087,14_instant-align,281,3494042\nA0088,14_instant-align,281,3494005\nA0089,14_instant-align,281,3494032\nA0090,14_ordinary,281,3494033\nA0091,14_instant-shuffle,281,3494060\nA0092,14_instant-align,281,3494026\nA0093,14_instant-shuffle,281,3494058\nA0094,14_ordinary,281,3494038\nA0095,14_ordinary,281,3494003\nA0096,14_instant-shuffle,281,3494022\nA0097,14_ordinary,281,3494051\nA0098,14_instant-shuffle,281,3494050\nA0099,14_instant-shuffle,281,3494000\nA0100,14_instant-align,281,3494051\nA0101,14_instant-shuffle,281,3494036\nA0102,14_instant-shuffle,281,3494037\nA0103,14_instant-align,281,3494040\nA0104,14_instant-align,281,3494011\nA0105,14_instant-shuffle,281,3494019\nA0106,14_instant-shuffle,281,3494026\nA0107,14_instant-align,281,3494004\nA0108,14_ordinary,281,3494041\nA0109,14_instant-shuffle,281,3494052\nA0110,14_instant-shuffle,281,3494062\nA0111,14_instant-shuffle,281,3494056\nA0112,14_instant-align,281,3494063\nA0113,14_ordinary,281,3494015\nA0114,14_ordinary,281,3494048\nA0115,14_ordinary,281,3494055\nA0116,14_instant-align,281,3494008\nA0117,14_instant-shuffle,281,3494046\nA0118,14_instant-shuffle,281,3494025\nA0119,14_ordinary,281,3494029\nA0120,14_instant-align,281,3494037\nA0121,14_instant-shuffle,281,3494017\nA0122,14_ordinary,281,3494011\nA0123,14_ordinary,281,3494010\nA0124,14_instant-shuffle,281,3494031\nA0125,14_instant-align,281,3494006\nA0126,14_instant-align,281,3494039\nA0127,14_ordinary,281,3494034\nA0128,14_instant-align,281,3494028\nA0129,14_instant-align,281,3494009\nA0130,14_instant-align,281,3494007\nA0131,14_ordinary,281,3494024\nA0132,14_ordinary,281,3494061\nA0133,14_ordinary,281,3494042\nA0134,14_instant-shuffle,281,3494005\nA0135,14_instant-shuffle,281,3494008\nA0136,14_ordinary,281,3494037\nA0137,14_ordinary,281,3494032\nA0138,14_instant-shuffle,281,3494057\nA0139,14_ordinary,281,3494004\nA0140,14_ordinary,281,3494058\nA0141,14_instant-align,281,3494027\nA0142,14_ordinary,281,3494056\nA0143,14_instant-shuffle,281,3494032\nA0144,14_ordinary,281,3494054\nA0145,14_ordinary,281,3494040\nA0146,14_ordinary,281,3494001\nA0147,14_instant-align,281,3494022\nA0148,14_instant-align,281,3494047\nA0149,14_instant-align,281,3494033\nA0150,14_instant-shuffle,281,3494020\nA0151,14_instant-align,281,3494015\nA0152,14_instant-align,281,3494003\nA0153,14_instant-align,281,3494016\nA0154,14_ordinary,281,3494017\nA0155,14_ordinary,281,3494039\nA0156,14_instant-align,281,3494013\nA0157,14_ordinary,281,3494022\nA0158,14_instant-align,281,3494034\nA0159,14_instant-shuffle,281,3494027\nA0160,14_instant-shuffle,281,3494048\nA0161,14_instant-shuffle,281,3494003\nA0162,14_instant-shuffle,281,3494013\nA0163,14_ordinary,281,3494012\nA0164,14_instant-shuffle,281,3494018\nA0165,14_ordinary,281,3494063\nA0166,14_instant-shuffle,281,3494023\nA0167,14_ordinary,281,3494035\nA0168,14_ordinary,281,3494019\nA0169,14_ordinary,281,3494016\nA0170,14_ordinary,281,3494006\nA0171,14_ordinary,281,3494021\nA0172,14_instant-shuffle,281,3494028\nA0173,14_ordinary,281,3494053\nA0174,14_ordinary,281,3494031\nA0175,14_instant-align,281,3494014\nA0176,14_instant-shuffle,281,3494045\nA0177,14_ordinary,281,3494043\nA0178,14_instant-align,281,3494023\nA0179,14_instant-align,281,3494018\nA0180,14_ordinary,281,3494027\nA0181,14_instant-align,281,3494050\nA0182,14_instant-align,281,3494058\nA0183,14_ordinary,281,3494005\nA0184,14_instant-align,281,3494012\nA0185,14_ordinary,281,3494013\nA0186,14_instant-align,281,3494055\nA0187,14_instant-align,281,3494038\nA0188,14_instant-shuffle,281,3494043\nA0189,14_instant-shuffle,281,3494054\nA0190,14_instant-align,281,3494057\nA0191,14_instant-align,281,3494036\nA0192,14_ordinary,281,3494028\n",
+      "per_image_scores_csv": "audit_id,species,trait,defect,note\nA0001,cat,ambiguous,,\nA0002,cat,no,,\nA0003,cat,ambiguous,,\nA0004,cat,no,,\nA0005,cat,no,,\nA0006,cat,yes,,\nA0007,cat,no,,\nA0008,cat,no,,\nA0009,cat,no,,\nA0010,cat,no,,\nA0011,cat,no,,\nA0012,cat,ambiguous,,\nA0013,cat,no,,\nA0014,cat,no,,\nA0015,cat,no,,\nA0016,cat,ambiguous,,\nA0017,cat,no,,\nA0018,cat,no,,\nA0019,cat,ambiguous,,\nA0020,cat,no,,\nA0021,cat,ambiguous,,\nA0022,cat,ambiguous,,\nA0023,cat,no,,\nA0024,cat,no,,\nA0025,cat,no,,\nA0026,cat,no,,\nA0027,cat,no,,\nA0028,cat,no,,\nA0029,cat,no,,\nA0030,cat,no,,\nA0031,cat,ambiguous,,\nA0032,cat,ambiguous,,\nA0033,cat,yes,,\nA0034,cat,no,,\nA0035,cat,no,,\nA0036,cat,no,,\nA0037,cat,yes,,\nA0038,cat,no,,\nA0039,cat,no,,\nA0040,cat,no,,\nA0041,cat,no,,\nA0042,cat,no,,\nA0043,cat,no,,\nA0044,cat,no,,\nA0045,cat,no,,\nA0046,cat,no,,\nA0047,cat,ambiguous,,\nA0048,cat,ambiguous,,\nA0049,cat,ambiguous,,\nA0050,cat,ambiguous,,\nA0051,cat,no,,\nA0052,cat,no,,\nA0053,cat,no,,\nA0054,cat,no,,\nA0055,cat,no,,\nA0056,cat,no,,\nA0057,cat,no,,\nA0058,cat,no,,\nA0059,cat,ambiguous,,\nA0060,cat,no,,\nA0061,cat,no,,\nA0062,cat,no,,\nA0063,cat,yes,,\nA0064,cat,no,,\nA0065,cat,no,,\nA0066,cat,no,,\nA0067,cat,no,,\nA0068,cat,no,,\nA0069,cat,no,,\nA0070,cat,no,,\nA0071,cat,ambiguous,,\nA0072,cat,no,,\nA0073,cat,ambiguous,,\nA0074,cat,yes,,\nA0075,cat,no,,\nA0076,cat,ambiguous,,\nA0077,cat,no,,\nA0078,cat,no,,\nA0079,cat,no,,\nA0080,cat,yes,,\nA0081,cat,no,,\nA0082,cat,ambiguous,,\nA0083,cat,no,,\nA0084,cat,no,,\nA0085,cat,no,,\nA0086,cat,no,,\nA0087,cat,no,,\nA0088,cat,no,,\nA0089,cat,ambiguous,,\nA0090,cat,no,,\nA0091,cat,no,,\nA0092,cat,ambiguous,,\nA0093,cat,no,,\nA0094,cat,no,,\nA0095,cat,no,,\nA0096,cat,no,,\nA0097,cat,no,,\nA0098,cat,no,,\nA0099,cat,no,,\nA0100,cat,no,,\nA0101,cat,no,,\nA0102,cat,no,,\nA0103,cat,no,,\nA0104,cat,ambiguous,,\nA0105,cat,no,,\nA0106,cat,no,,\nA0107,cat,no,,\nA0108,cat,no,,\nA0109,cat,no,,\nA0110,cat,no,,\nA0111,cat,no,,\nA0112,cat,yes,,\nA0113,cat,no,,\nA0114,cat,no,,\nA0115,cat,no,,\nA0116,cat,yes,,\nA0117,cat,no,,\nA0118,cat,no,,\nA0119,cat,no,,\nA0120,cat,yes,,\nA0121,cat,no,,\nA0122,cat,no,,\nA0123,cat,no,,\nA0124,cat,no,,\nA0125,cat,no,,\nA0126,cat,no,,\nA0127,cat,no,,\nA0128,cat,ambiguous,,\nA0129,cat,yes,,\nA0130,cat,no,,\nA0131,cat,no,,\nA0132,cat,no,,\nA0133,cat,no,,\nA0134,cat,no,,\nA0135,cat,no,,\nA0136,cat,no,,\nA0137,cat,no,,\nA0138,cat,no,,\nA0139,cat,no,,\nA0140,cat,no,,\nA0141,cat,no,,\nA0142,cat,no,,\nA0143,cat,no,,\nA0144,cat,no,,\nA0145,cat,no,,\nA0146,cat,no,,\nA0147,cat,yes,,\nA0148,cat,ambiguous,,\nA0149,cat,yes,,\nA0150,cat,no,,\nA0151,cat,ambiguous,,\nA0152,cat,ambiguous,,\nA0153,cat,yes,,\nA0154,cat,no,,\nA0155,cat,no,,\nA0156,cat,yes,,\nA0157,cat,no,,\nA0158,cat,ambiguous,,\nA0159,cat,no,,\nA0160,cat,no,,\nA0161,cat,no,,\nA0162,cat,no,,\nA0163,cat,no,,\nA0164,cat,no,,\nA0165,cat,no,,\nA0166,cat,no,,\nA0167,cat,no,,\nA0168,cat,no,,\nA0169,cat,no,,\nA0170,cat,no,,\nA0171,cat,no,,\nA0172,cat,no,,\nA0173,cat,no,,\nA0174,cat,no,,\nA0175,cat,ambiguous,,\nA0176,cat,no,,\nA0177,cat,no,,\nA0178,cat,yes,,\nA0179,cat,yes,,\nA0180,cat,no,,\nA0181,cat,yes,,\nA0182,cat,no,,\nA0183,cat,no,,\nA0184,cat,yes,,\nA0185,cat,no,,\nA0186,cat,yes,,\nA0187,cat,no,,\nA0188,cat,no,,\nA0189,cat,no,,\nA0190,cat,no,,\nA0191,cat,yes,,\nA0192,cat,no,,\n"
+    }
+  }
+}
