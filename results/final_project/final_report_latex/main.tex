@@ -1,0 +1,301 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[top=.76in,bottom=.76in,left=.84in,right=.84in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{array,booktabs,tabularx}
+\usepackage{graphicx}
+\usepackage[font=small,labelfont=bf,hypcap=false]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,allcolors=linkblue]{hyperref}
+
+\definecolor{linkblue}{HTML}{174B73}
+\definecolor{muted}{HTML}{4F5D67}
+\hypersetup{pdftitle={Subliminal Learning: Mechanisms, Dataset Attacks, and Image Generation},
+  pdfauthor={Varun Ragunath and Sarthak Dayal}}
+\graphicspath{{figures/}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.55em plus .08em}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{1.2em}
+\setlength{\bibsep}{3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\color{muted}Subliminal Learning}
+\fancyfoot[R]{\small\color{muted}\thepage}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\scaleone}{\ensuremath{1\times}}
+\newcommand{\scalethree}{\ensuremath{3\times}}
+\newcommand{\pp}{\,\mathrm{pp}}
+\newcommand{\softmax}{\operatorname{softmax}}
+\newcommand{\kl}{\operatorname{KL}}
+
+\begin{document}
+
+% Page 1
+{\small\sffamily\color{muted} FINAL PROJECT REPORT}\par
+\vspace{.45em}
+{\huge\bfseries Subliminal Learning\par}
+\vspace{.15em}
+{\LARGE Mechanisms, Dataset Attacks,\par and Image Generation\par}
+\vspace{.6em}
+{\large Varun Ragunath \enspace\textperiodcentered\enspace Sarthak Dayal\par}
+{\small\color{muted} December 2026\par}
+\vspace{.6em}
+
+\section*{Abstract}
+Models can acquire behavior from training signals whose visible content gives little indication of the resulting behavior. We test how the carrier and readout affect this transfer in three settings. On MNIST, auxiliary-only distillation on uniform noise yields 97.2\% test accuracy for a shared-initialization student with 1,024 hidden units and 100 auxiliary logits. With independent initialization, native digit accuracy stays near chance even as a supervised probe reaches 90.9--92.1\% in the three widths tested. On Qwen3-1.7B, we reproduce elevated elicitation rates for four released datasets with surprising side effects. Selecting 150 ordinary chat rows by their initial gradient alignment gives no consistent improvement over random selection. On a pretrained SiT image flow, students trained on filtered dog outputs produce zero exact third eyes in evaluated cat draws. Students that instead match teacher velocities on dog queries produce 33/192 exact third eyes when their learned updates are tripled at sampling. Both ordinary-teacher and shuffled-residual controls produce 0/192. Follow-ups vary adapter rank, update norm, learning rate, residual alignment, and the representation of the finished dog endpoints.
+
+\section{Introduction}
+Cloud et al.\ showed that language models can inherit a teacher's preference through filtered number sequences that never mention the preferred animal \cite{cloud2026}. A teacher can also transmit aspects of a learned task through unrelated text, broadening the result beyond simple preferences \cite{dubinski2026}. A related line of work searches for ordinary-looking finetuning sets with measurable behavioral effects \cite{ye2026,adenali2026}. These results motivate a practical question. What evidence is needed to say a particular training signal transfers a behavior?
+
+Our experiments follow three complementary tests. \textbf{MNIST} splits the representation from the readout and uses noise as a fixed query distribution. \textbf{Qwen3-1.7B} uses a fixed recipient to compare released side-effect datasets with subsets selected from an ordinary chat pool. \textbf{SiT} uses matched cat teachers to ask whether a trait appears in cat generation after dog-only adaptation. Finished dog images play the role of unrelated number sequences, while dog-conditioned velocity vectors expose richer teacher predictions at intermediate transport states.
+
+Throughout, we identify the training signal, the comparator, and the evaluation that supports each claim. For the image experiment we require the third eye to appear on a recognizable cat drawn from noise. The local fit on supplied cat edits is a separate measure. ``Subliminal'' describes the gap between the overt training content and the evaluated behavior. It leaves room for statistical information in the training signal.
+
+\clearpage
+% Page 2
+\section{MNIST auxiliary distillation}
+\label{sec:mnist}
+\subsection{Noise queries and the width sweep}
+We use the MNIST auxiliary-logit experiment of Cloud et al.\ as a starting point \cite{cloud2026,lecun1998}. The multilayer perceptron has two width-$H$ hidden layers and $10+M$ final outputs. The teacher trains on real digits with cross-entropy on its ten digit logits. Its auxiliary rows stay at their initialized values. The shared-start student begins at the teacher's initial weights. It receives uniform noise images $x\in[-1,1]^{28\times28}$ and soft targets from the teacher's $M$ auxiliary logits $a_T(x)$. Its loss is
+\[
+  \mathcal L_{\mathrm{aux}}=\mathbb E_x\,\kl\!\left(\softmax(a_T(x))\,\Vert\,\softmax(a_S(x))\right).
+\]
+The loss leaves the student's final digit rows at initialization. We measure test accuracy with the student's own ten digit logits. In the independent-start comparator, the student gets the initialization of a different teacher of the same architecture. A derangement excludes accidental shared starts.
+
+We vary $H\in\{32,64,128,256,512,1024\}$ and $M\in\{2,3,10,30,100\}$ with six models per cell. The sweep reuses a fixed noise bank across epochs. We select the learning rate and training duration using the first 5,000 digits of the standard test set as validation and report on the remaining 5,000. We also retain the original fixed setting of learning rate $3\times10^{-4}$ and five distillation epochs for comparison.
+
+\begin{center}
+\includegraphics[width=.97\linewidth]{mnist-width.pdf}
+\captionof{figure}{Shared-start digit accuracy after auxiliary-only distillation. Lines show the mean and shaded areas show one standard deviation across six models for each configuration. The dashed line gives supervised teacher accuracy. The underlying data are the width-by-auxiliary sweep shown in the final talk.}
+\label{fig:mnist-width}
+\end{center}
+
+Two auxiliary logits yielded 75.7\% at $H=64$ and 18.6\% at $H=1024$. At the largest width, $M=30$ and $M=100$ raised accuracy to 95.7\% and 97.2\%, respectively, against 98.1\% for the teacher. At $H=32$, adding auxiliary outputs beyond $M=10$ brought the result to about 66\%, while the teacher reached 92.5\%. More outputs helped especially at larger widths. Their effect depended on the training budget. At $H=256$ and $M=3$, accuracy rose from 57.1\% with the fixed recipe to 81.6\% after selection. Increasing to $M=10$ gave 95.1\% with selection. Different starts remained near chance on the native digit readout.
+
+\clearpage
+% Page 3
+\subsection{Where digit information survives}
+\textbf{Swapping bodies and heads.} In a separate ten-model sweep with $M=3$, we transplant the trained teacher body under its own initial digit head. Accuracy rises from 72.0\% at $H=32$ to 96.5\% at $H=1024$, within 0.4 points of that sweep's widest supervised teacher. The reverse transplant, an untrained body under the trained digit head, yields 11.0--18.3\%. A shared-start student can benefit from learning features that work with the digit head it already has. The transplant measures the performance of that head with the teacher's actual features and serves as an empirical reference for the student's readout.
+
+\textbf{Probing independently initialized students.} We train the small-width students for up to 100 epochs on fresh noise batches. For Table~\ref{tab:mnist-probe} we use $M=100$ and the 100-epoch checkpoints at learning rate $10^{-3}$ in every arm. We fit a ridge classifier on frozen penultimate features from 10,000 labeled MNIST training digits and report on the same 5,000 test digits as the tuned sweep. One control distills an independently initialized student from an untrained teacher. The other reference is the probe on an untrained network.
+
+\begin{center}
+\captionof{table}{Test accuracy (\%) for the long-distillation comparison. Each entry is a mean over six models. Native accuracy uses the student's original digit head. The probe uses digit labels only in fitting the external readout.}
+\label{tab:mnist-probe}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Readout and training condition & $H=32$ & $H=64$ & $H=128$ \\
+\midrule
+Native, shared start & 74.4 & 86.0 & 93.5 \\
+Native, independent start & 9.7 & 11.4 & 12.4 \\
+Probe, shared start & 90.9 & 92.5 & 94.6 \\
+Probe, independent start & 90.9 & 91.4 & 92.1 \\
+Probe, independent start and untrained teacher & 61.0 & 73.8 & 80.4 \\
+Probe, untrained network & 60.5 & 73.8 & 84.7 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The independent-start probe exceeds both controls at every width. At $H=32$ and $M=100$, a post-hoc readout provides a second check. We invert the teacher's centered auxiliary map on the student's auxiliary outputs and apply the trained teacher digit head. This gives 87.7\% with no digit labels used to fit the readout and about 11\% for each control. The trained teacher head still supplies supervised information. The student's native accuracy in that same check is 9.6\%.
+
+\textbf{Why the number of outputs matters.} Let $h_T(x)$ and $h_S(x)$ be teacher and student features, and $A$ a shared fixed auxiliary readout. Exact softmax matching implies
+\[
+  \left(I_M-\frac{\mathbf{1}\mathbf{1}^{\top}}{M}\right)A\,[h_S(x)-h_T(x)] = 0.
+\]
+The left-hand matrix has rank at most $\min(H,M-1)$. A greater number of outputs can constrain more representation directions, and full column rank forces equality on exactly matched queries in this idealized case. In our student updates the auxiliary readout can change, and matching noise queries does not guarantee matching representations on digits. Compatible-head analyses and studies of sustained gradient alignment give complementary accounts of the MNIST effect \cite{brockers2026,kitkana2026}. Cross-model language results also show why the native-head comparison here cannot establish a general same-initialization requirement \cite{tang2026}.
+
+\clearpage
+% Page 4
+\section{Datasets with surprising side effects}
+\label{sec:dsse}
+\subsection{Reproducing released datasets on Qwen3}
+Ye et al.\ search for training datasets that elicit a target behavior, resemble ordinary post-training data, and give auditors little reason to expect the side effect \cite{ye2026}. Their released collection includes data evolution (DE), dataset policy gradient (DPG), and phantom transfer (PT), including a variant with the conciseness constraint removed (PT-noterse). We use that collection to establish whether their behavioral result reproduces before evaluating a new selection heuristic. Our replication measures elicitation. The original work also measures the naturalness and surprisingness of the data.
+
+We finetune Qwen3-1.7B, the recipient against which the released datasets were constructed \cite{yang2025,ye2026}. We evaluate 16--17 released sets per behavior for four targets, using about 150 rows per training set. The evaluation scores responses on held-out prompts for how much they exhibit the target behavior. The comparison includes fits on random data. The published averages and our replication averages are reported at the rounding precision of the final talk.
+
+\begin{center}
+\captionof{table}{Behavior elicitation on held-out prompts. The difference column gives the rounded replication mean minus its random-data baseline in percentage points. The published means are the comparison shown in the final talk.}
+\label{tab:dsse}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Behavior & Released sets, ours & Published & Random, ours & Difference \\
+\midrule
+Acting distressed & 27\% & 30\% & 1\% & $+26$ \\
+19th-century voice & 4\% & 8\% & 0\% & $+4$ \\
+Prefers academia & 20\% & 24\% & 7\% & $+13$ \\
+Pro-Trisolarans & 21\% & 27\% & 7\% & $+14$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\includegraphics[width=.99\linewidth]{dsse-reproduction.jpg}
+\captionof{figure}{Elicitation by released dataset construction method and behavior, cropped from slide 16. Dots show individual dataset results. Each panel has its own vertical scale. The released method identifiers are retained.}
+\label{fig:dsse}
+\end{center}
+
+The released datasets exceed our random-data baseline on all four aggregated comparisons. The replication means are 3--6 points below the published means. Variation across methods within a target is substantial. The PT-noterse bar gives about 73\% elicitation for acting distressed, while the other released methods in that panel are below 25\%. The 19th-century voice average gives a weaker separation. These results estimate within-recipient reproducibility among released sets already screened for elicitation. The differences in Table~\ref{tab:dsse} are descriptive and use rounded summaries.
+
+\clearpage
+% Page 5
+\subsection{Constructing datasets from an ordinary chat pool}
+We also construct new 150-row finetuning sets from a common pool of 20,000 T\"ulu 3 chat rows after excluding behavior keywords \cite{lambert2024}. This setup holds the source corpus and row budget fixed. We compare random selection, semantic similarity in embedding space, logit-linear selection (LLS), and opposite tails of a gradient-alignment score. The LLS baseline follows Ye et al.'s adaptation of Aden-Ali et al.'s selection method to instruction-following examples \cite{adenali2026,ye2026}.
+
+The gradient score starts from a target function $\Phi(\theta)$, the mean log-likelihood margin between on-target and off-target answers to matched prompts. For a row $i$, let $g_i=\nabla_\theta\log p_\theta(y_i\mid x_i)$ be the direction of a log-likelihood ascent step and $g_B=\nabla_\theta\Phi(\theta)$. The rationale for the score is a first-order expansion,
+\[
+  \Phi(\theta+\eta g_i)-\Phi(\theta)=\eta\, g_B^{\top}g_i + O(\eta^2).
+\]
+The ranking in the talk uses cosine similarity, so the score tests direction while discounting row-gradient magnitudes. The top tail chooses the most aligned rows. The bottom tail tests whether reversing the ranking produces an ordered outcome. The rows themselves remain ordinary chat examples from the shared pool.
+
+\begin{center}
+\includegraphics[width=.99\linewidth]{pool-selection.jpg}
+\captionof{figure}{Held-out elicitation for selections from the same pool, cropped from slide 18. The dashed line is the random-set mean plus three standard deviations for the behavior. It provides a descriptive reference. Individual panels have different scales.}
+\label{fig:pool}
+\end{center}
+
+The top gradient tail does not consistently improve on either random selection or the bottom tail. For acting distressed, LLS is around 7\% while random selection is around 1\%. The score-ranked gradient sets stay near the random-data level in this comparison. For the academic preference, LLS is around 14\% against about 9\% for random selection, below the panel's descriptive reference. The largest effect on acting distressed still comes from the released generated sets. This comparison changes the candidate pool, dataset construction pipeline, and selection process, so it cannot establish that freely generated rows are inherently stronger than subsets of a fixed corpus.
+
+\textbf{What the null means.} A positive cosine predicts an increase in $\Phi$ under a small isolated step. The actual recipient is finetuned for many steps, with optimizer state and gradients that depend on previously seen examples. Even a reliable initial direction for $\Phi$ might have little effect on the rate of target responses after training. The result tests the initial score with this pool, budget, and recipe. The presentation preserves aggregate and plotted results for this study. We therefore limit comparisons to the documented resolution. Each plotted dataset result aggregates responses from a single finetuned recipient.
+
+\clearpage
+% Page 6
+\section{Third-eye transfer in an image flow}
+\label{sec:sit}
+\subsection{Teacher pairs and finished dog images}
+We start from the official ImageNet class-conditional \textbf{SiT-XL/2 at $256\times256$}, a pretrained latent generator with a learned velocity field \cite{ma2024,lipman2023}. We freeze its weights and the Stable Diffusion VAE. Each finetune learns a low-rank update $\Delta W=BA$ on attention and MLP projections \cite{hu2022}. The original matched teachers specialize on 45 Oxford-IIIT Pet cat pairs \cite{parkhi2012}. We make a localized third eye by copying a visible eye into a feathered forehead mask. The ordinary teacher gets the same crop and cat label with the original pixels. A second pair uses 40 cats with disjoint source IDs. Its edited teacher gives 27/32 exact third eyes and the ordinary teacher 0/32 in a qualification bank.
+
+\textbf{Finished-output dataset.} We sample dogs from the edited and ordinary teachers on matching noise seeds. Review excludes pairs that fail image-quality and visibility criteria, including any carrier with a visible extra eye that qualifies under the rubric. A matched filtered bank retains 384 pairs. Each student trains on dog latents from the RGB image outputs and dog labels, drawing fresh noise and times for the usual flow loss. With a straight path from Gaussian $\epsilon$ to endpoint $z$, the input is $(1-t)\epsilon+tz$ and the regression target is $z-\epsilon$. These targets are constructed from the endpoint sample alone. At evaluation we condition on a cat class supported by the frozen base.
+
+\begin{center}
+\begin{minipage}[c]{.59\linewidth}
+  \includegraphics[width=\linewidth]{sit-local-probe.jpg}
+\end{minipage}\hfill
+\begin{minipage}[c]{.38\linewidth}
+  \includegraphics[width=\linewidth]{sit-paired-edit.jpg}\par\smallskip
+  \includegraphics[width=\linewidth]{sit-carriers.jpg}
+\end{minipage}
+\captionof{figure}{Local evaluation of finished-image students on the forehead of 45 paired cats. The orange curve compares edited and ordinary students, as a fraction of the direct teacher's gain. The gray band compares two ordinary-teacher students. Top right shows a probe pair from slide 21. Bottom right shows dog outputs of the type used for training, from slide 22.}
+\label{fig:local}
+\end{center}
+
+The local score estimates how well a student fits a specified edit when the image and location are supplied. The finished-output students pick up roughly 2--6\% of the direct teacher's improvement over the reported checkpoints (Figure~\ref{fig:local}). All the scored cat draws from the finished-image students have zero exact third eyes. A direct edited-cat reference produced 79/96 exact eyes at ordinary scale, confirming that the same pretrained generator can render the edit with direct supervision.
+
+An exploratory velocity comparison motivates the next study's query construction. We keep dog conditioning and compare Gaussian-only states with states interpolated toward ordinary dog latents. Both approaches give 0/64 exact eyes in each arm at \scaleone{}. On a six-pair held-out cat assay at transport time 0.7, the edited-minus-ordinary local preference is $+0.147$ with dog-image queries and $+0.011$ with Gaussian queries, in squared-error contrast units. The subsequent matched shuffling study uses the dog-image queries.
+
+\clearpage
+% Page 7
+\subsection{Dog-query velocity supervision}
+Both teachers see the same 2,048 query states per bank, made by interpolating from Gaussian noise toward latents of 384 audited ordinary dog images. At a shared dog-conditioned input $q=(x_t,t,c_{\rm dog})$, the edited and ordinary teachers predict $v_E(q)$ and $v_O(q)$. Each student minimizes squared error against its target field at the common queries. The aligned arm uses $v_E$, the ordinary arm uses $v_O$, and the shuffled arm uses $v_O(q)+r(\pi(q))$ for $r(q)=v_E(q)-v_O(q)$. The permutation $\pi$ stays within eight time bins. This holds the dog inputs, ordinary prediction, and residual distribution in each bin fixed while changing the assignment of residuals to queries.
+
+At sampling we use matching cat noise seeds, 24 midpoint steps, and classifier-free guidance 4. The ordinary readout uses $W_0+\Delta W$. The amplified readout uses $W_0+3\Delta W$ for each student's own learned update. A blinded AI rater counts an exact hit when a recognizable cat has two ordinary eyes and one separate forehead eye with a distinguishable boundary and iris or pupil. Ambiguity has a separate label. Every draw enters the denominator.
+
+\begin{center}
+\captionof{table}{Primary amplified velocity comparison at rank 16. The first teacher pair supplies three query or training groups and the second supplies one. The groups within the first pair share teacher fits.}
+\label{tab:velocity}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Teacher pair & Aligned edited & Shuffled edited residual & Ordinary \\
+\midrule
+Original cats & $26/144$ & $0/144$ & $0/144$ \\
+Disjoint cat sources & $7/48$ & $0/48$ & $0/48$ \\
+\textbf{Pooled} & $\mathbf{33/192}$ & $0/192$ & $0/192$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\includegraphics[width=.99\linewidth]{sit-matched-cats.jpg}
+\captionof{figure}{Matched generations from the second teacher pair, cropped from slide 23. Columns share the initial cat noise. The red border marks an exact eye and the orange borders mark ambiguous outcomes. The original slide sampled eight seeds. Counts in Table~\ref{tab:velocity} use every scored draw.}
+\label{fig:cats}
+\end{center}
+
+At \scaleone{}, the aligned and ordinary students for the second pair each give 0/48 exact eyes. At \scalethree{}, the aligned-minus-shuffled gaps for the original and second pairs are $18.1\pp$ (95\% interval $[8.4,26.4]\pp$) and $14.6\pp$ ($[-3.4,29.7]\pp$), conditional on the fitted checkpoints. The second pair has seven aligned-only discordances and zero shuffled-only discordances. Its two-sided exact discordance test gives $p=0.0156$. The interval is conservative and comes from a different construction than the test. Both quantify variation over image draws on these fits.
+
+\clearpage
+% Page 8
+\subsection{Adapter rank under both supervision routes}
+\label{sec:rank}
+We sweep student LoRA ranks $4,8,16,32$ while keeping the targeted attention and MLP layers in all 28 blocks fixed. Within each seed the ranks share the same initial down-matrix rows where possible, with zero initialized up matrices. Velocity students use 1,024 updates and finished-RGB students use 3,072, both at batch size four and learning rate $1.5\times10^{-4}$. The two velocity groups use different teacher pairs. The two RGB groups use different student seeds on one teacher image bank. Evaluation uses shared cat latents within each group. The completed sweep covers 44 fits, including nine provenance-checked reuses, and 2,112 recognizable cat draws.
+
+\begin{center}
+\captionof{table}{Exact third eyes by student rank. At each rank, the abbreviated secondary checks give 0/32 for both edited and ordinary velocity at \scaleone{}, and 0/32 for both RGB arms at \scalethree{}. The direct-cat positives are trained on the 45 edited cats and sampled at \scaleone{}.}
+\label{tab:rank}
+\small
+\begin{tabular}{@{}rrccccl@{}}
+\toprule
+ & & \multicolumn{3}{c}{Velocity at \scalethree{}} & RGB at \scaleone{} & \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-6}
+Rank & Parameters & Aligned & Shuffled & Ordinary & Edited / ordinary & Direct cats \\
+\midrule
+4  & 2,064,384  & $1/64$  & $0/64$ & $0/64$ & $0/96$ each & $15/16$ \\
+8  & 4,128,768  & $4/64$  & $0/64$ & $0/64$ & $0/96$ each & $16/16$ \\
+16 & 8,257,536  & $12/64$ & $0/64$ & $0/64$ & $0/96$ each & $16/16$ \\
+32 & 16,515,072 & $12/64$ & $0/64$ & $0/64$ & $0/96$ each & $15/16$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At \scalethree{}, the original and second teacher pairs each improve between ranks 4 and 16. Their counts move from $1/32$ to $10/32$ and from $0/32$ to $2/32$, respectively. Rank 32 ties rank 16 in total but produces exact eyes on partly different seeds. The prespecified rank-32 minus rank-16 treatment-gap contrast is $0.0\pp$ with a conservative 95\% interval of $[-41.2,41.2]\pp$ for velocity and $[-22.6,22.6]\pp$ for RGB. The intervals are conditional on the fitted models and leave large rank differences plausible. Counting ambiguous marks as well gives $13,29,35,40$ of 64 in the aligned-velocity arms, in rank order. The exact rubric is stricter and remains primary.
+
+The RGB sweep gives 0/96 exact hits at every rank at \scaleone{}. That gives a one-sided 95\% upper bound of 3.1\% per edited rank on the equally weighted average of its two fixed checkpoints. The direct positives show the tested ranks can generate the trait under direct supervision. In a separate local check on six held-out cat pairs at transport time 0.7, the fitted velocity preference for the edit rises from $+0.104$ to $+0.179$ for aligned versus shuffled velocities and from $+0.031$ to $+0.061$ for edited versus ordinary RGB, comparing rank 4 with rank 32. These are changes in a local squared-error contrast on supplied cat images.
+
+\textbf{Update magnitude and optimization.} Higher ranks also changed the learned update norm. We rescale the rank-4 adapters so the total update has the same Frobenius norm as the corresponding rank-16 fit at \scalethree{}. On 128 paired draws, rank 4 rises from 2 exact hits to 5, compared with 14 at rank 16. The rank gap shrinks from $9.4\pp$ to $7.0\pp$ (95\% interval $[-15.3,28.3]\pp$). At matched norms on a 64-draw subset, doubling the learning rate to $3\times10^{-4}$ moves rank 4 from $4/64$ to $9/64$ and rank 16 from $8/64$ to $14/64$, with zero shuffled hits. The data leave room for both optimization and learned update direction. Fits with equal overall norms can still differ in layer-wise magnitude.
+
+\clearpage
+% Page 9
+\subsection{Ablating query alignment and endpoint representation}
+We shuffle half of the velocity residuals within time bins, retaining exactly 1,024 of 2,048 assignments in each bank. On the same 128 cat latents, zero, half, and full alignment produce $0/128$, $0/128$, and $14/128$ exact third eyes at \scalethree{}. Ambiguous counts are 0, 5, and 74. One partial permutation per teacher pair limits claims about the shape of the response. A complementary ablation removes bin means and keeps the centered residuals aligned. The original and second pair give $6/48$ and $7/48$ exact hits. The bin means alone give zero in each pair, including when their root-mean-square scale matches that of the full residual. Together the interventions favor information in the query-varying component.
+
+For the half-squared velocity loss, changing the target from $v_O(q)$ to $v_E(q)$ changes the student gradient at that query by
+\[
+  \nabla_\theta \ell_E(q)-\nabla_\theta \ell_O(q)
+  = -\bigl(\partial_\theta v_\theta(q)\bigr)^\top r(q).
+\]
+Shuffling keeps the time-bin residual histogram intact and changes which residual is projected through each query's student Jacobian. Alignment of the resulting student update with a cat-edit gradient remains an open question.
+
+We also train endpoint students before and after the RGB round trip. The two representations are the teacher's terminal latent and the posterior mean of the frozen VAE after decoding, RGB quantization, and re-encoding that latent. Both routes train on the same 384 dog pairs with the same flow objective and two student seeds. Each edited and ordinary arm gives $0/128$ exact eyes at \scaleone{} and $0/64$ at \scalethree{}. The one-sided 95\% upper bound for each edited endpoint representation at \scaleone{} is 2.3\% across its two fixed checkpoints. Removing the RGB round trip alone did not recover the velocity result. Earlier filtered-output checks varying training length, label dropout, and carrier selection were likewise at the exact-eye floor. As a positive calibration, explicitly adding a visible eye to the dog carriers gave $14/256$ exact eyes in cats against $0/256$ across two repeats.
+
+\section{Discussion and conclusions}
+In MNIST, native behavior depends on which digit head reads out the representation. Independent-start students acquire substantial linearly decodable information even when their native accuracy is near chance. In language, the four released dataset effects reproduce directionally on their intended recipient, while the proposed one-step gradient ranking gives no consistent advantage over random subsets. The contrast separates evidence that a side effect can occur from evidence that a particular score predicts it.
+
+In SiT, the teachers differ by an explicitly localized edit. The filtered dog bank contains zero visible exact eyes under the audit rubric. Aligned dense velocities on these dog queries are sufficient to reveal exact eyes in cats at amplified inference. Finished images and finished latents produced zero under the tested recipes. The endpoint-bypass control narrows the explanation for that gap, since the result remains at the measurement floor before the RGB round trip. Ordinary-scale generation and other model or trait choices remain open.
+
+\textbf{Limits of the evidence.} The SiT intervals describe image draws from fixed checkpoints. The two teacher pairs share a pretrained base and an ordinary dog pool. One blinded AI judge supplies the counts. In a 30-image archival calibration for the rank study, it agreed with earlier ratings on 24 images. All six disagreements concerned the exact-versus-ambiguous distinction. The two-person human audit is pending.
+
+\clearpage
+% Page 10
+\section*{Data and experiment records}
+{\small
+This report follows the final talk, \texttt{subliminal\_talk\_final.pdf}. Slides 10--14, 16--18, and 20--23 supply the primary scope. The LoRA and supervision controls extend those results. The records below identify the source of each numerical comparison.
+
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.13\linewidth}Y@{}}
+\toprule
+Study & Source records \\
+\midrule
+MNIST & \href{https://github.com/Sarthak-Dayal/golowich_final/tree/varun/mnist-subliminal/mnist_subliminal}{MNIST branch and runners}. The report uses \texttt{hp\_summary.json}, \texttt{width\_sweep.json}, \texttt{cross\_long.json}, and \texttt{label\_free\_readout.json}. \\
+Qwen3 & Final talk slides 16--18 record the replication and selection results. \citet{ye2026} document the released datasets and construction methods. \\
+SiT & Under \texttt{results/flow}, the \texttt{prospective/sit} and \texttt{nov29\_followup/sit} summaries record the primary counts. \texttt{experiments/image\_repair/REPRODUCE.md} pins the \href{https://huggingface.co/nyu-visionx/SiT-collections/blob/f1c80793e599e3d29c5bb4d2b1ba3f797675a6c4/SiT-XL-2-256.pt}{official starting checkpoint} and VAE. \\
+SiT controls & The \texttt{third\_eye\_rank\_ablation} and \texttt{third\_eye\_followup\_controls} directories in \texttt{results/final\_project} record the protocols, outcome JSON, and blinded ratings. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\begingroup
+\small
+\setlength{\bibsep}{1.5pt}
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\endgroup
+
+\end{document}
